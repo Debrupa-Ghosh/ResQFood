@@ -1,0 +1,19 @@
+{
+    "training_date": "2026-07-23T14:55:51.185895",
+    "dataset_size": 1000,
+    "metrics": {
+        "r2": 0.7665066497011729
+    },
+    "feature_names": [
+        "distance_km",
+        "food_type_encoded",
+        "quantity_kg",
+        "expiry_hours",
+        "ngo_capacity",
+        "ngo_remaining_capacity",
+        "ngo_acceptance_rate",
+        "donor_reliability_score",
+        "ngo_availability",
+        "food_type_match"
+    ]
+}

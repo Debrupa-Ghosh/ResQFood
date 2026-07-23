@@ -1,0 +1,1001 @@
+donation_id,restaurant_id,restaurant_name,restaurant_type,restaurant_city,ngo_id,ngo_name,ngo_city,distance_km,food_type,food_category(veg/nonveg),veg_nonveg,quantity_kg,meals,expiry_hours,ngo_capacity,ngo_current_load,ngo_remaining_capacity,ngo_acceptance_rate,ngo_availability,food_type_match,hours_match,donor_reliability_score,delivery_status,delivery_time_min,recommendation_score
+DON00001,REST017,Restaurant_17,cafeteria,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1230.04,fruits,veg,veg,28.14,101,58.53,177,54.24,122.76,0.697,1,1,1,74.87,completed,3701.77,68.88
+DON00002,REST022,Restaurant_22,hotel,Chennai,NGO020,Maitri Foundation Chennai,Chennai,6.1,cooked,nonveg,nonveg,45.99,133,3.86,311,178.29,132.71,0.518,1,0,1,82.74,completed,27.51,76.51
+DON00003,REST025,Restaurant_25,bakery,Kolkata,NGO006,Feeding India Foundation Chennai,Chennai,1372.54,dairy,veg,veg,15.05,30,6.3,486,270.26,215.74,0.712,1,0,1,79.56,completed,4127.04,57.97
+DON00004,REST014,Restaurant_14,supermarket,Delhi,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,776.03,bakery,nonveg,nonveg,83.68,209,7.53,229,111.67,117.33,0.763,1,0,1,65.87,cancelled,2340.59,43.06
+DON00005,REST044,Restaurant_44,bakery,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,762.01,cooked,veg,veg,3.54,9,4.85,463,101.96,361.04,0.765,1,1,0,81.99,completed,2292.96,59.28
+DON00006,REST045,Restaurant_45,restaurant,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,731.01,bakery,veg,veg,27.96,56,19.52,337,95.7,241.3,0.709,1,0,1,70.21,completed,2207.61,59.37
+DON00007,REST034,Restaurant_34,event,Hyderabad,NGO015,Feeding India Foundation Chennai,Chennai,501.96,cooked,veg,veg,177.25,597,6.81,177,64.77,112.23,0.808,1,1,1,74.42,expired,1519.81,57.11
+DON00008,REST040,Restaurant_40,bakery,Bangalore,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1222.79,raw,nonveg,nonveg,12.81,31,43.01,229,123.65,105.35,0.763,1,1,1,86.97,completed,3681.15,68.6
+DON00009,REST032,Restaurant_32,event,Mumbai,NGO008,Roti Bank Mumbai Chennai,Chennai,1038.47,cooked,veg,veg,92.86,261,3.92,380,177.79,202.21,0.621,1,1,1,100.0,completed,3127.48,69.94
+DON00010,REST005,Restaurant_5,event,Pune,NGO014,Annakshetra Bangalore,Bangalore,748.4,raw,veg,veg,112.37,294,27.13,332,58.47,273.53,0.821,1,1,1,82.66,cancelled,2257.85,63.5
+DON00011,REST025,Restaurant_25,bakery,Kolkata,NGO016,Feeding India Foundation Kolkata,Kolkata,5.29,cooked,veg,veg,19.58,89,7.72,450,254.15,195.85,0.788,1,1,1,79.56,completed,23.08,93.18
+DON00012,REST015,Restaurant_15,hotel,Chennai,NGO009,Feeding India Foundation Delhi,Delhi,1770.59,raw,veg,veg,26.81,108,26.56,117,89.85,27.15,0.858,0,1,1,67.75,completed,5317.04,58.68
+DON00013,REST026,Restaurant_26,restaurant,Ahmedabad,NGO019,Akshaya Patra Delhi,Delhi,768.16,bakery,veg,veg,27.5,66,14.31,185,159.06,25.94,0.681,1,0,1,86.11,completed,2317.08,41.74
+DON00014,REST025,Restaurant_25,bakery,Kolkata,NGO009,Feeding India Foundation Delhi,Delhi,1330.17,vegetables,veg,veg,8.55,19,12.47,117,54.81,62.19,0.858,1,1,1,79.56,completed,4003.32,69.84
+DON00015,REST042,Restaurant_42,supermarket,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,876.91,vegetables,nonveg,nonveg,35.95,74,15.66,177,141.43,35.57,0.697,1,0,1,86.71,completed,2642.71,45.53
+DON00016,REST050,Restaurant_50,restaurant,Pune,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,536.98,cooked,nonveg,nonveg,31.18,73,6.92,97,12.44,84.56,0.831,0,1,1,67.37,completed,1622.72,61.62
+DON00017,REST025,Restaurant_25,bakery,Kolkata,NGO013,Maitri Foundation Bangalore,Bangalore,1560.86,packaged,veg,veg,16.03,71,77.14,337,115.34,221.66,0.709,1,0,1,79.56,cancelled,4695.55,53.4
+DON00018,REST037,Restaurant_37,bakery,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1375.39,cooked,veg,veg,11.15,39,4.05,177,39.0,138.0,0.697,0,0,1,87.09,expired,4137.53,53.88
+DON00019,REST030,Restaurant_30,event,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,781.43,raw,nonveg,nonveg,194.82,547,41.1,451,211.73,239.27,0.817,1,1,1,82.08,completed,2351.98,56.38
+DON00020,REST016,Restaurant_16,event,Hyderabad,NGO003,Feeding India Foundation Delhi,Delhi,1262.12,cooked,veg,veg,162.57,603,6.01,57,35.96,21.04,0.774,1,0,1,79.38,completed,3794.9,40.96
+DON00021,REST017,Restaurant_17,cafeteria,Bangalore,NGO011,Maitri Foundation Delhi,Delhi,1746.8,cooked,veg,veg,27.0,99,5.1,359,268.23,90.77,0.837,1,0,1,74.87,completed,5247.8,56.1
+DON00022,REST031,Restaurant_31,restaurant,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1367.02,raw,veg,veg,15.3,49,20.76,450,165.97,284.03,0.788,1,1,1,78.98,completed,4116.01,75.42
+DON00023,REST036,Restaurant_36,cafeteria,Mumbai,NGO011,Maitri Foundation Delhi,Delhi,1159.58,raw,veg,veg,12.67,34,37.97,359,232.47,126.53,0.837,1,1,1,72.79,completed,3485.65,68.3
+DON00024,REST048,Restaurant_48,cafeteria,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1579.48,cooked,veg,veg,24.01,90,7.88,450,105.25,344.75,0.788,1,1,1,95.57,completed,4750.53,71.47
+DON00025,REST009,Restaurant_9,supermarket,Delhi,NGO009,Feeding India Foundation Delhi,Delhi,12.17,cooked,veg,veg,43.37,209,5.83,117,34.84,82.16,0.858,0,0,1,80.31,completed,46.31,64.54
+DON00026,REST022,Restaurant_22,hotel,Chennai,NGO006,Feeding India Foundation Chennai,Chennai,18.52,beverages,veg,veg,53.09,124,27.14,486,246.21,239.79,0.712,1,1,1,82.74,completed,68.69,76.26
+DON00027,REST020,Restaurant_20,hotel,Mumbai,NGO003,Feeding India Foundation Delhi,Delhi,1149.41,beverages,veg,veg,48.22,184,61.96,57,41.01,15.99,0.774,1,1,1,70.88,completed,3461.82,52.72
+DON00028,REST028,Restaurant_28,supermarket,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,773.62,bakery,veg,veg,96.81,222,19.73,463,185.01,277.99,0.765,0,1,1,88.76,completed,2331.37,69.59
+DON00029,REST011,Restaurant_11,restaurant,Kolkata,NGO001,Robin Hood Army Kolkata,Kolkata,2.28,raw,veg,veg,21.45,44,22.37,394,265.49,128.51,0.876,0,1,1,80.37,completed,14.47,85.08
+DON00030,REST041,Restaurant_41,cafeteria,Pune,NGO019,Akshaya Patra Delhi,Delhi,1166.72,fruits,nonveg,nonveg,15.63,56,55.09,185,32.06,152.94,0.681,0,1,1,92.38,completed,3508.23,66.6
+DON00031,REST048,Restaurant_48,cafeteria,Pune,NGO019,Akshaya Patra Delhi,Delhi,1178.59,packaged,veg,veg,16.72,48,96.3,185,126.21,58.79,0.681,1,0,1,95.57,completed,3549.65,60.15
+DON00032,REST048,Restaurant_48,cafeteria,Pune,NGO011,Maitri Foundation Delhi,Delhi,1184.77,dairy,veg,veg,10.72,43,10.88,359,154.48,204.52,0.837,1,0,0,95.57,cancelled,3565.07,48.27
+DON00033,REST049,Restaurant_49,hotel,Ahmedabad,NGO006,Feeding India Foundation Chennai,Chennai,1384.92,bakery,veg,veg,55.8,141,16.54,486,190.6,295.4,0.712,0,1,1,88.44,completed,4163.09,62.25
+DON00034,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,8.73,packaged,veg,veg,22.34,64,161.42,80,19.93,60.07,0.811,1,1,1,83.84,completed,34.43,83.18
+DON00035,REST050,Restaurant_50,restaurant,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,733.86,packaged,nonveg,nonveg,5.04,23,103.44,337,288.69,48.31,0.709,1,0,1,67.37,completed,2210.99,58.39
+DON00036,REST004,Restaurant_4,hotel,Pune,NGO007,Robin Hood Army Pune,Pune,25.74,cooked,veg,veg,24.4,113,4.91,176,154.34,21.66,0.9,1,1,1,100.0,completed,85.34,64.36
+DON00037,REST001,Restaurant_1,restaurant,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1764.74,raw,veg,veg,34.45,80,46.09,192,73.31,118.69,0.842,1,0,1,89.97,completed,5306.26,61.17
+DON00038,REST027,Restaurant_27,event,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1566.01,beverages,veg,veg,132.69,418,68.25,450,222.03,227.97,0.788,1,1,1,73.49,completed,4710.93,62.72
+DON00039,REST027,Restaurant_27,event,Bangalore,NGO011,Maitri Foundation Delhi,Delhi,1759.79,packaged,veg,veg,173.08,493,83.83,359,154.53,204.47,0.837,1,0,1,73.49,completed,5289.77,44.55
+DON00040,REST023,Restaurant_23,hotel,Ahmedabad,NGO011,Maitri Foundation Delhi,Delhi,782.12,bakery,veg,veg,32.77,97,9.4,359,122.78,236.22,0.837,1,1,1,85.68,cancelled,2351.81,72.63
+DON00041,REST048,Restaurant_48,cafeteria,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1579.48,fruits,veg,veg,14.65,58,63.4,450,51.91,398.09,0.788,0,1,1,95.57,completed,4749.35,68.31
+DON00042,REST007,Restaurant_7,hotel,Mumbai,NGO015,Feeding India Foundation Chennai,Chennai,1022.64,cooked,nonveg,nonveg,10.77,26,7.23,177,21.95,155.05,0.808,1,1,0,100.0,completed,3079.15,55.93
+DON00043,REST026,Restaurant_26,restaurant,Ahmedabad,NGO003,Feeding India Foundation Delhi,Delhi,773.32,packaged,nonveg,nonveg,35.08,110,86.0,57,18.53,38.47,0.774,1,0,1,86.11,completed,2325.64,52.26
+DON00044,REST041,Restaurant_41,cafeteria,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,519.31,beverages,nonveg,nonveg,15.85,36,54.42,463,93.5,369.5,0.765,1,1,1,92.38,expired,1563.38,73.31
+DON00045,REST004,Restaurant_4,hotel,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,521.33,raw,veg,veg,22.21,71,36.54,463,350.01,112.99,0.765,1,1,1,100.0,completed,1575.84,69.08
+DON00046,REST032,Restaurant_32,event,Mumbai,NGO019,Akshaya Patra Delhi,Delhi,1142.84,cooked,veg,veg,88.1,243,2.06,185,47.41,137.59,0.681,1,0,1,100.0,completed,3437.93,52.19
+DON00047,REST023,Restaurant_23,hotel,Ahmedabad,NGO019,Akshaya Patra Delhi,Delhi,784.38,cooked,nonveg,nonveg,44.52,150,3.81,185,18.59,166.41,0.681,0,0,1,85.68,completed,2361.72,50.45
+DON00048,REST019,Restaurant_19,event,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,529.0,cooked,nonveg,nonveg,109.37,221,7.19,463,128.41,334.59,0.765,1,1,1,75.92,completed,1600.33,72.6
+DON00049,REST019,Restaurant_19,event,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,904.01,dairy,veg,veg,145.49,561,9.42,380,122.84,257.16,0.621,1,1,1,75.92,completed,2726.06,64.06
+DON00050,REST042,Restaurant_42,supermarket,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,876.91,cooked,veg,veg,66.37,278,2.54,177,117.51,59.49,0.697,1,0,1,86.71,completed,2641.11,42.15
+DON00051,REST024,Restaurant_24,event,Hyderabad,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,867.78,bakery,veg,veg,74.68,354,23.0,229,28.88,200.12,0.763,1,0,1,70.75,cancelled,2613.01,58.46
+DON00052,REST005,Restaurant_5,event,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,509.11,vegetables,veg,veg,151.45,609,21.54,451,100.76,350.24,0.817,0,1,1,82.66,completed,1534.99,63.09
+DON00053,REST008,Restaurant_8,hotel,Bangalore,NGO015,Feeding India Foundation Chennai,Chennai,284.33,raw,nonveg,nonveg,23.11,72,34.99,177,106.7,70.3,0.808,1,1,1,92.67,completed,867.42,74.81
+DON00054,REST021,Restaurant_21,bakery,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1350.4,cooked,veg,veg,21.12,99,3.81,311,178.32,132.68,0.518,1,0,1,99.66,completed,4061.12,63.83
+DON00055,REST007,Restaurant_7,hotel,Mumbai,NGO008,Roti Bank Mumbai Chennai,Chennai,1034.7,packaged,veg,veg,32.68,131,137.18,380,54.42,325.58,0.621,1,0,1,100.0,completed,3113.24,58.48
+DON00056,REST007,Restaurant_7,hotel,Mumbai,NGO016,Feeding India Foundation Kolkata,Kolkata,1667.79,dairy,nonveg,nonveg,23.99,97,5.74,450,244.91,205.09,0.788,1,1,1,100.0,expired,5012.04,70.61
+DON00057,REST042,Restaurant_42,supermarket,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,875.61,cooked,veg,veg,97.46,472,6.95,97,80.19,16.81,0.831,1,1,1,86.71,expired,2632.34,50.47
+DON00058,REST022,Restaurant_22,hotel,Chennai,NGO008,Roti Bank Mumbai Chennai,Chennai,14.9,beverages,nonveg,nonveg,20.26,90,50.6,380,163.74,216.26,0.621,1,1,1,82.74,cancelled,57.57,79.63
+DON00059,REST039,Restaurant_39,hotel,Bangalore,NGO001,Robin Hood Army Kolkata,Kolkata,1555.88,cooked,nonveg,nonveg,59.38,214,6.79,394,319.95,74.05,0.876,0,1,1,71.72,completed,4680.53,54.01
+DON00060,REST038,Restaurant_38,restaurant,Delhi,NGO011,Maitri Foundation Delhi,Delhi,13.26,cooked,veg,veg,9.44,30,2.68,359,304.85,54.15,0.837,1,0,1,65.4,completed,49.3,72.88
+DON00061,REST015,Restaurant_15,hotel,Chennai,NGO020,Maitri Foundation Chennai,Chennai,13.14,cooked,nonveg,nonveg,53.35,190,4.75,311,40.05,270.95,0.518,1,0,0,67.75,completed,51.28,54.83
+DON00062,REST032,Restaurant_32,event,Mumbai,NGO015,Feeding India Foundation Chennai,Chennai,1026.38,cooked,veg,veg,141.24,310,3.65,177,69.66,107.34,0.808,1,1,1,100.0,expired,3089.45,60.63
+DON00063,REST030,Restaurant_30,event,Delhi,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,788.3,dairy,veg,veg,155.27,707,9.21,229,65.23,163.77,0.763,1,1,1,82.08,completed,2372.19,57.91
+DON00064,REST022,Restaurant_22,hotel,Chennai,NGO015,Feeding India Foundation Chennai,Chennai,12.18,raw,nonveg,nonveg,25.63,75,21.18,177,24.27,152.73,0.808,1,1,1,82.74,completed,42.38,90.57
+DON00065,REST028,Restaurant_28,supermarket,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,790.69,fruits,veg,veg,30.41,66,69.92,80,36.05,43.95,0.811,1,0,1,88.76,cancelled,2386.48,48.83
+DON00066,REST028,Restaurant_28,supermarket,Delhi,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,787.21,beverages,veg,veg,48.13,179,34.21,177,66.31,110.69,0.697,0,1,1,88.76,cancelled,2370.3,69.33
+DON00067,REST049,Restaurant_49,hotel,Ahmedabad,NGO009,Feeding India Foundation Delhi,Delhi,769.73,bakery,veg,veg,52.26,257,20.73,117,47.87,69.13,0.858,0,1,1,88.44,expired,2322.5,58.12
+DON00068,REST018,Restaurant_18,bakery,Kolkata,NGO001,Robin Hood Army Kolkata,Kolkata,12.69,cooked,nonveg,nonveg,9.8,29,2.04,394,80.42,313.58,0.876,1,1,1,88.14,completed,49.41,84.42
+DON00069,REST002,Restaurant_2,event,Bangalore,NGO003,Feeding India Foundation Delhi,Delhi,1764.14,fruits,veg,veg,112.97,341,41.76,57,18.4,38.6,0.774,1,0,1,83.62,completed,5297.93,38.17
+DON00070,REST011,Restaurant_11,restaurant,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1357.41,cooked,veg,veg,20.51,67,5.64,311,176.85,134.15,0.518,1,0,1,80.37,completed,4078.34,57.66
+DON00071,REST044,Restaurant_44,bakery,Delhi,NGO019,Akshaya Patra Delhi,Delhi,12.49,bakery,veg,veg,4.0,12,16.79,185,165.36,19.64,0.681,1,0,1,81.99,completed,45.03,71.93
+DON00072,REST021,Restaurant_21,bakery,Kolkata,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1631.38,cooked,nonveg,nonveg,6.87,21,6.22,80,39.98,40.02,0.811,1,1,1,99.66,completed,4907.77,75.22
+DON00073,REST003,Restaurant_3,cafeteria,Delhi,NGO014,Annakshetra Bangalore,Bangalore,1764.02,cooked,nonveg,nonveg,26.55,98,5.44,332,110.36,221.64,0.821,0,1,1,91.48,completed,5300.32,68.78
+DON00074,REST040,Restaurant_40,bakery,Bangalore,NGO015,Feeding India Foundation Chennai,Chennai,279.23,vegetables,nonveg,nonveg,4.94,22,17.84,177,75.92,101.08,0.808,1,1,1,86.97,completed,846.09,71.56
+DON00075,REST022,Restaurant_22,hotel,Chennai,NGO006,Feeding India Foundation Chennai,Chennai,18.52,cooked,nonveg,nonveg,36.53,94,6.66,486,300.89,185.11,0.712,1,1,1,82.74,completed,61.6,77.42
+DON00076,REST017,Restaurant_17,cafeteria,Bangalore,NGO007,Robin Hood Army Pune,Pune,709.66,cooked,veg,veg,23.98,53,7.71,176,69.98,106.02,0.9,1,1,1,74.87,completed,2140.78,66.95
+DON00077,REST037,Restaurant_37,bakery,Chennai,NGO020,Maitri Foundation Chennai,Chennai,15.75,cooked,nonveg,nonveg,9.96,33,4.81,311,122.81,188.19,0.518,1,0,1,87.09,completed,53.0,67.42
+DON00078,REST030,Restaurant_30,event,Delhi,NGO015,Feeding India Foundation Chennai,Chennai,1760.37,cooked,veg,veg,93.06,366,7.86,177,146.51,30.49,0.808,1,1,1,82.08,completed,5295.64,56.04
+DON00079,REST048,Restaurant_48,cafeteria,Pune,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,527.82,raw,nonveg,nonveg,21.3,63,29.12,177,137.94,39.06,0.697,0,0,0,95.57,cancelled,1591.9,32.39
+DON00080,REST046,Restaurant_46,restaurant,Pune,NGO003,Feeding India Foundation Delhi,Delhi,1173.97,bakery,veg,veg,13.67,45,13.91,57,27.46,29.54,0.774,1,0,1,77.8,completed,3530.99,49.19
+DON00081,REST022,Restaurant_22,hotel,Chennai,NGO020,Maitri Foundation Chennai,Chennai,6.1,cooked,nonveg,nonveg,26.73,79,5.35,311,183.72,127.28,0.518,1,0,1,82.74,expired,29.33,76.89
+DON00082,REST010,Restaurant_10,restaurant,Hyderabad,NGO011,Maitri Foundation Delhi,Delhi,1264.1,cooked,nonveg,nonveg,37.09,108,5.94,359,132.93,226.07,0.837,1,0,1,90.43,completed,3802.89,61.57
+DON00083,REST042,Restaurant_42,supermarket,Hyderabad,NGO011,Maitri Foundation Delhi,Delhi,1258.51,vegetables,veg,veg,86.32,363,28.45,359,171.92,187.08,0.837,1,1,1,86.71,completed,3784.16,63.84
+DON00084,REST012,Restaurant_12,cafeteria,Chennai,NGO007,Robin Hood Army Pune,Pune,894.48,cooked,nonveg,nonveg,9.8,48,2.93,176,116.75,59.25,0.9,1,1,1,80.34,completed,2695.83,72.5
+DON00085,REST034,Restaurant_34,event,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,878.01,fruits,veg,veg,142.7,541,31.4,177,133.69,43.31,0.697,1,1,1,74.42,expired,2646.24,51.61
+DON00086,REST003,Restaurant_3,cafeteria,Delhi,NGO014,Annakshetra Bangalore,Bangalore,1764.02,raw,nonveg,nonveg,29.24,112,39.09,332,90.62,241.38,0.821,1,1,1,91.48,expired,5304.91,68.93
+DON00087,REST013,Restaurant_13,bakery,Pune,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,519.88,fruits,veg,veg,12.69,54,61.35,97,48.27,48.73,0.831,1,1,1,87.42,completed,1570.68,73.13
+DON00088,REST017,Restaurant_17,cafeteria,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1230.04,dairy,nonveg,nonveg,18.86,43,10.77,177,38.77,138.23,0.697,1,0,1,74.87,completed,3704.18,59.14
+DON00089,REST010,Restaurant_10,restaurant,Hyderabad,NGO014,Annakshetra Bangalore,Bangalore,521.16,cooked,nonveg,nonveg,33.58,156,7.58,332,188.6,143.4,0.821,1,1,1,90.43,completed,1569.29,75.51
+DON00090,REST015,Restaurant_15,hotel,Chennai,NGO001,Robin Hood Army Kolkata,Kolkata,1368.27,cooked,veg,veg,45.74,137,2.88,394,342.53,51.47,0.876,1,1,1,67.75,cancelled,4117.41,61.2
+DON00091,REST031,Restaurant_31,restaurant,Chennai,NGO015,Feeding India Foundation Chennai,Chennai,18.01,dairy,nonveg,nonveg,5.67,14,5.2,177,26.16,150.84,0.808,1,1,1,78.98,cancelled,61.42,76.83
+DON00092,REST008,Restaurant_8,hotel,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1227.03,cooked,nonveg,nonveg,41.14,90,7.02,177,88.52,88.48,0.697,1,0,1,92.67,completed,3693.26,50.76
+DON00093,REST019,Restaurant_19,event,Pune,NGO014,Annakshetra Bangalore,Bangalore,739.76,cooked,veg,veg,135.6,347,6.01,332,159.76,172.24,0.821,1,1,1,75.92,completed,2232.15,60.82
+DON00094,REST033,Restaurant_33,cafeteria,Bangalore,NGO018,Akshaya Patra Chennai,Chennai,297.33,cooked,nonveg,nonveg,6.09,19,4.24,192,58.01,133.99,0.842,0,1,1,84.87,completed,903.58,68.45
+DON00095,REST007,Restaurant_7,hotel,Mumbai,NGO019,Akshaya Patra Delhi,Delhi,1145.89,fruits,veg,veg,12.22,44,63.05,185,140.59,44.41,0.681,1,1,1,100.0,completed,3448.98,73.36
+DON00096,REST009,Restaurant_9,supermarket,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,15.12,fruits,nonveg,nonveg,22.96,59,61.97,57,10.91,46.09,0.774,1,0,1,80.31,completed,58.5,76.12
+DON00097,REST031,Restaurant_31,restaurant,Chennai,NGO009,Feeding India Foundation Delhi,Delhi,1772.08,cooked,nonveg,nonveg,15.01,68,2.29,117,43.92,73.08,0.858,1,0,1,78.98,completed,5325.23,61.19
+DON00098,REST029,Restaurant_29,cafeteria,Hyderabad,NGO013,Maitri Foundation Bangalore,Bangalore,506.84,cooked,veg,veg,22.3,69,6.78,337,231.39,105.61,0.709,1,1,0,78.99,completed,1535.48,58.4
+DON00099,REST012,Restaurant_12,cafeteria,Chennai,NGO018,Akshaya Patra Chennai,Chennai,31.0,cooked,veg,veg,13.2,38,4.68,192,62.57,129.43,0.842,1,1,1,80.34,completed,105.26,74.32
+DON00100,REST023,Restaurant_23,hotel,Ahmedabad,NGO020,Maitri Foundation Chennai,Chennai,1361.89,beverages,veg,veg,59.0,285,27.6,311,121.29,189.71,0.518,1,0,1,85.68,completed,4100.19,58.7
+DON00101,REST010,Restaurant_10,restaurant,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,510.04,fruits,veg,veg,9.42,25,54.97,311,189.8,121.2,0.518,0,1,1,90.43,completed,1539.63,63.27
+DON00102,REST024,Restaurant_24,event,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,885.88,raw,veg,veg,70.65,219,23.32,97,65.67,31.33,0.831,0,1,1,70.75,completed,2667.81,50.62
+DON00103,REST036,Restaurant_36,cafeteria,Mumbai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,433.91,cooked,veg,veg,16.16,80,3.71,80,13.35,66.65,0.811,0,1,1,72.79,cancelled,1311.24,63.07
+DON00104,REST046,Restaurant_46,restaurant,Pune,NGO015,Feeding India Foundation Chennai,Chennai,898.57,beverages,nonveg,nonveg,38.86,192,56.06,177,58.83,118.17,0.808,1,1,1,77.8,completed,2702.29,70.15
+DON00105,REST046,Restaurant_46,restaurant,Pune,NGO006,Feeding India Foundation Chennai,Chennai,924.27,vegetables,veg,veg,9.25,24,15.33,486,130.1,355.9,0.712,1,1,0,77.8,completed,2785.85,53.44
+DON00106,REST036,Restaurant_36,cafeteria,Mumbai,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,440.24,dairy,veg,veg,12.73,63,9.75,451,216.23,234.77,0.817,1,0,1,72.79,completed,1335.44,58.69
+DON00107,REST042,Restaurant_42,supermarket,Hyderabad,NGO003,Feeding India Foundation Delhi,Delhi,1260.83,raw,veg,veg,47.56,220,40.09,57,22.13,34.87,0.774,1,1,1,86.71,completed,3796.59,63.24
+DON00108,REST004,Restaurant_4,hotel,Pune,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,507.07,bakery,veg,veg,18.1,86,10.06,80,11.36,68.64,0.811,1,1,1,100.0,completed,1528.17,67.51
+DON00109,REST036,Restaurant_36,cafeteria,Mumbai,NGO009,Feeding India Foundation Delhi,Delhi,1161.76,cooked,veg,veg,18.34,64,3.01,117,17.17,99.83,0.858,1,0,1,72.79,completed,3496.34,60.92
+DON00110,REST037,Restaurant_37,bakery,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1375.39,vegetables,veg,veg,4.0,15,25.84,177,67.1,109.9,0.697,1,0,1,87.09,completed,4136.15,53.84
+DON00111,REST041,Restaurant_41,cafeteria,Pune,NGO018,Akshaya Patra Chennai,Chennai,918.14,cooked,nonveg,nonveg,17.07,75,6.11,192,127.11,64.89,0.842,0,1,0,92.38,completed,2764.28,51.25
+DON00112,REST014,Restaurant_14,supermarket,Delhi,NGO011,Maitri Foundation Delhi,Delhi,11.48,dairy,veg,veg,77.47,325,10.89,359,42.97,316.03,0.837,1,0,1,65.87,completed,42.62,76.66
+DON00113,REST030,Restaurant_30,event,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,796.78,cooked,veg,veg,64.52,185,4.3,80,32.62,47.38,0.811,1,1,1,82.08,completed,2398.63,56.41
+DON00114,REST037,Restaurant_37,bakery,Chennai,NGO011,Maitri Foundation Delhi,Delhi,1775.41,cooked,veg,veg,24.91,84,7.27,359,180.26,178.74,0.837,1,0,0,87.09,completed,5333.64,41.84
+DON00115,REST038,Restaurant_38,restaurant,Delhi,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,768.06,cooked,veg,veg,25.91,117,6.04,97,65.13,31.87,0.831,0,1,0,65.4,completed,2311.84,35.91
+DON00116,REST024,Restaurant_24,event,Hyderabad,NGO013,Maitri Foundation Bangalore,Bangalore,504.11,raw,veg,veg,135.54,350,31.92,337,283.48,53.52,0.709,1,1,1,70.75,completed,1527.23,53.84
+DON00117,REST044,Restaurant_44,bakery,Delhi,NGO020,Maitri Foundation Chennai,Chennai,1747.23,cooked,nonveg,nonveg,11.67,51,4.03,311,46.29,264.71,0.518,1,0,1,81.99,completed,5251.69,54.19
+DON00118,REST003,Restaurant_3,cafeteria,Delhi,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,776.55,cooked,veg,veg,16.84,56,5.64,177,86.3,90.7,0.697,1,0,1,91.48,completed,2344.57,59.76
+DON00119,REST048,Restaurant_48,cafeteria,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,534.03,bakery,veg,veg,17.74,61,16.13,463,240.8,222.2,0.765,1,1,0,95.57,completed,1611.24,57.35
+DON00120,REST020,Restaurant_20,hotel,Mumbai,NGO001,Robin Hood Army Kolkata,Kolkata,1653.43,bakery,veg,veg,42.78,210,16.41,394,282.88,111.12,0.876,1,1,0,70.88,completed,4972.49,51.21
+DON00121,REST050,Restaurant_50,restaurant,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,733.86,cooked,nonveg,nonveg,6.1,29,2.66,337,298.19,38.81,0.709,1,1,1,67.37,completed,2210.68,75.26
+DON00122,REST050,Restaurant_50,restaurant,Pune,NGO020,Maitri Foundation Chennai,Chennai,901.8,packaged,nonveg,nonveg,30.75,67,64.57,311,228.31,82.69,0.518,1,1,1,67.37,completed,2713.55,66.74
+DON00123,REST012,Restaurant_12,cafeteria,Chennai,NGO015,Feeding India Foundation Chennai,Chennai,20.15,packaged,veg,veg,13.86,59,134.51,177,68.21,108.79,0.808,1,1,1,80.34,completed,67.92,73.24
+DON00124,REST036,Restaurant_36,cafeteria,Mumbai,NGO010,Annakshetra Ahmedabad,Ahmedabad,449.9,cooked,nonveg,nonveg,12.44,35,3.24,463,155.57,307.43,0.765,1,1,1,72.79,expired,1362.67,70.49
+DON00125,REST018,Restaurant_18,bakery,Kolkata,NGO010,Annakshetra Ahmedabad,Ahmedabad,1617.22,cooked,nonveg,nonveg,11.35,56,6.91,463,63.11,399.89,0.765,1,1,1,88.14,completed,4863.81,69.48
+DON00126,REST023,Restaurant_23,hotel,Ahmedabad,NGO015,Feeding India Foundation Chennai,Chennai,1354.55,fruits,veg,veg,20.7,92,37.01,177,79.72,97.28,0.808,0,1,1,85.68,completed,4071.06,69.2
+DON00127,REST004,Restaurant_4,hotel,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,502.81,cooked,veg,veg,15.01,44,4.83,229,81.31,147.69,0.763,1,1,1,100.0,expired,1515.02,70.25
+DON00128,REST042,Restaurant_42,supermarket,Hyderabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1180.43,bakery,veg,veg,97.11,287,17.63,450,78.14,371.86,0.788,1,1,0,86.71,completed,3553.51,56.2
+DON00129,REST003,Restaurant_3,cafeteria,Delhi,NGO006,Feeding India Foundation Chennai,Chennai,1782.4,raw,nonveg,nonveg,28.35,59,42.1,486,131.04,354.96,0.712,1,1,1,91.48,cancelled,5355.1,72.78
+DON00130,REST003,Restaurant_3,cafeteria,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1331.5,cooked,nonveg,nonveg,28.21,84,4.73,394,152.46,241.54,0.876,1,1,1,91.48,completed,4004.54,75.5
+DON00131,REST018,Restaurant_18,bakery,Kolkata,NGO007,Robin Hood Army Pune,Pune,1573.47,vegetables,veg,veg,19.08,75,29.25,176,156.42,19.58,0.9,1,1,1,88.14,completed,4727.35,56.06
+DON00132,REST040,Restaurant_40,bakery,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,5.07,vegetables,veg,veg,4.91,19,16.43,337,265.39,71.61,0.709,1,1,1,86.97,completed,22.56,90.56
+DON00133,REST049,Restaurant_49,hotel,Ahmedabad,NGO009,Feeding India Foundation Delhi,Delhi,769.73,beverages,veg,veg,46.14,93,55.38,117,40.46,76.54,0.858,0,1,0,88.44,completed,2318.26,42.06
+DON00134,REST033,Restaurant_33,cafeteria,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1236.64,fruits,veg,veg,28.52,88,34.6,463,62.09,400.91,0.765,1,1,1,84.87,expired,3718.66,69.18
+DON00135,REST045,Restaurant_45,restaurant,Pune,NGO018,Akshaya Patra Chennai,Chennai,909.46,packaged,nonveg,nonveg,33.07,148,139.42,192,68.3,123.7,0.842,1,1,1,70.21,completed,2738.67,75.74
+DON00136,REST024,Restaurant_24,event,Hyderabad,NGO003,Feeding India Foundation Delhi,Delhi,1270.48,packaged,veg,veg,174.32,820,72.26,57,26.83,30.17,0.774,1,0,1,70.75,completed,3823.26,40.18
+DON00137,REST046,Restaurant_46,restaurant,Pune,NGO019,Akshaya Patra Delhi,Delhi,1162.51,bakery,veg,veg,20.59,44,8.37,185,105.02,79.98,0.681,1,0,1,77.8,completed,3495.61,53.81
+DON00138,REST002,Restaurant_2,event,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,7.05,cooked,veg,veg,82.69,183,4.54,337,114.48,222.52,0.709,0,1,1,83.62,cancelled,36.03,85.27
+DON00139,REST031,Restaurant_31,restaurant,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1373.38,cooked,veg,veg,9.74,38,6.38,177,22.83,154.17,0.697,1,0,1,78.98,completed,4134.3,64.23
+DON00140,REST025,Restaurant_25,bakery,Kolkata,NGO013,Maitri Foundation Bangalore,Bangalore,1560.86,cooked,nonveg,nonveg,22.24,53,7.16,337,271.32,65.68,0.709,1,1,1,79.56,completed,4697.38,72.83
+DON00141,REST001,Restaurant_1,restaurant,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1331.18,beverages,veg,veg,30.17,98,42.21,394,282.21,111.79,0.876,1,1,1,89.97,completed,4007.3,68.2
+DON00142,REST049,Restaurant_49,hotel,Ahmedabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,18.42,cooked,nonveg,nonveg,40.75,195,7.33,80,56.6,23.4,0.811,1,1,0,88.44,completed,66.98,48.98
+DON00143,REST004,Restaurant_4,hotel,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,918.44,fruits,veg,veg,21.72,57,65.46,380,324.84,55.16,0.621,1,0,1,100.0,cancelled,2767.62,59.95
+DON00144,REST021,Restaurant_21,bakery,Kolkata,NGO019,Akshaya Patra Delhi,Delhi,1313.13,bakery,veg,veg,10.05,29,8.58,185,68.79,116.21,0.681,1,0,1,99.66,completed,3953.89,57.65
+DON00145,REST048,Restaurant_48,cafeteria,Pune,NGO006,Feeding India Foundation Chennai,Chennai,911.66,dairy,veg,veg,17.39,85,11.53,486,176.38,309.62,0.712,1,0,1,95.57,completed,2741.49,61.01
+DON00146,REST025,Restaurant_25,bakery,Kolkata,NGO006,Feeding India Foundation Chennai,Chennai,1372.54,vegetables,veg,veg,21.69,62,28.98,486,124.11,361.89,0.712,1,1,1,79.56,expired,4128.19,72.4
+DON00147,REST009,Restaurant_9,supermarket,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1743.07,cooked,veg,veg,71.74,341,7.08,337,278.37,58.63,0.709,1,1,1,80.31,completed,5240.94,52.79
+DON00148,REST039,Restaurant_39,hotel,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1238.65,packaged,veg,veg,48.08,200,115.06,177,91.42,85.58,0.697,1,1,1,71.72,expired,3721.12,60.82
+DON00149,REST013,Restaurant_13,bakery,Pune,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,501.41,fruits,veg,veg,23.12,94,57.78,80,46.62,33.38,0.811,1,0,1,87.42,completed,1513.89,39.75
+DON00150,REST042,Restaurant_42,supermarket,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,875.61,cooked,veg,veg,90.62,307,6.82,97,31.24,65.76,0.831,1,1,1,86.71,completed,2634.96,53.75
+DON00151,REST003,Restaurant_3,cafeteria,Delhi,NGO019,Akshaya Patra Delhi,Delhi,24.43,packaged,nonveg,nonveg,5.41,19,118.08,185,59.94,125.06,0.681,1,0,1,91.48,completed,83.99,62.84
+DON00152,REST016,Restaurant_16,event,Hyderabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1181.11,bakery,nonveg,nonveg,100.63,431,14.8,450,144.52,305.48,0.788,1,1,1,79.38,completed,3551.84,67.07
+DON00153,REST009,Restaurant_9,supermarket,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1748.28,bakery,nonveg,nonveg,63.37,248,7.06,192,167.6,24.4,0.842,1,1,1,80.31,completed,5257.49,58.92
+DON00154,REST027,Restaurant_27,event,Bangalore,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1237.09,vegetables,veg,veg,156.08,316,24.14,451,271.25,179.75,0.817,1,1,1,73.49,completed,3721.1,53.91
+DON00155,REST032,Restaurant_32,event,Mumbai,NGO001,Robin Hood Army Kolkata,Kolkata,1664.04,cooked,veg,veg,51.78,185,3.65,394,46.5,347.5,0.876,1,1,0,100.0,completed,5005.18,57.44
+DON00156,REST012,Restaurant_12,cafeteria,Chennai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1366.31,packaged,veg,veg,11.02,42,78.29,80,49.32,30.68,0.811,0,1,1,80.34,expired,4108.53,65.09
+DON00157,REST016,Restaurant_16,event,Hyderabad,NGO008,Roti Bank Mumbai Chennai,Chennai,526.32,cooked,nonveg,nonveg,62.09,308,5.9,380,332.37,47.63,0.621,1,1,1,79.38,completed,1590.34,58.59
+DON00158,REST045,Restaurant_45,restaurant,Pune,NGO006,Feeding India Foundation Chennai,Chennai,915.61,cooked,nonveg,nonveg,27.57,82,7.86,486,58.77,427.23,0.712,1,1,1,70.21,completed,2760.85,64.83
+DON00159,REST045,Restaurant_45,restaurant,Pune,NGO019,Akshaya Patra Delhi,Delhi,1181.67,bakery,veg,veg,7.6,36,22.19,185,83.1,101.9,0.681,1,0,0,70.21,completed,3559.63,45.32
+DON00160,REST038,Restaurant_38,restaurant,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,779.42,vegetables,veg,veg,18.94,42,15.9,451,319.14,131.86,0.817,1,1,1,65.4,cancelled,2346.57,69.74
+DON00161,REST049,Restaurant_49,hotel,Ahmedabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,11.8,vegetables,veg,veg,13.92,58,20.3,451,370.65,80.35,0.817,0,1,1,88.44,completed,46.53,79.24
+DON00162,REST039,Restaurant_39,hotel,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,6.26,beverages,veg,veg,41.71,181,45.63,337,241.79,95.21,0.709,1,0,1,71.72,completed,29.63,73.65
+DON00163,REST025,Restaurant_25,bakery,Kolkata,NGO003,Feeding India Foundation Delhi,Delhi,1331.11,vegetables,veg,veg,8.42,18,18.43,57,33.97,23.03,0.774,1,0,1,79.56,completed,4001.95,57.52
+DON00164,REST006,Restaurant_6,supermarket,Pune,NGO001,Robin Hood Army Kolkata,Kolkata,1575.15,packaged,veg,veg,80.91,186,58.48,394,218.76,175.24,0.876,1,1,1,82.66,completed,4731.33,64.67
+DON00165,REST036,Restaurant_36,cafeteria,Mumbai,NGO003,Feeding India Foundation Delhi,Delhi,1165.68,bakery,veg,veg,26.59,54,13.45,57,15.77,41.23,0.774,1,0,1,72.79,expired,3504.45,48.56
+DON00166,REST034,Restaurant_34,event,Hyderabad,NGO006,Feeding India Foundation Chennai,Chennai,531.48,fruits,veg,veg,90.34,253,31.0,486,372.39,113.61,0.712,1,1,1,74.42,cancelled,1603.04,56.79
+DON00167,REST016,Restaurant_16,event,Hyderabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1181.11,bakery,veg,veg,66.05,192,23.08,450,285.4,164.6,0.788,1,1,1,79.38,completed,3551.66,67.77
+DON00168,REST042,Restaurant_42,supermarket,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,514.64,cooked,veg,veg,95.78,249,3.89,311,39.91,271.09,0.518,1,0,1,86.71,completed,1553.83,57.7
+DON00169,REST037,Restaurant_37,bakery,Chennai,NGO008,Roti Bank Mumbai Chennai,Chennai,6.7,cooked,veg,veg,20.29,62,7.59,380,281.26,98.74,0.621,1,1,1,87.09,cancelled,25.36,94.1
+DON00170,REST047,Restaurant_47,cafeteria,Delhi,NGO015,Feeding India Foundation Chennai,Chennai,1746.55,packaged,veg,veg,24.94,112,56.3,177,39.25,137.75,0.808,1,1,1,80.39,completed,5247.67,67.4
+DON00171,REST017,Restaurant_17,cafeteria,Bangalore,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1220.96,fruits,veg,veg,6.85,34,47.0,451,261.29,189.71,0.817,1,1,1,74.87,completed,3673.33,77.05
+DON00172,REST024,Restaurant_24,event,Hyderabad,NGO018,Akshaya Patra Chennai,Chennai,508.19,bakery,nonveg,nonveg,66.41,182,17.96,192,147.25,44.75,0.842,1,1,1,70.75,completed,1536.03,49.14
+DON00173,REST049,Restaurant_49,hotel,Ahmedabad,NGO011,Maitri Foundation Delhi,Delhi,766.11,beverages,veg,veg,10.53,29,48.51,359,174.1,184.9,0.837,1,1,1,88.44,completed,2307.24,71.76
+DON00174,REST050,Restaurant_50,restaurant,Pune,NGO019,Akshaya Patra Delhi,Delhi,1182.3,fruits,veg,veg,39.92,137,38.18,185,30.26,154.74,0.681,1,1,0,67.37,completed,3555.39,55.31
+DON00175,REST022,Restaurant_22,hotel,Chennai,NGO015,Feeding India Foundation Chennai,Chennai,12.18,vegetables,veg,veg,27.42,62,29.33,177,95.23,81.77,0.808,0,1,0,82.74,completed,41.76,66.93
+DON00176,REST022,Restaurant_22,hotel,Chennai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1362.0,fruits,veg,veg,59.2,161,32.37,80,61.75,18.25,0.811,1,0,1,82.74,completed,4095.06,39.57
+DON00177,REST012,Restaurant_12,cafeteria,Chennai,NGO006,Feeding India Foundation Chennai,Chennai,11.84,dairy,veg,veg,5.73,22,5.58,486,207.15,278.85,0.712,1,0,1,80.34,completed,48.04,72.67
+DON00178,REST005,Restaurant_5,event,Pune,NGO019,Akshaya Patra Delhi,Delhi,1169.83,cooked,nonveg,nonveg,78.04,232,4.75,185,127.67,57.33,0.681,1,0,1,82.66,completed,3520.45,41.49
+DON00179,REST040,Restaurant_40,bakery,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,5.07,bakery,veg,veg,21.6,83,20.65,337,112.97,224.03,0.709,1,0,1,86.97,completed,21.54,77.8
+DON00180,REST008,Restaurant_8,hotel,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,281.5,cooked,veg,veg,44.67,157,4.51,380,300.09,79.91,0.621,1,1,1,92.67,completed,856.43,64.96
+DON00181,REST042,Restaurant_42,supermarket,Hyderabad,NGO006,Feeding India Foundation Chennai,Chennai,538.1,bakery,veg,veg,31.22,91,14.12,486,416.56,69.44,0.712,0,1,1,86.71,completed,1627.44,61.69
+DON00182,REST036,Restaurant_36,cafeteria,Mumbai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,432.81,fruits,veg,veg,17.29,71,45.3,229,175.46,53.54,0.763,1,0,1,72.79,completed,1303.75,55.83
+DON00183,REST015,Restaurant_15,hotel,Chennai,NGO018,Akshaya Patra Chennai,Chennai,26.21,cooked,nonveg,nonveg,38.28,165,4.97,192,94.34,97.66,0.842,1,1,1,67.75,completed,93.53,73.07
+DON00184,REST035,Restaurant_35,hotel,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1376.72,vegetables,veg,veg,20.93,68,29.66,177,66.74,110.26,0.697,1,0,1,93.23,completed,4137.8,60.21
+DON00185,REST006,Restaurant_6,supermarket,Pune,NGO015,Feeding India Foundation Chennai,Chennai,894.78,packaged,veg,veg,84.95,223,136.51,177,61.72,115.28,0.808,1,1,1,82.66,completed,2695.49,62.83
+DON00186,REST014,Restaurant_14,supermarket,Delhi,NGO007,Robin Hood Army Pune,Pune,1184.46,vegetables,veg,veg,62.58,237,16.04,176,20.56,155.44,0.9,1,1,1,65.87,expired,3563.52,69.04
+DON00187,REST044,Restaurant_44,bakery,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,779.09,cooked,nonveg,nonveg,12.06,26,3.66,80,30.02,49.98,0.811,0,1,1,81.99,completed,2345.48,63.82
+DON00188,REST016,Restaurant_16,event,Hyderabad,NGO013,Maitri Foundation Bangalore,Bangalore,510.8,bakery,veg,veg,90.31,292,14.14,337,132.47,204.53,0.709,0,0,1,79.38,completed,1540.17,46.45
+DON00189,REST024,Restaurant_24,event,Hyderabad,NGO015,Feeding India Foundation Chennai,Chennai,498.13,beverages,veg,veg,50.37,217,59.17,177,55.8,121.2,0.808,1,1,1,70.75,completed,1500.03,68.44
+DON00190,REST035,Restaurant_35,hotel,Chennai,NGO013,Maitri Foundation Bangalore,Bangalore,289.66,cooked,veg,veg,20.59,57,6.97,337,212.24,124.76,0.709,1,1,1,93.23,completed,877.43,73.25
+DON00191,REST044,Restaurant_44,bakery,Delhi,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,775.59,cooked,nonveg,nonveg,21.41,43,7.58,177,136.93,40.07,0.697,1,0,1,81.99,completed,2341.72,50.58
+DON00192,REST009,Restaurant_9,supermarket,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,766.83,cooked,nonveg,nonveg,41.92,166,3.5,463,278.97,184.03,0.765,1,1,1,80.31,completed,2308.54,71.03
+DON00193,REST045,Restaurant_45,restaurant,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,902.47,raw,veg,veg,8.33,21,14.81,380,161.52,218.48,0.621,1,0,1,70.21,completed,2715.86,60.07
+DON00194,REST008,Restaurant_8,hotel,Bangalore,NGO014,Annakshetra Bangalore,Bangalore,25.66,fruits,veg,veg,21.45,48,62.69,332,271.39,60.61,0.821,1,0,1,92.67,completed,90.1,61.17
+DON00195,REST009,Restaurant_9,supermarket,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,768.38,cooked,veg,veg,68.83,171,4.11,451,329.03,121.97,0.817,1,1,1,80.31,completed,2314.57,64.65
+DON00196,REST014,Restaurant_14,supermarket,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,10.12,packaged,veg,veg,29.85,125,90.18,57,31.72,25.28,0.774,1,0,1,65.87,completed,37.84,58.93
+DON00197,REST039,Restaurant_39,hotel,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,278.7,fruits,veg,veg,57.06,118,64.66,311,61.99,249.01,0.518,1,1,1,71.72,completed,845.01,66.7
+DON00198,REST042,Restaurant_42,supermarket,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,876.91,vegetables,veg,veg,39.15,123,17.79,177,68.95,108.05,0.697,1,0,0,86.71,completed,2639.33,45.33
+DON00199,REST021,Restaurant_21,bakery,Kolkata,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1614.16,raw,nonveg,nonveg,12.26,44,18.22,451,235.96,215.04,0.817,0,1,1,99.66,completed,4847.61,70.61
+DON00200,REST014,Restaurant_14,supermarket,Delhi,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,781.1,packaged,nonveg,nonveg,51.84,148,133.52,177,50.68,126.32,0.697,1,1,1,65.87,completed,2353.67,67.24
+DON00201,REST010,Restaurant_10,restaurant,Hyderabad,NGO009,Feeding India Foundation Delhi,Delhi,1262.76,cooked,veg,veg,37.23,183,2.93,117,74.72,42.28,0.858,1,0,1,90.43,completed,3799.71,52.11
+DON00202,REST020,Restaurant_20,hotel,Mumbai,NGO014,Annakshetra Bangalore,Bangalore,857.44,fruits,veg,veg,12.9,29,44.86,332,178.38,153.62,0.821,1,0,1,70.88,completed,2584.72,58.37
+DON00203,REST008,Restaurant_8,hotel,Bangalore,NGO001,Robin Hood Army Kolkata,Kolkata,1560.72,fruits,veg,veg,18.19,88,49.1,394,107.8,286.2,0.876,1,1,1,92.67,completed,4694.96,75.07
+DON00204,REST018,Restaurant_18,bakery,Kolkata,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1624.19,vegetables,veg,veg,20.76,58,13.53,80,26.41,53.59,0.811,0,0,1,88.14,completed,4881.17,51.2
+DON00205,REST032,Restaurant_32,event,Mumbai,NGO019,Akshaya Patra Delhi,Delhi,1142.84,cooked,veg,veg,166.0,777,6.04,185,149.43,35.57,0.681,0,0,1,100.0,cancelled,3433.64,37.21
+DON00206,REST003,Restaurant_3,cafeteria,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1341.8,raw,nonveg,nonveg,9.47,46,13.27,450,115.88,334.12,0.788,1,1,1,91.48,completed,4032.87,71.63
+DON00207,REST047,Restaurant_47,cafeteria,Delhi,NGO011,Maitri Foundation Delhi,Delhi,12.53,cooked,veg,veg,14.32,50,7.41,359,271.59,87.41,0.837,1,0,1,80.39,expired,43.28,74.26
+DON00208,REST030,Restaurant_30,event,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,779.66,vegetables,veg,veg,62.96,212,20.85,463,308.69,154.31,0.765,1,1,1,82.08,completed,2347.66,68.98
+DON00209,REST032,Restaurant_32,event,Mumbai,NGO007,Robin Hood Army Pune,Pune,146.11,fruits,veg,veg,169.4,415,68.76,176,155.03,20.97,0.9,1,1,1,100.0,completed,443.43,52.37
+DON00210,REST022,Restaurant_22,hotel,Chennai,NGO001,Robin Hood Army Kolkata,Kolkata,1360.8,vegetables,veg,veg,46.9,137,16.92,394,44.72,349.28,0.876,1,1,1,82.74,expired,4088.81,78.31
+DON00211,REST018,Restaurant_18,bakery,Kolkata,NGO003,Feeding India Foundation Delhi,Delhi,1315.54,cooked,veg,veg,21.6,69,7.37,57,30.39,26.61,0.774,1,0,1,88.14,completed,3958.0,44.75
+DON00212,REST026,Restaurant_26,restaurant,Ahmedabad,NGO003,Feeding India Foundation Delhi,Delhi,773.32,bakery,veg,veg,28.19,67,11.25,57,12.5,44.5,0.774,1,0,1,86.11,cancelled,2328.22,46.23
+DON00213,REST029,Restaurant_29,cafeteria,Hyderabad,NGO009,Feeding India Foundation Delhi,Delhi,1258.7,cooked,nonveg,nonveg,8.4,36,2.65,117,95.41,21.59,0.858,1,0,1,78.99,completed,3784.69,60.08
+DON00214,REST050,Restaurant_50,restaurant,Pune,NGO007,Robin Hood Army Pune,Pune,14.3,bakery,veg,veg,34.84,79,20.54,176,115.57,60.43,0.9,1,1,1,67.37,completed,56.46,77.76
+DON00215,REST010,Restaurant_10,restaurant,Hyderabad,NGO003,Feeding India Foundation Delhi,Delhi,1266.44,fruits,nonveg,nonveg,18.87,40,38.34,57,13.9,43.1,0.774,1,0,1,90.43,cancelled,3809.87,56.88
+DON00216,REST036,Restaurant_36,cafeteria,Mumbai,NGO008,Roti Bank Mumbai Chennai,Chennai,1034.59,cooked,veg,veg,24.85,58,2.37,380,104.59,275.41,0.621,1,1,1,72.79,completed,3115.63,70.38
+DON00217,REST042,Restaurant_42,supermarket,Hyderabad,NGO003,Feeding India Foundation Delhi,Delhi,1260.83,bakery,veg,veg,85.02,175,7.16,57,10.15,46.85,0.774,0,0,1,86.71,expired,3795.78,38.05
+DON00218,REST022,Restaurant_22,hotel,Chennai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1362.0,cooked,veg,veg,18.4,68,6.93,80,46.72,33.28,0.811,1,1,0,82.74,completed,4093.16,45.75
+DON00219,REST012,Restaurant_12,cafeteria,Chennai,NGO009,Feeding India Foundation Delhi,Delhi,1773.96,cooked,nonveg,nonveg,5.87,22,3.47,117,77.68,39.32,0.858,1,0,1,80.34,completed,5329.69,59.84
+DON00220,REST009,Restaurant_9,supermarket,Delhi,NGO014,Annakshetra Bangalore,Bangalore,1756.33,cooked,nonveg,nonveg,62.07,241,6.81,332,87.69,244.31,0.821,1,1,1,80.31,completed,5279.44,69.21
+DON00221,REST032,Restaurant_32,event,Mumbai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,444.28,packaged,veg,veg,108.26,274,86.27,97,70.3,26.7,0.831,1,1,1,100.0,completed,1347.77,57.88
+DON00222,REST034,Restaurant_34,event,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,877.11,vegetables,nonveg,nonveg,196.1,451,27.76,97,66.62,30.38,0.831,1,1,1,74.42,completed,2646.29,51.35
+DON00223,REST015,Restaurant_15,hotel,Chennai,NGO019,Akshaya Patra Delhi,Delhi,1756.3,vegetables,veg,veg,27.74,125,32.29,185,140.44,44.56,0.681,1,0,1,67.75,completed,5283.04,44.82
+DON00224,REST002,Restaurant_2,event,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1254.77,packaged,veg,veg,134.47,344,166.56,97,18.89,78.11,0.831,1,1,1,83.62,completed,3770.22,54.58
+DON00225,REST015,Restaurant_15,hotel,Chennai,NGO020,Maitri Foundation Chennai,Chennai,13.14,cooked,veg,veg,10.03,47,3.21,311,247.43,63.57,0.518,1,0,1,67.75,cancelled,47.66,70.24
+DON00226,REST002,Restaurant_2,event,Bangalore,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1238.79,bakery,nonveg,nonveg,166.15,754,21.49,451,59.33,391.67,0.817,1,1,1,83.62,completed,3722.38,65.55
+DON00227,REST020,Restaurant_20,hotel,Mumbai,NGO011,Maitri Foundation Delhi,Delhi,1143.37,cooked,veg,veg,57.43,251,7.76,359,136.66,222.34,0.837,1,0,1,70.88,completed,3444.4,55.99
+DON00228,REST023,Restaurant_23,hotel,Ahmedabad,NGO008,Roti Bank Mumbai Chennai,Chennai,1370.31,fruits,veg,veg,28.92,121,38.14,380,287.98,92.02,0.621,1,0,0,85.68,completed,4124.45,43.51
+DON00229,REST050,Restaurant_50,restaurant,Pune,NGO019,Akshaya Patra Delhi,Delhi,1182.3,cooked,nonveg,nonveg,37.24,182,3.33,185,82.8,102.2,0.681,0,0,1,67.37,completed,3554.29,50.58
+DON00230,REST021,Restaurant_21,bakery,Kolkata,NGO006,Feeding India Foundation Chennai,Chennai,1368.82,dairy,nonveg,nonveg,21.08,84,9.83,486,306.86,179.14,0.712,1,0,0,99.66,completed,4114.98,43.57
+DON00231,REST007,Restaurant_7,hotel,Mumbai,NGO001,Robin Hood Army Kolkata,Kolkata,1663.57,cooked,veg,veg,30.98,77,4.48,394,76.67,317.33,0.876,1,1,1,100.0,cancelled,5003.61,72.35
+DON00232,REST037,Restaurant_37,bakery,Chennai,NGO008,Roti Bank Mumbai Chennai,Chennai,6.7,cooked,veg,veg,21.61,62,3.91,380,52.69,327.31,0.621,1,1,0,87.09,completed,32.41,75.04
+DON00233,REST036,Restaurant_36,cafeteria,Mumbai,NGO003,Feeding India Foundation Delhi,Delhi,1165.68,cooked,nonveg,nonveg,27.33,112,4.59,57,21.49,35.51,0.774,1,0,1,72.79,completed,3505.34,42.33
+DON00234,REST013,Restaurant_13,bakery,Pune,NGO014,Annakshetra Bangalore,Bangalore,751.26,fruits,veg,veg,19.06,53,37.51,332,235.71,96.29,0.821,1,0,0,87.42,cancelled,2260.31,40.73
+DON00235,REST024,Restaurant_24,event,Hyderabad,NGO001,Robin Hood Army Kolkata,Kolkata,1179.43,raw,veg,veg,149.3,567,19.19,394,346.49,47.51,0.876,1,1,1,70.75,completed,3551.71,50.8
+DON00236,REST020,Restaurant_20,hotel,Mumbai,NGO013,Maitri Foundation Bangalore,Bangalore,852.64,bakery,veg,veg,23.25,91,12.98,337,203.27,133.73,0.709,1,0,1,70.88,completed,2567.33,56.54
+DON00237,REST017,Restaurant_17,cafeteria,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,285.22,vegetables,veg,veg,8.78,35,14.32,380,138.89,241.11,0.621,1,1,1,74.87,cancelled,862.94,69.63
+DON00238,REST004,Restaurant_4,hotel,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,746.17,vegetables,veg,veg,36.78,169,23.4,337,65.61,271.39,0.709,0,1,1,100.0,expired,2250.66,71.52
+DON00239,REST033,Restaurant_33,cafeteria,Bangalore,NGO019,Akshaya Patra Delhi,Delhi,1730.04,packaged,nonveg,nonveg,21.94,84,62.43,185,54.44,130.56,0.681,1,0,1,84.87,expired,5203.21,60.87
+DON00240,REST009,Restaurant_9,supermarket,Delhi,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,780.42,raw,nonveg,nonveg,54.83,273,34.58,177,41.19,135.81,0.697,1,0,1,80.31,expired,2346.94,54.03
+DON00241,REST025,Restaurant_25,bakery,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1341.34,raw,veg,veg,9.08,30,43.44,192,51.99,140.01,0.842,1,0,1,79.56,completed,4033.17,59.32
+DON00242,REST010,Restaurant_10,restaurant,Hyderabad,NGO019,Akshaya Patra Delhi,Delhi,1249.36,bakery,veg,veg,37.89,180,16.13,185,151.55,33.45,0.681,1,0,1,90.43,completed,3757.18,41.73
+DON00243,REST025,Restaurant_25,bakery,Kolkata,NGO016,Feeding India Foundation Kolkata,Kolkata,5.29,bakery,veg,veg,6.79,21,17.13,450,159.91,290.09,0.788,1,1,1,79.56,cancelled,27.78,91.37
+DON00244,REST004,Restaurant_4,hotel,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1594.98,packaged,nonveg,nonveg,11.01,49,84.37,450,304.08,145.92,0.788,1,0,1,100.0,completed,4798.63,60.01
+DON00245,REST009,Restaurant_9,supermarket,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,766.83,beverages,veg,veg,86.07,241,44.01,463,177.59,285.41,0.765,1,1,1,80.31,cancelled,2312.89,71.65
+DON00246,REST049,Restaurant_49,hotel,Ahmedabad,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,17.62,packaged,nonveg,nonveg,35.76,88,85.33,229,113.26,115.74,0.763,1,1,1,88.44,cancelled,58.14,79.31
+DON00247,REST013,Restaurant_13,bakery,Pune,NGO007,Robin Hood Army Pune,Pune,23.97,vegetables,veg,veg,13.04,62,28.91,176,119.82,56.18,0.9,1,1,1,87.42,completed,78.14,79.33
+DON00248,REST002,Restaurant_2,event,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,273.11,raw,veg,veg,76.64,353,33.13,380,235.67,144.33,0.621,1,0,1,83.62,completed,831.21,54.73
+DON00249,REST019,Restaurant_19,event,Pune,NGO001,Robin Hood Army Kolkata,Kolkata,1577.89,raw,veg,veg,135.84,664,42.86,394,150.55,243.45,0.876,1,1,1,75.92,completed,4738.87,62.97
+DON00250,REST050,Restaurant_50,restaurant,Pune,NGO001,Robin Hood Army Kolkata,Kolkata,1586.27,bakery,veg,veg,11.06,48,10.03,394,162.85,231.15,0.876,1,1,1,67.37,completed,4766.57,71.7
+DON00251,REST025,Restaurant_25,bakery,Kolkata,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1618.75,bakery,veg,veg,9.65,34,17.22,97,41.94,55.06,0.831,1,1,0,79.56,expired,4869.64,58.34
+DON00252,REST036,Restaurant_36,cafeteria,Mumbai,NGO020,Maitri Foundation Chennai,Chennai,1030.75,dairy,veg,veg,7.7,16,11.91,311,120.52,190.48,0.518,1,0,1,72.79,completed,3106.17,54.25
+DON00253,REST020,Restaurant_20,hotel,Mumbai,NGO007,Robin Hood Army Pune,Pune,136.15,cooked,nonveg,nonveg,54.98,242,6.81,176,73.92,102.08,0.9,1,1,1,70.88,completed,419.99,64.14
+DON00254,REST019,Restaurant_19,event,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1182.99,packaged,veg,veg,160.51,601,167.37,117,28.92,88.08,0.858,1,1,1,75.92,completed,3560.35,54.87
+DON00255,REST031,Restaurant_31,restaurant,Chennai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1375.74,bakery,veg,veg,34.42,159,9.26,97,79.73,17.27,0.831,1,1,1,78.98,cancelled,4139.86,54.85
+DON00256,REST012,Restaurant_12,cafeteria,Chennai,NGO011,Maitri Foundation Delhi,Delhi,1775.79,fruits,veg,veg,10.58,48,44.18,359,68.4,290.6,0.837,1,0,1,80.34,completed,5333.55,57.08
+DON00257,REST004,Restaurant_4,hotel,Pune,NGO019,Akshaya Patra Delhi,Delhi,1176.04,bakery,veg,veg,33.61,86,8.16,185,65.76,119.24,0.681,1,0,1,100.0,cancelled,3534.63,59.88
+DON00258,REST013,Restaurant_13,bakery,Pune,NGO011,Maitri Foundation Delhi,Delhi,1166.88,raw,veg,veg,22.95,77,23.39,359,117.56,241.44,0.837,1,1,1,87.42,completed,3507.41,73.6
+DON00259,REST041,Restaurant_41,cafeteria,Pune,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,513.07,cooked,veg,veg,24.03,60,6.59,177,89.98,87.02,0.697,0,0,1,92.38,completed,1550.55,58.56
+DON00260,REST026,Restaurant_26,restaurant,Ahmedabad,NGO014,Annakshetra Bangalore,Bangalore,1251.32,beverages,veg,veg,6.32,16,41.91,332,295.06,36.94,0.821,1,0,1,86.11,completed,3765.72,62.7
+DON00261,REST041,Restaurant_41,cafeteria,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,911.61,cooked,nonveg,nonveg,12.8,29,5.02,380,248.94,131.06,0.621,0,1,0,92.38,expired,2744.38,56.91
+DON00262,REST034,Restaurant_34,event,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,508.21,bakery,veg,veg,153.02,367,23.93,311,157.94,153.06,0.518,1,0,1,74.42,expired,1537.75,39.99
+DON00263,REST002,Restaurant_2,event,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,273.11,cooked,nonveg,nonveg,81.68,168,5.03,380,304.56,75.44,0.621,1,1,1,83.62,completed,830.73,58.35
+DON00264,REST050,Restaurant_50,restaurant,Pune,NGO018,Akshaya Patra Chennai,Chennai,913.11,dairy,veg,veg,6.68,15,10.69,192,165.39,26.61,0.842,1,0,1,67.37,completed,2746.86,58.71
+DON00265,REST045,Restaurant_45,restaurant,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,522.06,cooked,nonveg,nonveg,5.33,17,2.61,451,218.17,232.83,0.817,1,1,1,70.21,completed,1580.17,76.76
+DON00266,REST033,Restaurant_33,cafeteria,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,280.01,cooked,veg,veg,7.66,19,3.2,311,214.47,96.53,0.518,1,0,1,84.87,completed,847.98,54.24
+DON00267,REST003,Restaurant_3,cafeteria,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1758.67,bakery,veg,veg,28.33,84,6.05,192,69.64,122.36,0.842,1,1,1,91.48,completed,5282.5,70.05
+DON00268,REST006,Restaurant_6,supermarket,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,504.84,cooked,nonveg,nonveg,92.38,363,4.74,229,27.06,201.94,0.763,0,1,1,82.66,cancelled,1528.26,58.67
+DON00269,REST019,Restaurant_19,event,Pune,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,533.7,vegetables,veg,veg,160.78,367,30.2,97,83.74,13.26,0.831,1,1,1,75.92,completed,1609.67,45.08
+DON00270,REST029,Restaurant_29,cafeteria,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,516.99,cooked,nonveg,nonveg,14.32,43,2.68,311,180.32,130.68,0.518,1,0,1,78.99,completed,1560.75,54.5
+DON00271,REST027,Restaurant_27,event,Bangalore,NGO006,Feeding India Foundation Chennai,Chennai,285.4,cooked,nonveg,nonveg,58.8,283,2.96,486,275.65,210.35,0.712,1,1,1,73.49,completed,863.02,67.19
+DON00272,REST025,Restaurant_25,bakery,Kolkata,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1618.75,dairy,nonveg,nonveg,22.36,93,11.13,97,49.81,47.19,0.831,1,1,1,79.56,completed,4861.88,65.79
+DON00273,REST042,Restaurant_42,supermarket,Hyderabad,NGO011,Maitri Foundation Delhi,Delhi,1258.51,cooked,nonveg,nonveg,61.99,262,6.34,359,258.77,100.23,0.837,1,0,1,86.71,completed,3787.42,51.85
+DON00274,REST040,Restaurant_40,bakery,Bangalore,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1230.27,raw,nonveg,nonveg,13.6,54,35.09,80,62.49,17.51,0.811,1,0,1,86.97,completed,3695.91,54.02
+DON00275,REST011,Restaurant_11,restaurant,Kolkata,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1612.92,vegetables,veg,veg,35.43,78,23.8,229,161.97,67.03,0.763,0,0,1,80.37,completed,4850.19,49.13
+DON00276,REST026,Restaurant_26,restaurant,Ahmedabad,NGO008,Roti Bank Mumbai Chennai,Chennai,1371.46,cooked,veg,veg,25.06,56,4.99,380,245.92,134.08,0.621,1,1,1,86.11,completed,4123.43,68.09
+DON00277,REST003,Restaurant_3,cafeteria,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1758.67,bakery,veg,veg,24.79,121,17.48,192,36.08,155.92,0.842,1,1,1,91.48,completed,5284.42,69.88
+DON00278,REST004,Restaurant_4,hotel,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,918.44,vegetables,veg,veg,48.37,183,29.2,380,231.56,148.44,0.621,0,1,1,100.0,completed,2760.33,67.69
+DON00279,REST023,Restaurant_23,hotel,Ahmedabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,14.79,bakery,veg,veg,15.32,71,14.86,463,112.29,350.71,0.765,1,1,1,85.68,completed,51.32,79.94
+DON00280,REST008,Restaurant_8,hotel,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,15.85,cooked,nonveg,nonveg,19.53,58,6.54,337,290.76,46.24,0.709,1,1,1,92.67,completed,61.46,84.43
+DON00281,REST030,Restaurant_30,event,Delhi,NGO019,Akshaya Patra Delhi,Delhi,21.13,beverages,veg,veg,124.82,448,26.33,185,28.07,156.93,0.681,1,0,1,82.08,completed,77.59,57.33
+DON00282,REST012,Restaurant_12,cafeteria,Chennai,NGO019,Akshaya Patra Delhi,Delhi,1759.7,cooked,nonveg,nonveg,7.59,30,5.64,185,118.87,66.13,0.681,1,0,1,80.34,completed,5291.02,56.44
+DON00283,REST016,Restaurant_16,event,Hyderabad,NGO009,Feeding India Foundation Delhi,Delhi,1258.45,raw,veg,veg,94.13,415,16.97,117,48.9,68.1,0.858,1,1,1,79.38,cancelled,3785.81,51.2
+DON00284,REST021,Restaurant_21,bakery,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1337.63,dairy,veg,veg,16.73,48,6.76,192,69.52,122.48,0.842,1,0,1,99.66,expired,4022.93,65.45
+DON00285,REST045,Restaurant_45,restaurant,Pune,NGO011,Maitri Foundation Delhi,Delhi,1187.74,fruits,veg,veg,24.68,92,69.25,359,119.15,239.85,0.837,1,0,1,70.21,completed,3577.0,58.05
+DON00286,REST028,Restaurant_28,supermarket,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1314.49,bakery,veg,veg,31.63,126,9.6,394,118.14,275.86,0.876,1,1,1,88.76,completed,3956.86,76.35
+DON00287,REST045,Restaurant_45,restaurant,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,533.73,cooked,veg,veg,17.55,58,5.7,463,166.49,296.51,0.765,1,1,1,70.21,completed,1610.09,64.89
+DON00288,REST033,Restaurant_33,cafeteria,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1236.64,fruits,veg,veg,14.54,47,61.83,463,162.92,300.08,0.765,0,1,1,84.87,completed,3716.96,64.34
+DON00289,REST050,Restaurant_50,restaurant,Pune,NGO015,Feeding India Foundation Chennai,Chennai,893.81,vegetables,nonveg,nonveg,29.66,116,30.12,177,81.9,95.1,0.808,1,1,1,67.37,expired,2689.37,69.83
+DON00290,REST012,Restaurant_12,cafeteria,Chennai,NGO003,Feeding India Foundation Delhi,Delhi,1777.52,cooked,veg,veg,17.85,55,4.57,57,25.92,31.08,0.774,1,0,1,80.34,completed,5340.87,50.53
+DON00291,REST046,Restaurant_46,restaurant,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,505.19,cooked,nonveg,nonveg,25.89,111,5.75,451,101.7,349.3,0.817,1,1,1,77.8,completed,1521.3,69.6
+DON00292,REST046,Restaurant_46,restaurant,Pune,NGO011,Maitri Foundation Delhi,Delhi,1168.57,bakery,nonveg,nonveg,23.22,101,8.87,359,167.13,191.87,0.837,1,1,1,77.8,cancelled,3517.35,73.02
+DON00293,REST022,Restaurant_22,hotel,Chennai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1372.0,cooked,nonveg,nonveg,40.91,140,5.37,97,28.93,68.07,0.831,0,1,1,82.74,completed,4123.42,54.48
+DON00294,REST042,Restaurant_42,supermarket,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,514.64,packaged,veg,veg,23.19,107,93.76,311,81.8,229.2,0.518,1,1,1,86.71,completed,1549.16,68.42
+DON00295,REST034,Restaurant_34,event,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,877.11,bakery,veg,veg,123.02,355,17.73,97,62.44,34.56,0.831,0,1,0,74.42,expired,2644.05,32.99
+DON00296,REST035,Restaurant_35,hotel,Chennai,NGO001,Robin Hood Army Kolkata,Kolkata,1357.7,dairy,veg,veg,41.48,109,9.48,394,91.2,302.8,0.876,1,1,1,93.23,cancelled,4085.51,74.63
+DON00297,REST028,Restaurant_28,supermarket,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,11.47,fruits,veg,veg,56.74,169,28.2,57,48.83,8.17,0.774,1,0,1,88.76,completed,41.68,58.16
+DON00298,REST017,Restaurant_17,cafeteria,Bangalore,NGO014,Annakshetra Bangalore,Bangalore,20.8,raw,veg,veg,15.83,32,36.24,332,156.75,175.25,0.821,1,1,1,74.87,cancelled,73.25,75.0
+DON00299,REST045,Restaurant_45,restaurant,Pune,NGO003,Feeding India Foundation Delhi,Delhi,1193.14,raw,veg,veg,15.14,61,33.84,57,38.46,18.54,0.774,1,1,1,70.21,cancelled,3584.72,53.32
+DON00300,REST011,Restaurant_11,restaurant,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1344.72,cooked,nonveg,nonveg,32.89,149,3.77,192,75.41,116.59,0.842,1,1,1,80.37,expired,4047.82,75.29
+DON00301,REST042,Restaurant_42,supermarket,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,875.61,beverages,veg,veg,89.98,218,26.01,97,42.86,54.14,0.831,1,1,1,86.71,completed,2633.93,56.99
+DON00302,REST048,Restaurant_48,cafeteria,Pune,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,538.69,cooked,nonveg,nonveg,26.29,63,3.1,97,39.43,57.57,0.831,0,1,1,95.57,completed,1626.73,60.23
+DON00303,REST004,Restaurant_4,hotel,Pune,NGO018,Akshaya Patra Chennai,Chennai,925.45,bakery,veg,veg,24.53,54,7.77,192,61.35,130.65,0.842,1,1,1,100.0,completed,2787.91,78.08
+DON00304,REST007,Restaurant_7,hotel,Mumbai,NGO010,Annakshetra Ahmedabad,Ahmedabad,441.92,dairy,nonveg,nonveg,25.89,86,8.93,463,303.48,159.52,0.765,1,1,1,100.0,completed,1333.93,73.0
+DON00305,REST028,Restaurant_28,supermarket,Delhi,NGO006,Feeding India Foundation Chennai,Chennai,1777.85,cooked,veg,veg,37.72,159,4.62,486,110.77,375.23,0.712,1,1,1,88.76,cancelled,5343.18,74.53
+DON00306,REST023,Restaurant_23,hotel,Ahmedabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,14.79,bakery,veg,veg,42.28,94,11.05,463,110.59,352.41,0.765,1,1,1,85.68,completed,55.63,84.1
+DON00307,REST047,Restaurant_47,cafeteria,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,11.1,packaged,nonveg,nonveg,20.79,92,117.47,57,16.22,40.78,0.774,0,0,1,80.39,completed,47.25,68.78
+DON00308,REST035,Restaurant_35,hotel,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1354.36,fruits,veg,veg,29.62,138,52.3,450,96.42,353.58,0.788,1,1,1,93.23,completed,4071.71,77.46
+DON00309,REST001,Restaurant_1,restaurant,Delhi,NGO008,Roti Bank Mumbai Chennai,Chennai,1779.49,vegetables,veg,veg,26.49,66,24.34,380,206.35,173.65,0.621,1,1,1,89.97,completed,5353.15,69.46
+DON00310,REST048,Restaurant_48,cafeteria,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1579.48,packaged,veg,veg,24.04,64,79.72,450,320.75,129.25,0.788,1,0,1,95.57,cancelled,4747.33,63.35
+DON00311,REST030,Restaurant_30,event,Delhi,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,793.21,cooked,nonveg,nonveg,65.48,321,5.8,177,120.57,56.43,0.697,1,0,1,82.08,completed,2388.4,45.85
+DON00312,REST025,Restaurant_25,bakery,Kolkata,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1618.75,bakery,veg,veg,4.71,12,23.51,97,70.0,27.0,0.831,1,1,1,79.56,completed,4869.17,75.38
+DON00313,REST039,Restaurant_39,hotel,Bangalore,NGO001,Robin Hood Army Kolkata,Kolkata,1555.88,bakery,veg,veg,18.28,40,17.58,394,287.93,106.07,0.876,1,1,1,71.72,completed,4673.83,68.04
+DON00314,REST015,Restaurant_15,hotel,Chennai,NGO014,Annakshetra Bangalore,Bangalore,289.04,vegetables,veg,veg,34.08,117,17.06,332,255.97,76.03,0.821,0,0,1,67.75,completed,877.85,49.92
+DON00315,REST011,Restaurant_11,restaurant,Kolkata,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1611.52,dairy,veg,veg,25.03,54,6.07,451,340.94,110.06,0.817,1,0,1,80.37,completed,4839.76,62.38
+DON00316,REST047,Restaurant_47,cafeteria,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,767.21,packaged,veg,veg,20.16,68,105.8,463,335.45,127.55,0.765,0,1,1,80.39,completed,2314.29,60.41
+DON00317,REST040,Restaurant_40,bakery,Bangalore,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1222.79,cooked,nonveg,nonveg,10.54,35,5.54,229,164.0,65.0,0.763,0,1,1,86.97,completed,3681.97,62.78
+DON00318,REST033,Restaurant_33,cafeteria,Bangalore,NGO014,Annakshetra Bangalore,Bangalore,27.54,vegetables,veg,veg,9.44,44,26.4,332,65.67,266.33,0.821,1,0,1,84.87,completed,94.23,55.63
+DON00319,REST039,Restaurant_39,hotel,Bangalore,NGO018,Akshaya Patra Chennai,Chennai,296.06,vegetables,veg,veg,48.74,192,24.53,192,115.91,76.09,0.842,1,1,0,71.72,completed,901.2,45.19
+DON00320,REST050,Restaurant_50,restaurant,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,733.86,raw,nonveg,nonveg,36.78,165,32.74,337,188.59,148.41,0.709,1,1,1,67.37,expired,2207.41,70.98
+DON00321,REST039,Restaurant_39,hotel,Bangalore,NGO018,Akshaya Patra Chennai,Chennai,296.06,raw,veg,veg,45.46,198,32.81,192,154.7,37.3,0.842,1,0,0,71.72,completed,896.34,33.57
+DON00322,REST024,Restaurant_24,event,Hyderabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,879.6,cooked,nonveg,nonveg,88.04,401,4.54,80,48.6,31.4,0.811,1,1,1,70.75,cancelled,2647.93,52.78
+DON00323,REST036,Restaurant_36,cafeteria,Mumbai,NGO016,Feeding India Foundation Kolkata,Kolkata,1676.54,cooked,veg,veg,17.09,84,5.47,450,126.29,323.71,0.788,0,1,1,72.79,cancelled,5035.81,70.04
+DON00324,REST015,Restaurant_15,hotel,Chennai,NGO015,Feeding India Foundation Chennai,Chennai,16.49,vegetables,nonveg,nonveg,15.01,52,30.87,177,45.9,131.1,0.808,1,1,1,67.75,completed,58.37,76.97
+DON00325,REST041,Restaurant_41,cafeteria,Pune,NGO001,Robin Hood Army Kolkata,Kolkata,1576.34,vegetables,veg,veg,16.79,63,14.12,394,271.67,122.33,0.876,1,1,1,92.38,completed,4743.31,67.89
+DON00326,REST026,Restaurant_26,restaurant,Ahmedabad,NGO020,Maitri Foundation Chennai,Chennai,1362.82,fruits,veg,veg,38.72,84,61.13,311,236.29,74.71,0.518,0,1,1,86.11,cancelled,4102.76,56.48
+DON00327,REST034,Restaurant_34,event,Hyderabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,877.35,cooked,nonveg,nonveg,126.58,518,5.69,463,167.04,295.96,0.765,1,1,1,74.42,expired,2637.91,66.83
+DON00328,REST018,Restaurant_18,bakery,Kolkata,NGO013,Maitri Foundation Bangalore,Bangalore,1566.7,raw,veg,veg,15.89,56,38.53,337,284.8,52.2,0.709,1,1,0,88.14,cancelled,4714.25,55.81
+DON00329,REST023,Restaurant_23,hotel,Ahmedabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,24.52,beverages,veg,veg,40.32,104,68.63,97,42.69,54.31,0.831,1,1,1,85.68,completed,79.3,59.22
+DON00330,REST019,Restaurant_19,event,Pune,NGO011,Maitri Foundation Delhi,Delhi,1181.55,packaged,nonveg,nonveg,193.51,895,145.58,359,157.99,201.01,0.837,1,0,1,75.92,completed,3557.35,45.62
+DON00331,REST049,Restaurant_49,hotel,Ahmedabad,NGO011,Maitri Foundation Delhi,Delhi,766.11,beverages,veg,veg,33.04,124,25.31,359,289.71,69.29,0.837,1,1,0,88.44,expired,2310.1,47.28
+DON00332,REST015,Restaurant_15,hotel,Chennai,NGO011,Maitri Foundation Delhi,Delhi,1772.43,raw,veg,veg,36.78,150,21.48,359,240.59,118.41,0.837,1,1,1,67.75,completed,5327.83,72.15
+DON00333,REST012,Restaurant_12,cafeteria,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1369.97,cooked,veg,veg,19.34,49,6.48,450,70.11,379.89,0.788,1,1,1,80.34,completed,4117.34,72.01
+DON00334,REST017,Restaurant_17,cafeteria,Bangalore,NGO007,Robin Hood Army Pune,Pune,709.66,cooked,nonveg,nonveg,25.91,79,6.67,176,141.52,34.48,0.9,1,1,0,74.87,completed,2134.03,42.54
+DON00335,REST035,Restaurant_35,hotel,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1376.72,vegetables,veg,veg,25.77,120,33.14,177,77.95,99.05,0.697,1,0,1,93.23,cancelled,4140.28,57.75
+DON00336,REST026,Restaurant_26,restaurant,Ahmedabad,NGO008,Roti Bank Mumbai Chennai,Chennai,1371.46,vegetables,veg,veg,23.4,76,34.55,380,332.1,47.9,0.621,1,1,1,86.11,cancelled,4123.97,60.29
+DON00337,REST008,Restaurant_8,hotel,Bangalore,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1211.67,bakery,veg,veg,10.59,27,16.46,229,146.48,82.52,0.763,1,0,1,92.67,completed,3642.39,59.71
+DON00338,REST031,Restaurant_31,restaurant,Chennai,NGO020,Maitri Foundation Chennai,Chennai,15.12,cooked,veg,veg,19.84,64,6.51,311,189.07,121.93,0.518,1,0,1,78.98,completed,60.15,71.34
+DON00339,REST044,Restaurant_44,bakery,Delhi,NGO008,Roti Bank Mumbai Chennai,Chennai,1762.61,vegetables,veg,veg,20.69,75,32.55,380,282.4,97.6,0.621,1,1,1,81.99,completed,5292.93,66.45
+DON00340,REST027,Restaurant_27,event,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1566.01,cooked,nonveg,nonveg,144.6,520,3.89,450,229.82,220.18,0.788,1,1,1,73.49,completed,4704.02,61.89
+DON00341,REST011,Restaurant_11,restaurant,Kolkata,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1632.36,cooked,veg,veg,34.36,78,6.47,177,122.52,54.48,0.697,1,0,1,80.37,cancelled,4905.53,46.98
+DON00342,REST027,Restaurant_27,event,Bangalore,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1238.35,raw,veg,veg,140.84,525,35.4,80,37.54,42.46,0.811,1,0,1,73.49,completed,3725.16,38.09
+DON00343,REST050,Restaurant_50,restaurant,Pune,NGO015,Feeding India Foundation Chennai,Chennai,893.81,packaged,veg,veg,15.03,58,65.38,177,135.57,41.43,0.808,1,1,1,67.37,completed,2692.14,67.87
+DON00344,REST005,Restaurant_5,event,Pune,NGO003,Feeding India Foundation Delhi,Delhi,1181.22,cooked,veg,veg,97.53,280,3.6,57,21.9,35.1,0.774,1,0,1,82.66,cancelled,3552.29,38.3
+DON00345,REST038,Restaurant_38,restaurant,Delhi,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,786.27,beverages,veg,veg,11.44,23,58.93,229,84.82,144.18,0.763,1,1,1,65.4,completed,2365.49,67.51
+DON00346,REST007,Restaurant_7,hotel,Mumbai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,426.05,cooked,nonveg,nonveg,37.42,77,4.38,80,23.04,56.96,0.811,1,1,0,100.0,completed,1289.68,44.66
+DON00347,REST025,Restaurant_25,bakery,Kolkata,NGO010,Annakshetra Ahmedabad,Ahmedabad,1626.03,cooked,nonveg,nonveg,12.75,30,5.16,463,353.51,109.49,0.765,1,1,0,79.56,expired,4891.73,61.5
+DON00348,REST030,Restaurant_30,event,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1765.83,packaged,veg,veg,70.27,340,112.71,192,82.05,109.95,0.842,1,1,1,82.08,cancelled,5306.83,62.17
+DON00349,REST041,Restaurant_41,cafeteria,Pune,NGO018,Akshaya Patra Chennai,Chennai,918.14,cooked,veg,veg,18.49,81,4.65,192,116.62,75.38,0.842,1,1,1,92.38,completed,2767.59,70.56
+DON00350,REST009,Restaurant_9,supermarket,Delhi,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,757.17,cooked,veg,veg,75.02,260,6.53,97,64.05,32.95,0.831,1,1,1,80.31,completed,2284.47,54.91
+DON00351,REST036,Restaurant_36,cafeteria,Mumbai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,456.4,cooked,nonveg,nonveg,15.93,43,6.29,97,37.17,59.83,0.831,1,1,1,72.79,completed,1380.44,70.26
+DON00352,REST034,Restaurant_34,event,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,508.21,vegetables,veg,veg,92.7,392,31.41,311,177.17,133.83,0.518,1,0,1,74.42,completed,1535.99,44.58
+DON00353,REST040,Restaurant_40,bakery,Bangalore,NGO015,Feeding India Foundation Chennai,Chennai,279.23,cooked,nonveg,nonveg,7.13,14,2.3,177,83.55,93.45,0.808,0,1,1,86.97,completed,849.85,68.62
+DON00354,REST047,Restaurant_47,cafeteria,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1318.58,cooked,veg,veg,17.34,52,3.87,394,102.61,291.39,0.876,1,1,1,80.39,cancelled,3964.04,74.07
+DON00355,REST049,Restaurant_49,hotel,Ahmedabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,11.8,cooked,nonveg,nonveg,13.57,46,3.15,451,102.27,348.73,0.817,1,1,1,88.44,completed,48.07,85.59
+DON00356,REST016,Restaurant_16,event,Hyderabad,NGO013,Maitri Foundation Bangalore,Bangalore,510.8,vegetables,veg,veg,160.64,337,23.06,337,95.44,241.56,0.709,1,1,1,79.38,completed,1544.21,58.33
+DON00357,REST020,Restaurant_20,hotel,Mumbai,NGO011,Maitri Foundation Delhi,Delhi,1143.37,cooked,nonveg,nonveg,47.24,172,2.73,359,184.89,174.11,0.837,1,0,1,70.88,completed,3441.77,57.63
+DON00358,REST008,Restaurant_8,hotel,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,281.5,dairy,veg,veg,18.37,51,4.96,380,102.1,277.9,0.621,0,1,0,92.67,cancelled,854.25,43.57
+DON00359,REST039,Restaurant_39,hotel,Bangalore,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1229.35,raw,veg,veg,17.88,40,34.27,451,70.05,380.95,0.817,1,1,1,71.72,completed,3699.5,65.79
+DON00360,REST045,Restaurant_45,restaurant,Pune,NGO018,Akshaya Patra Chennai,Chennai,909.46,vegetables,veg,veg,13.14,64,30.93,192,56.57,135.43,0.842,1,1,1,70.21,completed,2740.28,74.55
+DON00361,REST023,Restaurant_23,hotel,Ahmedabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,19.41,cooked,veg,veg,45.33,166,5.26,451,229.07,221.93,0.817,1,1,1,85.68,completed,67.93,85.49
+DON00362,REST039,Restaurant_39,hotel,Bangalore,NGO018,Akshaya Patra Chennai,Chennai,296.06,cooked,veg,veg,32.47,144,5.25,192,103.05,88.95,0.842,1,1,1,71.72,completed,902.01,68.11
+DON00363,REST040,Restaurant_40,bakery,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1244.95,vegetables,veg,veg,18.86,74,24.93,97,57.23,39.77,0.831,1,1,1,86.97,completed,3745.99,67.8
+DON00364,REST021,Restaurant_21,bakery,Kolkata,NGO014,Annakshetra Bangalore,Bangalore,1574.61,dairy,veg,veg,14.51,31,10.68,332,264.33,67.67,0.821,1,0,1,99.66,completed,4729.81,62.11
+DON00365,REST037,Restaurant_37,bakery,Chennai,NGO013,Maitri Foundation Bangalore,Bangalore,277.78,fruits,veg,veg,18.43,51,41.58,337,139.93,197.07,0.709,1,0,0,87.09,completed,843.25,53.04
+DON00366,REST006,Restaurant_6,supermarket,Pune,NGO015,Feeding India Foundation Chennai,Chennai,894.78,vegetables,veg,veg,64.64,311,21.98,177,107.04,69.96,0.808,1,1,1,82.66,completed,2689.74,61.92
+DON00367,REST005,Restaurant_5,event,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,520.81,cooked,veg,veg,127.92,294,3.39,463,273.97,189.03,0.765,1,1,1,82.66,completed,1576.9,60.38
+DON00368,REST036,Restaurant_36,cafeteria,Mumbai,NGO018,Akshaya Patra Chennai,Chennai,1042.29,raw,veg,veg,20.97,64,28.51,192,70.62,121.38,0.842,1,0,1,72.79,completed,3135.89,55.84
+DON00369,REST022,Restaurant_22,hotel,Chennai,NGO006,Feeding India Foundation Chennai,Chennai,18.52,bakery,veg,veg,56.68,266,15.9,486,49.82,436.18,0.712,1,1,1,82.74,completed,68.84,75.14
+DON00370,REST021,Restaurant_21,bakery,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1350.4,cooked,veg,veg,11.25,41,6.47,311,190.33,120.67,0.518,1,0,1,99.66,completed,4056.54,58.75
+DON00371,REST019,Restaurant_19,event,Pune,NGO020,Maitri Foundation Chennai,Chennai,899.59,cooked,veg,veg,183.55,370,7.91,311,226.45,84.55,0.518,1,0,1,75.92,expired,2711.98,36.57
+DON00372,REST036,Restaurant_36,cafeteria,Mumbai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,432.81,bakery,nonveg,nonveg,8.87,18,12.4,229,180.74,48.26,0.763,1,0,1,72.79,completed,1311.54,53.64
+DON00373,REST006,Restaurant_6,supermarket,Pune,NGO019,Akshaya Patra Delhi,Delhi,1169.56,raw,nonveg,nonveg,78.74,328,40.54,185,140.91,44.09,0.681,1,1,1,82.66,completed,3522.74,51.87
+DON00374,REST039,Restaurant_39,hotel,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1242.44,cooked,nonveg,nonveg,29.08,126,7.53,463,292.84,170.16,0.765,1,1,1,71.72,expired,3733.52,66.58
+DON00375,REST050,Restaurant_50,restaurant,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,906.04,fruits,veg,veg,37.5,146,54.35,380,325.55,54.45,0.621,1,0,1,67.37,completed,2726.39,50.69
+DON00376,REST045,Restaurant_45,restaurant,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,902.47,cooked,nonveg,nonveg,39.91,196,6.52,380,167.12,212.88,0.621,1,1,0,70.21,cancelled,2713.9,55.88
+DON00377,REST022,Restaurant_22,hotel,Chennai,NGO003,Feeding India Foundation Delhi,Delhi,1768.6,bakery,veg,veg,37.41,104,13.17,57,31.49,25.51,0.774,1,0,1,82.74,completed,5312.77,43.54
+DON00378,REST026,Restaurant_26,restaurant,Ahmedabad,NGO019,Akshaya Patra Delhi,Delhi,768.16,cooked,nonveg,nonveg,30.75,84,2.43,185,51.54,133.46,0.681,1,0,1,86.11,completed,2316.19,62.86
+DON00379,REST028,Restaurant_28,supermarket,Delhi,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,763.96,cooked,veg,veg,67.51,139,3.83,97,10.66,86.34,0.831,1,1,1,88.76,completed,2298.35,60.95
+DON00380,REST003,Restaurant_3,cafeteria,Delhi,NGO008,Roti Bank Mumbai Chennai,Chennai,1773.33,cooked,veg,veg,23.94,109,2.67,380,325.42,54.58,0.621,1,1,1,91.48,cancelled,5333.18,62.97
+DON00381,REST001,Restaurant_1,restaurant,Delhi,NGO011,Maitri Foundation Delhi,Delhi,3.97,fruits,veg,veg,20.75,42,34.03,359,168.58,190.42,0.837,1,0,1,89.97,completed,21.74,86.63
+DON00382,REST047,Restaurant_47,cafeteria,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,768.85,fruits,veg,veg,14.42,68,49.29,451,313.73,137.27,0.817,1,1,0,80.39,completed,2314.26,57.82
+DON00383,REST030,Restaurant_30,event,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1324.06,cooked,nonveg,nonveg,149.45,708,4.16,394,320.59,73.41,0.876,1,1,1,82.08,completed,3986.99,52.13
+DON00384,REST033,Restaurant_33,cafeteria,Bangalore,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1224.97,packaged,veg,veg,19.93,45,71.87,80,10.13,69.87,0.811,1,1,1,84.87,completed,3689.14,71.02
+DON00385,REST020,Restaurant_20,hotel,Mumbai,NGO011,Maitri Foundation Delhi,Delhi,1143.37,bakery,veg,veg,10.92,44,12.4,359,236.27,122.73,0.837,1,1,1,70.88,completed,3435.73,67.83
+DON00386,REST017,Restaurant_17,cafeteria,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,15.65,packaged,nonveg,nonveg,5.74,21,81.62,337,262.4,74.6,0.709,1,0,1,74.87,completed,55.77,65.39
+DON00387,REST044,Restaurant_44,bakery,Delhi,NGO020,Maitri Foundation Chennai,Chennai,1747.23,packaged,veg,veg,12.18,45,99.18,311,202.18,108.82,0.518,1,1,1,81.99,completed,5253.22,71.15
+DON00388,REST038,Restaurant_38,restaurant,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1762.24,fruits,veg,veg,9.83,39,67.13,192,33.09,158.91,0.842,1,1,1,65.4,cancelled,5298.29,75.69
+DON00389,REST037,Restaurant_37,bakery,Chennai,NGO006,Feeding India Foundation Chennai,Chennai,10.42,cooked,veg,veg,23.87,56,3.91,486,95.4,390.6,0.712,1,1,1,87.09,cancelled,40.39,82.95
+DON00390,REST027,Restaurant_27,event,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1250.14,raw,nonveg,nonveg,184.12,883,21.86,463,128.12,334.88,0.765,1,1,1,73.49,cancelled,3761.53,63.81
+DON00391,REST018,Restaurant_18,bakery,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1362.25,bakery,veg,veg,8.11,32,12.47,311,108.69,202.31,0.518,1,0,1,88.14,completed,4098.86,55.04
+DON00392,REST024,Restaurant_24,event,Hyderabad,NGO006,Feeding India Foundation Chennai,Chennai,527.7,packaged,veg,veg,70.63,182,51.87,486,140.15,345.85,0.712,1,1,0,70.75,completed,1595.53,52.73
+DON00393,REST013,Restaurant_13,bakery,Pune,NGO007,Robin Hood Army Pune,Pune,23.97,cooked,nonveg,nonveg,24.68,113,4.94,176,112.65,63.35,0.9,1,1,1,87.42,completed,77.32,73.1
+DON00394,REST048,Restaurant_48,cafeteria,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,728.57,fruits,veg,veg,28.48,105,49.74,337,130.38,206.62,0.709,0,0,1,95.57,completed,2195.27,52.06
+DON00395,REST003,Restaurant_3,cafeteria,Delhi,NGO008,Roti Bank Mumbai Chennai,Chennai,1773.33,bakery,veg,veg,23.38,85,15.29,380,150.28,229.72,0.621,1,1,0,91.48,completed,5328.02,55.51
+DON00396,REST019,Restaurant_19,event,Pune,NGO015,Feeding India Foundation Chennai,Chennai,891.61,cooked,veg,veg,187.85,764,7.42,177,93.66,83.34,0.808,0,1,1,75.92,completed,2681.63,46.13
+DON00397,REST038,Restaurant_38,restaurant,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1762.24,cooked,veg,veg,20.78,52,5.54,192,63.34,128.66,0.842,1,1,1,65.4,completed,5298.64,70.78
+DON00398,REST046,Restaurant_46,restaurant,Pune,NGO006,Feeding India Foundation Chennai,Chennai,924.27,fruits,veg,veg,9.0,30,41.42,486,233.74,252.26,0.712,1,1,1,77.8,completed,2787.31,69.75
+DON00399,REST025,Restaurant_25,bakery,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1341.34,raw,nonveg,nonveg,23.07,85,35.74,192,149.75,42.25,0.842,1,0,1,79.56,completed,4033.22,50.87
+DON00400,REST020,Restaurant_20,hotel,Mumbai,NGO015,Feeding India Foundation Chennai,Chennai,1016.8,cooked,veg,veg,54.93,268,2.02,177,50.92,126.08,0.808,1,1,0,70.88,completed,3063.49,47.75
+DON00401,REST039,Restaurant_39,hotel,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1554.12,cooked,veg,veg,33.79,109,2.48,450,188.96,261.04,0.788,1,1,1,71.72,completed,4672.93,68.32
+DON00402,REST014,Restaurant_14,supermarket,Delhi,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,781.1,cooked,veg,veg,47.92,116,2.19,177,77.44,99.56,0.697,1,0,1,65.87,completed,2349.38,52.67
+DON00403,REST012,Restaurant_12,cafeteria,Chennai,NGO006,Feeding India Foundation Chennai,Chennai,11.84,fruits,veg,veg,22.29,84,61.79,486,368.42,117.58,0.712,1,1,1,80.34,expired,41.45,86.79
+DON00404,REST020,Restaurant_20,hotel,Mumbai,NGO011,Maitri Foundation Delhi,Delhi,1143.37,raw,veg,veg,13.38,43,31.82,359,239.0,120.0,0.837,1,1,1,70.88,completed,3440.38,67.52
+DON00405,REST034,Restaurant_34,event,Hyderabad,NGO007,Robin Hood Army Pune,Pune,484.6,fruits,veg,veg,66.4,278,54.19,176,19.4,156.6,0.9,1,1,1,74.42,expired,1468.65,67.47
+DON00406,REST019,Restaurant_19,event,Pune,NGO014,Annakshetra Bangalore,Bangalore,739.76,dairy,veg,veg,128.81,642,6.83,332,264.35,67.65,0.821,1,0,1,75.92,completed,2229.21,44.56
+DON00407,REST012,Restaurant_12,cafeteria,Chennai,NGO020,Maitri Foundation Chennai,Chennai,17.93,cooked,veg,veg,9.84,23,4.79,311,81.67,229.33,0.518,1,0,1,80.34,completed,62.94,61.26
+DON00408,REST003,Restaurant_3,cafeteria,Delhi,NGO011,Maitri Foundation Delhi,Delhi,4.32,cooked,nonveg,nonveg,10.31,40,6.14,359,250.03,108.97,0.837,1,0,0,91.48,completed,25.62,68.55
+DON00409,REST008,Restaurant_8,hotel,Bangalore,NGO011,Maitri Foundation Delhi,Delhi,1741.84,cooked,nonveg,nonveg,40.8,85,3.05,359,228.18,130.82,0.837,1,0,1,92.67,expired,5238.48,58.65
+DON00410,REST042,Restaurant_42,supermarket,Hyderabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,861.88,bakery,veg,veg,91.36,329,12.03,451,123.04,327.96,0.817,1,1,1,86.71,cancelled,2593.65,73.55
+DON00411,REST047,Restaurant_47,cafeteria,Delhi,NGO011,Maitri Foundation Delhi,Delhi,12.53,bakery,veg,veg,19.43,58,22.49,359,94.55,264.45,0.837,0,1,0,80.39,cancelled,45.98,63.68
+DON00412,REST025,Restaurant_25,bakery,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1341.34,vegetables,veg,veg,11.57,43,32.75,192,57.36,134.64,0.842,1,1,1,79.56,completed,4033.17,65.96
+DON00413,REST032,Restaurant_32,event,Mumbai,NGO008,Roti Bank Mumbai Chennai,Chennai,1038.47,raw,nonveg,nonveg,95.39,341,18.3,380,228.24,151.76,0.621,1,0,0,100.0,completed,3125.47,29.94
+DON00414,REST031,Restaurant_31,restaurant,Chennai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1355.56,cooked,veg,veg,21.92,101,3.86,229,146.13,82.87,0.763,0,1,1,78.98,expired,4076.85,65.67
+DON00415,REST009,Restaurant_9,supermarket,Delhi,NGO007,Robin Hood Army Pune,Pune,1181.77,fruits,veg,veg,77.09,274,24.2,176,27.13,148.87,0.9,1,1,1,80.31,completed,3554.98,65.69
+DON00416,REST003,Restaurant_3,cafeteria,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,780.18,bakery,veg,veg,12.81,47,11.62,80,14.9,65.1,0.811,1,1,1,91.48,completed,2348.72,69.54
+DON00417,REST029,Restaurant_29,cafeteria,Hyderabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,862.06,cooked,veg,veg,7.86,38,5.36,80,65.45,14.55,0.811,1,1,1,78.99,completed,2600.62,65.26
+DON00418,REST019,Restaurant_19,event,Pune,NGO019,Akshaya Patra Delhi,Delhi,1175.46,cooked,veg,veg,141.99,428,4.66,185,147.25,37.75,0.681,1,0,1,75.92,completed,3531.91,34.19
+DON00419,REST028,Restaurant_28,supermarket,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1749.31,cooked,veg,veg,67.42,303,6.2,337,137.14,199.86,0.709,1,1,1,88.76,completed,5259.65,70.53
+DON00420,REST035,Restaurant_35,hotel,Chennai,NGO003,Feeding India Foundation Delhi,Delhi,1772.6,beverages,nonveg,nonveg,33.28,79,63.02,57,9.36,47.64,0.774,1,1,1,93.23,completed,5329.91,57.97
+DON00421,REST030,Restaurant_30,event,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1334.42,cooked,veg,veg,179.16,689,7.48,450,263.85,186.15,0.788,1,1,1,82.08,cancelled,4017.07,56.06
+DON00422,REST030,Restaurant_30,event,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1334.42,cooked,veg,veg,102.72,347,3.02,450,128.54,321.46,0.788,0,1,1,82.08,completed,4016.42,66.23
+DON00423,REST007,Restaurant_7,hotel,Mumbai,NGO011,Maitri Foundation Delhi,Delhi,1149.4,bakery,veg,veg,25.11,84,16.63,359,254.58,104.42,0.837,1,1,1,100.0,completed,3453.85,70.79
+DON00424,REST014,Restaurant_14,supermarket,Delhi,NGO019,Akshaya Patra Delhi,Delhi,12.33,raw,nonveg,nonveg,65.38,197,36.99,185,140.88,44.12,0.681,1,1,1,65.87,completed,50.37,66.46
+DON00425,REST008,Restaurant_8,hotel,Bangalore,NGO019,Akshaya Patra Delhi,Delhi,1728.8,bakery,veg,veg,14.88,49,11.54,185,106.44,78.56,0.681,1,0,1,92.67,completed,5199.6,62.1
+DON00426,REST021,Restaurant_21,bakery,Kolkata,NGO016,Feeding India Foundation Kolkata,Kolkata,4.71,dairy,veg,veg,7.79,18,8.65,450,133.2,316.8,0.788,1,1,1,99.66,completed,23.67,92.18
+DON00427,REST019,Restaurant_19,event,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,734.07,dairy,veg,veg,80.85,374,6.4,337,89.14,247.86,0.709,1,0,1,75.92,expired,2214.4,60.19
+DON00428,REST023,Restaurant_23,hotel,Ahmedabad,NGO003,Feeding India Foundation Delhi,Delhi,789.44,bakery,veg,veg,35.52,161,21.35,57,48.45,8.55,0.774,1,0,1,85.68,completed,2378.92,37.52
+DON00429,REST023,Restaurant_23,hotel,Ahmedabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,4.83,packaged,nonveg,nonveg,21.76,89,95.31,80,51.64,28.36,0.811,1,1,1,85.68,completed,26.1,82.93
+DON00430,REST031,Restaurant_31,restaurant,Chennai,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1360.8,cooked,veg,veg,37.36,168,2.93,451,46.02,404.98,0.817,0,1,1,78.98,completed,4087.56,70.39
+DON00431,REST047,Restaurant_47,cafeteria,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1328.88,fruits,nonveg,nonveg,8.39,20,62.69,450,95.35,354.65,0.788,1,1,1,80.39,expired,3997.88,63.5
+DON00432,REST030,Restaurant_30,event,Delhi,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,788.3,raw,nonveg,nonveg,107.71,288,27.29,229,204.74,24.26,0.763,1,1,1,82.08,completed,2372.6,49.95
+DON00433,REST035,Restaurant_35,hotel,Chennai,NGO019,Akshaya Patra Delhi,Delhi,1754.69,raw,nonveg,nonveg,38.41,158,16.07,185,95.23,89.77,0.681,0,1,1,93.23,completed,5278.92,63.45
+DON00434,REST049,Restaurant_49,hotel,Ahmedabad,NGO009,Feeding India Foundation Delhi,Delhi,769.73,bakery,veg,veg,54.5,123,14.5,117,35.88,81.12,0.858,0,1,1,88.44,completed,2322.19,56.74
+DON00435,REST020,Restaurant_20,hotel,Mumbai,NGO020,Maitri Foundation Chennai,Chennai,1024.8,cooked,veg,veg,48.93,166,5.08,311,163.15,147.85,0.518,1,0,1,70.88,expired,3087.38,56.38
+DON00436,REST019,Restaurant_19,event,Pune,NGO006,Feeding India Foundation Chennai,Chennai,917.13,cooked,nonveg,nonveg,162.41,679,5.38,486,413.52,72.48,0.712,1,1,1,75.92,completed,2766.3,50.88
+DON00437,REST048,Restaurant_48,cafeteria,Pune,NGO020,Maitri Foundation Chennai,Chennai,894.14,cooked,veg,veg,8.17,18,6.7,311,217.19,93.81,0.518,1,0,1,95.57,completed,2694.83,57.99
+DON00438,REST039,Restaurant_39,hotel,Bangalore,NGO006,Feeding India Foundation Chennai,Chennai,279.6,packaged,nonveg,nonveg,42.96,133,69.05,486,133.15,352.85,0.712,1,1,1,71.72,completed,844.13,68.83
+DON00439,REST006,Restaurant_6,supermarket,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,511.75,bakery,veg,veg,87.01,370,13.43,451,267.65,183.35,0.817,1,1,1,82.66,completed,1546.03,68.99
+DON00440,REST023,Restaurant_23,hotel,Ahmedabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,3.08,dairy,nonveg,nonveg,15.8,39,7.19,177,116.63,60.37,0.697,1,0,1,85.68,completed,18.04,81.73
+DON00441,REST046,Restaurant_46,restaurant,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,743.82,bakery,veg,veg,35.46,72,22.69,337,182.3,154.7,0.709,1,0,1,77.8,completed,2236.87,58.88
+DON00442,REST035,Restaurant_35,hotel,Chennai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1378.84,beverages,veg,veg,55.9,255,40.08,97,66.57,30.43,0.831,1,1,0,93.23,completed,4149.27,40.03
+DON00443,REST048,Restaurant_48,cafeteria,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,898.54,fruits,veg,veg,9.87,29,57.13,380,287.31,92.69,0.621,1,0,1,95.57,cancelled,2700.73,57.31
+DON00444,REST007,Restaurant_7,hotel,Mumbai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,424.68,cooked,veg,veg,20.97,59,3.16,229,201.76,27.24,0.763,1,1,0,100.0,completed,1287.4,44.99
+DON00445,REST039,Restaurant_39,hotel,Bangalore,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1230.76,fruits,veg,veg,52.82,126,55.51,80,14.41,65.59,0.811,1,0,1,71.72,cancelled,3704.23,47.74
+DON00446,REST017,Restaurant_17,cafeteria,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1233.99,bakery,nonveg,nonveg,20.97,99,10.97,463,258.55,204.45,0.765,1,1,1,74.87,completed,3708.58,68.88
+DON00447,REST005,Restaurant_5,event,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1177.27,vegetables,veg,veg,99.9,217,34.93,117,80.53,36.47,0.858,1,1,1,82.66,expired,3542.91,55.15
+DON00448,REST012,Restaurant_12,cafeteria,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1369.97,cooked,veg,veg,15.78,60,2.64,450,246.03,203.97,0.788,0,1,1,80.34,completed,4122.19,72.14
+DON00449,REST050,Restaurant_50,restaurant,Pune,NGO015,Feeding India Foundation Chennai,Chennai,893.81,cooked,veg,veg,27.85,55,2.23,177,104.01,72.99,0.808,1,1,1,67.37,completed,2686.46,69.9
+DON00450,REST046,Restaurant_46,restaurant,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1575.5,bakery,veg,veg,30.47,135,7.26,450,323.7,126.3,0.788,1,1,1,77.8,cancelled,4732.72,69.68
+DON00451,REST035,Restaurant_35,hotel,Chennai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1378.84,cooked,veg,veg,12.76,63,5.88,97,58.95,38.05,0.831,1,1,1,93.23,cancelled,4149.14,76.12
+DON00452,REST019,Restaurant_19,event,Pune,NGO007,Robin Hood Army Pune,Pune,11.03,cooked,veg,veg,107.62,276,6.18,176,32.18,143.82,0.9,1,1,1,75.92,completed,44.42,75.09
+DON00453,REST048,Restaurant_48,cafeteria,Pune,NGO007,Robin Hood Army Pune,Pune,5.5,cooked,veg,veg,22.99,86,4.94,176,149.53,26.47,0.9,1,1,1,95.57,completed,29.85,75.53
+DON00454,REST029,Restaurant_29,cafeteria,Hyderabad,NGO001,Robin Hood Army Kolkata,Kolkata,1192.54,cooked,veg,veg,24.69,52,2.71,394,100.2,293.8,0.876,1,1,1,78.99,completed,3591.36,68.64
+DON00455,REST010,Restaurant_10,restaurant,Hyderabad,NGO019,Akshaya Patra Delhi,Delhi,1249.36,cooked,veg,veg,30.74,106,2.11,185,32.24,152.76,0.681,1,0,1,90.43,completed,3753.22,53.24
+DON00456,REST041,Restaurant_41,cafeteria,Pune,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,513.07,packaged,nonveg,nonveg,7.43,28,148.24,177,150.24,26.76,0.697,0,1,1,92.38,completed,1550.37,65.15
+DON00457,REST005,Restaurant_5,event,Pune,NGO007,Robin Hood Army Pune,Pune,19.66,raw,nonveg,nonveg,197.33,796,23.67,176,21.0,155.0,0.9,0,1,1,82.66,cancelled,71.9,61.18
+DON00458,REST049,Restaurant_49,hotel,Ahmedabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,15.85,bakery,veg,veg,16.04,38,13.47,177,60.7,116.3,0.697,1,0,1,88.44,expired,52.96,75.63
+DON00459,REST007,Restaurant_7,hotel,Mumbai,NGO020,Maitri Foundation Chennai,Chennai,1030.65,raw,veg,veg,53.98,121,12.26,311,49.48,261.52,0.518,1,1,1,100.0,completed,3103.89,71.16
+DON00460,REST050,Restaurant_50,restaurant,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1589.81,fruits,veg,veg,27.39,97,43.78,450,67.29,382.71,0.788,0,1,1,67.37,completed,4779.42,63.96
+DON00461,REST006,Restaurant_6,supermarket,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,523.52,cooked,veg,veg,38.85,91,5.18,463,381.26,81.74,0.765,1,1,1,82.66,completed,1577.76,67.43
+DON00462,REST050,Restaurant_50,restaurant,Pune,NGO007,Robin Hood Army Pune,Pune,14.3,cooked,veg,veg,32.88,133,7.81,176,91.6,84.4,0.9,1,1,1,67.37,completed,54.34,74.3
+DON00463,REST019,Restaurant_19,event,Pune,NGO007,Robin Hood Army Pune,Pune,11.03,raw,veg,veg,170.77,730,13.56,176,54.15,121.85,0.9,1,1,1,75.92,cancelled,42.95,72.87
+DON00464,REST008,Restaurant_8,hotel,Bangalore,NGO003,Feeding India Foundation Delhi,Delhi,1744.89,packaged,nonveg,nonveg,39.64,118,71.85,57,20.44,36.56,0.774,1,0,1,92.67,completed,5240.66,48.47
+DON00465,REST048,Restaurant_48,cafeteria,Pune,NGO014,Annakshetra Bangalore,Bangalore,734.27,packaged,veg,veg,10.52,35,106.13,332,62.29,269.71,0.821,1,1,1,95.57,completed,2211.68,68.34
+DON00466,REST009,Restaurant_9,supermarket,Delhi,NGO015,Feeding India Foundation Chennai,Chennai,1742.8,fruits,veg,veg,98.04,255,30.11,177,61.28,115.72,0.808,0,1,0,80.31,cancelled,5237.99,42.41
+DON00467,REST011,Restaurant_11,restaurant,Kolkata,NGO011,Maitri Foundation Delhi,Delhi,1329.47,cooked,veg,veg,10.49,45,7.72,359,63.02,295.98,0.837,1,0,1,80.37,completed,3997.52,60.42
+DON00468,REST034,Restaurant_34,event,Hyderabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1194.12,packaged,veg,veg,121.02,410,49.74,450,250.88,199.12,0.788,1,0,1,74.42,completed,3589.58,48.04
+DON00469,REST038,Restaurant_38,restaurant,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,779.42,packaged,nonveg,nonveg,19.62,41,166.95,451,141.26,309.74,0.817,1,1,1,65.4,completed,2351.35,71.61
+DON00470,REST045,Restaurant_45,restaurant,Pune,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,519.67,bakery,veg,veg,24.55,50,19.17,80,11.2,68.8,0.811,1,1,1,70.21,completed,1564.91,75.63
+DON00471,REST031,Restaurant_31,restaurant,Chennai,NGO010,Annakshetra Ahmedabad,Ahmedabad,1374.66,cooked,veg,veg,24.96,93,7.86,463,244.92,218.08,0.765,1,1,1,78.98,completed,4137.68,71.1
+DON00472,REST041,Restaurant_41,cafeteria,Pune,NGO015,Feeding India Foundation Chennai,Chennai,899.09,fruits,veg,veg,20.68,65,57.16,177,84.12,92.88,0.808,1,1,1,92.38,completed,2708.41,73.06
+DON00473,REST037,Restaurant_37,bakery,Chennai,NGO007,Robin Hood Army Pune,Pune,896.5,vegetables,veg,veg,22.38,94,13.32,176,25.3,150.7,0.9,1,1,1,87.09,completed,2698.15,71.33
+DON00474,REST040,Restaurant_40,bakery,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1238.16,raw,veg,veg,15.29,33,37.54,177,130.31,46.69,0.697,1,0,1,86.97,completed,3724.26,56.11
+DON00475,REST049,Restaurant_49,hotel,Ahmedabad,NGO019,Akshaya Patra Delhi,Delhi,768.28,packaged,nonveg,nonveg,47.66,204,86.46,185,33.61,151.39,0.681,1,0,1,88.44,completed,2313.57,61.15
+DON00476,REST029,Restaurant_29,cafeteria,Hyderabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1193.68,bakery,veg,veg,16.75,60,20.86,450,81.2,368.8,0.788,1,1,1,78.99,completed,3592.97,68.21
+DON00477,REST005,Restaurant_5,event,Pune,NGO007,Robin Hood Army Pune,Pune,19.66,packaged,veg,veg,62.03,291,82.6,176,23.71,152.29,0.9,1,0,1,82.66,completed,68.93,65.47
+DON00478,REST014,Restaurant_14,supermarket,Delhi,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,776.03,beverages,veg,veg,53.32,215,68.72,229,119.28,109.72,0.763,1,1,1,65.87,completed,2334.97,61.5
+DON00479,REST002,Restaurant_2,event,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,273.11,vegetables,veg,veg,100.38,375,27.74,380,102.81,277.19,0.621,1,1,1,83.62,completed,829.81,69.42
+DON00480,REST030,Restaurant_30,event,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,779.66,bakery,veg,veg,95.97,419,10.08,463,278.95,184.05,0.765,1,1,1,82.08,completed,2346.82,64.65
+DON00481,REST011,Restaurant_11,restaurant,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1357.41,packaged,nonveg,nonveg,14.98,73,148.72,311,107.52,203.48,0.518,1,1,1,80.37,completed,4077.64,71.33
+DON00482,REST021,Restaurant_21,bakery,Kolkata,NGO019,Akshaya Patra Delhi,Delhi,1313.13,cooked,veg,veg,7.06,26,2.21,185,119.59,65.41,0.681,1,0,1,99.66,completed,3946.03,58.25
+DON00483,REST020,Restaurant_20,hotel,Mumbai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,424.13,packaged,veg,veg,34.97,85,102.96,80,51.51,28.49,0.811,1,1,0,70.88,expired,1280.7,39.82
+DON00484,REST046,Restaurant_46,restaurant,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,517.01,bakery,veg,veg,38.04,187,16.33,463,362.22,100.78,0.765,1,1,1,77.8,completed,1562.91,65.16
+DON00485,REST047,Restaurant_47,cafeteria,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1328.88,packaged,veg,veg,18.77,54,96.2,450,102.28,347.72,0.788,0,0,1,80.39,completed,3998.06,52.58
+DON00486,REST038,Restaurant_38,restaurant,Delhi,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,786.27,cooked,nonveg,nonveg,14.73,30,5.23,229,124.49,104.51,0.763,0,1,1,65.4,completed,2365.77,65.3
+DON00487,REST021,Restaurant_21,bakery,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1350.4,dairy,nonveg,nonveg,22.99,70,5.18,311,67.47,243.53,0.518,1,0,1,99.66,completed,4059.71,60.41
+DON00488,REST029,Restaurant_29,cafeteria,Hyderabad,NGO018,Akshaya Patra Chennai,Chennai,521.45,cooked,nonveg,nonveg,16.11,80,6.82,192,128.47,63.53,0.842,1,1,1,78.99,completed,1578.31,68.56
+DON00489,REST009,Restaurant_9,supermarket,Delhi,NGO019,Akshaya Patra Delhi,Delhi,6.98,bakery,veg,veg,44.26,219,15.46,185,116.86,68.14,0.681,1,0,1,80.31,completed,26.02,69.89
+DON00490,REST041,Restaurant_41,cafeteria,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1174.19,raw,veg,veg,22.76,97,16.93,117,87.89,29.11,0.858,1,1,1,92.38,completed,3535.83,65.41
+DON00491,REST038,Restaurant_38,restaurant,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,777.7,bakery,veg,veg,12.86,56,8.77,463,305.52,157.48,0.765,1,1,1,65.4,completed,2344.75,70.43
+DON00492,REST019,Restaurant_19,event,Pune,NGO014,Annakshetra Bangalore,Bangalore,739.76,cooked,nonveg,nonveg,146.72,305,6.59,332,167.85,164.15,0.821,1,1,1,75.92,completed,2229.09,63.9
+DON00493,REST028,Restaurant_28,supermarket,Delhi,NGO009,Feeding India Foundation Delhi,Delhi,10.27,dairy,veg,veg,75.54,178,8.1,117,51.46,65.54,0.858,1,0,1,88.76,completed,39.01,60.36
+DON00494,REST045,Restaurant_45,restaurant,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,522.06,raw,veg,veg,17.64,68,46.39,451,388.32,62.68,0.817,1,1,1,70.21,completed,1573.12,66.46
+DON00495,REST041,Restaurant_41,cafeteria,Pune,NGO006,Feeding India Foundation Chennai,Chennai,924.71,vegetables,veg,veg,9.18,27,19.59,486,108.87,377.13,0.712,1,1,1,92.38,completed,2782.77,66.02
+DON00496,REST035,Restaurant_35,hotel,Chennai,NGO019,Akshaya Patra Delhi,Delhi,1754.69,raw,veg,veg,16.85,47,40.04,185,105.52,79.48,0.681,1,1,1,93.23,completed,5274.12,75.62
+DON00497,REST013,Restaurant_13,bakery,Pune,NGO018,Akshaya Patra Chennai,Chennai,918.75,dairy,nonveg,nonveg,14.56,52,8.41,192,56.63,135.37,0.842,1,0,1,87.42,completed,2769.44,62.13
+DON00498,REST002,Restaurant_2,event,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1565.97,cooked,nonveg,nonveg,70.85,235,7.93,450,216.68,233.32,0.788,1,1,1,83.62,completed,4710.36,71.07
+DON00499,REST008,Restaurant_8,hotel,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,281.5,cooked,nonveg,nonveg,44.4,129,3.26,380,43.74,336.26,0.621,1,1,1,92.67,completed,849.68,71.32
+DON00500,REST031,Restaurant_31,restaurant,Chennai,NGO014,Annakshetra Bangalore,Bangalore,287.8,cooked,veg,veg,32.76,115,2.36,332,267.21,64.79,0.821,0,1,1,78.98,completed,875.94,55.92
+DON00501,REST008,Restaurant_8,hotel,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,291.51,cooked,nonveg,nonveg,19.24,58,2.54,311,69.45,241.55,0.518,1,0,1,92.67,completed,881.15,64.78
+DON00502,REST033,Restaurant_33,cafeteria,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,280.01,cooked,veg,veg,7.48,27,2.08,311,225.91,85.09,0.518,1,0,1,84.87,expired,850.4,57.05
+DON00503,REST047,Restaurant_47,cafeteria,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,784.29,packaged,nonveg,nonveg,26.28,89,131.78,80,60.15,19.85,0.811,0,1,1,80.39,cancelled,2367.69,51.51
+DON00504,REST028,Restaurant_28,supermarket,Delhi,NGO007,Robin Hood Army Pune,Pune,1188.67,bakery,veg,veg,80.91,238,14.39,176,85.22,90.78,0.9,1,1,1,88.76,completed,3578.24,62.54
+DON00505,REST006,Restaurant_6,supermarket,Pune,NGO011,Maitri Foundation Delhi,Delhi,1175.63,bakery,veg,veg,56.56,238,18.37,359,81.54,277.46,0.837,1,1,1,82.66,expired,3536.18,73.08
+DON00506,REST005,Restaurant_5,event,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1583.59,packaged,veg,veg,51.92,208,128.65,450,262.31,187.69,0.788,1,0,1,82.66,completed,4759.73,59.81
+DON00507,REST045,Restaurant_45,restaurant,Pune,NGO019,Akshaya Patra Delhi,Delhi,1181.67,beverages,nonveg,nonveg,36.23,90,41.46,185,137.04,47.96,0.681,1,0,1,70.21,completed,3552.35,43.29
+DON00508,REST028,Restaurant_28,supermarket,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1324.81,cooked,nonveg,nonveg,66.55,187,6.74,450,173.22,276.78,0.788,1,1,1,88.76,completed,3983.48,73.17
+DON00509,REST032,Restaurant_32,event,Mumbai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,420.68,cooked,nonveg,nonveg,66.21,182,4.98,229,90.98,138.02,0.763,0,1,1,100.0,completed,1267.72,67.17
+DON00510,REST044,Restaurant_44,bakery,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1318.28,beverages,veg,veg,17.94,44,53.85,394,324.24,69.76,0.876,1,1,0,81.99,cancelled,3967.76,61.0
+DON00511,REST013,Restaurant_13,bakery,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,515.27,fruits,veg,veg,8.76,26,65.26,463,214.23,248.77,0.765,0,1,1,87.42,completed,1559.96,71.17
+DON00512,REST025,Restaurant_25,bakery,Kolkata,NGO015,Feeding India Foundation Chennai,Chennai,1355.79,cooked,veg,veg,13.11,27,5.34,177,37.47,139.53,0.808,1,1,1,79.56,completed,4073.73,69.5
+DON00513,REST046,Restaurant_46,restaurant,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,743.82,bakery,veg,veg,28.63,113,18.34,337,149.03,187.97,0.709,1,0,1,77.8,completed,2240.38,54.9
+DON00514,REST032,Restaurant_32,event,Mumbai,NGO019,Akshaya Patra Delhi,Delhi,1142.84,beverages,veg,veg,102.91,507,39.38,185,162.33,22.67,0.681,1,0,0,100.0,completed,3440.93,25.9
+DON00515,REST002,Restaurant_2,event,Bangalore,NGO011,Maitri Foundation Delhi,Delhi,1761.12,raw,veg,veg,198.79,643,14.03,359,252.96,106.04,0.837,1,1,1,83.62,completed,5295.23,55.45
+DON00516,REST020,Restaurant_20,hotel,Mumbai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,424.13,cooked,veg,veg,26.31,88,7.18,80,35.64,44.36,0.811,1,1,1,70.88,completed,1283.27,64.72
+DON00517,REST021,Restaurant_21,bakery,Kolkata,NGO013,Maitri Foundation Bangalore,Bangalore,1557.32,bakery,veg,veg,5.15,17,18.44,337,247.79,89.21,0.709,1,0,1,99.66,completed,4678.62,54.98
+DON00518,REST020,Restaurant_20,hotel,Mumbai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,446.03,beverages,veg,veg,41.77,205,27.62,97,21.31,75.69,0.831,1,1,1,70.88,completed,1348.83,67.07
+DON00519,REST015,Restaurant_15,hotel,Chennai,NGO020,Maitri Foundation Chennai,Chennai,13.14,fruits,veg,veg,52.21,119,40.17,311,263.16,47.84,0.518,1,1,1,67.75,completed,52.38,66.64
+DON00520,REST042,Restaurant_42,supermarket,Hyderabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,876.01,bakery,veg,veg,73.08,214,13.46,463,323.63,139.37,0.765,1,1,1,86.71,completed,2641.85,62.76
+DON00521,REST041,Restaurant_41,cafeteria,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,500.64,packaged,veg,veg,10.32,50,137.06,229,120.49,108.51,0.763,1,1,1,92.38,completed,1514.61,68.83
+DON00522,REST028,Restaurant_28,supermarket,Delhi,NGO019,Akshaya Patra Delhi,Delhi,8.96,fruits,veg,veg,36.05,122,35.54,185,56.03,128.97,0.681,1,1,1,88.76,completed,40.49,83.25
+DON00523,REST005,Restaurant_5,event,Pune,NGO007,Robin Hood Army Pune,Pune,19.66,vegetables,veg,veg,93.06,230,28.48,176,125.15,50.85,0.9,0,1,1,82.66,completed,71.94,62.0
+DON00524,REST020,Restaurant_20,hotel,Mumbai,NGO015,Feeding India Foundation Chennai,Chennai,1016.8,bakery,nonveg,nonveg,31.1,146,9.64,177,120.68,56.32,0.808,1,1,0,70.88,completed,3060.92,47.46
+DON00525,REST042,Restaurant_42,supermarket,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,876.91,beverages,veg,veg,21.59,98,28.03,177,74.11,102.89,0.697,1,1,1,86.71,completed,2639.35,66.77
+DON00526,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO003,Feeding India Foundation Delhi,Delhi,786.01,raw,nonveg,nonveg,26.07,70,32.56,57,28.49,28.51,0.774,1,1,1,83.84,completed,2370.79,54.53
+DON00527,REST034,Restaurant_34,event,Hyderabad,NGO009,Feeding India Foundation Delhi,Delhi,1266.92,bakery,veg,veg,139.97,604,11.64,117,27.39,89.61,0.858,1,1,1,74.42,completed,3815.11,54.28
+DON00528,REST014,Restaurant_14,supermarket,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,769.18,cooked,veg,veg,41.96,135,7.18,451,385.72,65.28,0.817,1,1,1,65.87,completed,2318.0,65.13
+DON00529,REST031,Restaurant_31,restaurant,Chennai,NGO008,Roti Bank Mumbai Chennai,Chennai,5.61,beverages,nonveg,nonveg,37.79,116,58.35,380,92.3,287.7,0.621,1,1,0,78.98,completed,30.25,73.66
+DON00530,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,2.24,fruits,veg,veg,10.99,40,38.84,177,23.58,153.42,0.697,1,1,1,83.84,completed,20.39,88.97
+DON00531,REST029,Restaurant_29,cafeteria,Hyderabad,NGO013,Maitri Foundation Bangalore,Bangalore,506.84,cooked,nonveg,nonveg,28.19,133,3.81,337,50.87,286.13,0.709,1,1,1,78.99,cancelled,1527.13,69.25
+DON00532,REST029,Restaurant_29,cafeteria,Hyderabad,NGO011,Maitri Foundation Delhi,Delhi,1259.98,packaged,nonveg,nonveg,15.16,31,151.97,359,86.68,272.32,0.837,1,0,1,78.99,completed,3793.36,58.45
+DON00533,REST046,Restaurant_46,restaurant,Pune,NGO014,Annakshetra Bangalore,Bangalore,749.7,packaged,nonveg,nonveg,33.85,138,108.76,332,205.35,126.65,0.821,1,1,1,77.8,completed,2258.63,62.9
+DON00534,REST002,Restaurant_2,event,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1247.95,dairy,veg,veg,116.51,457,4.02,177,130.97,46.03,0.697,1,0,1,83.62,completed,3751.36,40.8
+DON00535,REST046,Restaurant_46,restaurant,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,505.19,vegetables,veg,veg,32.74,96,23.48,451,140.65,310.35,0.817,1,1,1,77.8,cancelled,1528.57,70.26
+DON00536,REST013,Restaurant_13,bakery,Pune,NGO003,Feeding India Foundation Delhi,Delhi,1172.28,raw,veg,veg,22.28,107,43.84,57,41.06,15.94,0.774,1,1,1,87.42,completed,3528.11,58.34
+DON00537,REST006,Restaurant_6,supermarket,Pune,NGO015,Feeding India Foundation Chennai,Chennai,894.78,cooked,nonveg,nonveg,33.5,107,4.57,177,122.46,54.54,0.808,1,1,0,82.66,expired,2690.5,52.74
+DON00538,REST046,Restaurant_46,restaurant,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,498.3,raw,nonveg,nonveg,20.88,83,16.27,229,75.38,153.62,0.763,1,1,1,77.8,cancelled,1502.77,73.79
+DON00539,REST032,Restaurant_32,event,Mumbai,NGO013,Maitri Foundation Bangalore,Bangalore,860.48,cooked,nonveg,nonveg,140.01,698,3.7,337,120.73,216.27,0.709,1,1,1,100.0,completed,2589.35,61.58
+DON00540,REST017,Restaurant_17,cafeteria,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,285.22,dairy,nonveg,nonveg,14.24,57,7.67,380,338.86,41.14,0.621,1,1,1,74.87,completed,867.53,64.64
+DON00541,REST046,Restaurant_46,restaurant,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,743.82,fruits,veg,veg,13.97,31,26.82,337,213.56,123.44,0.709,1,0,1,77.8,expired,2245.86,65.59
+DON00542,REST039,Restaurant_39,hotel,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1238.65,cooked,veg,veg,29.05,143,6.03,177,140.58,36.42,0.697,0,0,1,71.72,completed,3722.66,40.68
+DON00543,REST032,Restaurant_32,event,Mumbai,NGO011,Maitri Foundation Delhi,Delhi,1146.29,packaged,veg,veg,97.6,350,65.02,359,289.54,69.46,0.837,0,0,0,100.0,cancelled,3452.21,26.15
+DON00544,REST048,Restaurant_48,cafeteria,Pune,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,538.69,packaged,veg,veg,26.92,103,139.39,97,66.83,30.17,0.831,1,1,1,95.57,completed,1631.0,60.27
+DON00545,REST049,Restaurant_49,hotel,Ahmedabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,11.8,bakery,nonveg,nonveg,41.83,138,9.4,451,386.21,64.79,0.817,1,1,1,88.44,completed,45.06,78.1
+DON00546,REST008,Restaurant_8,hotel,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1559.05,cooked,veg,veg,45.45,157,4.96,450,100.5,349.5,0.788,0,1,1,92.67,completed,4690.84,66.71
+DON00547,REST012,Restaurant_12,cafeteria,Chennai,NGO006,Feeding India Foundation Chennai,Chennai,11.84,fruits,veg,veg,19.08,76,34.2,486,49.38,436.62,0.712,1,1,0,80.34,completed,49.72,68.57
+DON00548,REST016,Restaurant_16,event,Hyderabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1181.11,fruits,veg,veg,53.89,217,56.67,450,263.1,186.9,0.788,1,1,1,79.38,cancelled,3549.85,69.17
+DON00549,REST006,Restaurant_6,supermarket,Pune,NGO015,Feeding India Foundation Chennai,Chennai,894.78,vegetables,veg,veg,56.32,274,26.26,177,158.48,18.52,0.808,1,1,1,82.66,expired,2692.58,53.44
+DON00550,REST047,Restaurant_47,cafeteria,Delhi,NGO019,Akshaya Patra Delhi,Delhi,11.35,cooked,nonveg,nonveg,25.04,71,6.79,185,56.42,128.58,0.681,1,0,1,80.39,completed,41.61,71.76
+DON00551,REST016,Restaurant_16,event,Hyderabad,NGO013,Maitri Foundation Bangalore,Bangalore,510.8,cooked,nonveg,nonveg,74.44,322,3.71,337,100.41,236.59,0.709,0,1,1,79.38,completed,1541.72,62.89
+DON00552,REST020,Restaurant_20,hotel,Mumbai,NGO020,Maitri Foundation Chennai,Chennai,1024.8,cooked,nonveg,nonveg,51.6,182,4.94,311,59.61,251.39,0.518,1,0,1,70.88,completed,3086.97,55.58
+DON00553,REST024,Restaurant_24,event,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,504.22,cooked,nonveg,nonveg,63.94,226,7.84,311,111.6,199.4,0.518,1,0,1,70.75,expired,1522.93,54.49
+DON00554,REST042,Restaurant_42,supermarket,Hyderabad,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,857.56,cooked,veg,veg,26.33,115,3.8,229,25.8,203.2,0.763,1,1,1,86.71,completed,2581.94,75.81
+DON00555,REST037,Restaurant_37,bakery,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1375.39,bakery,nonveg,nonveg,14.3,50,13.43,177,93.5,83.5,0.697,1,0,1,87.09,completed,4137.03,50.72
+DON00556,REST050,Restaurant_50,restaurant,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,513.57,cooked,nonveg,nonveg,21.2,92,7.06,229,197.81,31.19,0.763,1,1,1,67.37,completed,1552.95,62.45
+DON00557,REST049,Restaurant_49,hotel,Ahmedabad,NGO015,Feeding India Foundation Chennai,Chennai,1356.7,dairy,veg,veg,58.34,269,5.5,177,133.09,43.91,0.808,1,1,1,88.44,cancelled,4076.18,60.68
+DON00558,REST035,Restaurant_35,hotel,Chennai,NGO001,Robin Hood Army Kolkata,Kolkata,1357.7,cooked,veg,veg,18.59,63,6.15,394,80.76,313.24,0.876,1,1,1,93.23,completed,4084.28,66.86
+DON00559,REST040,Restaurant_40,bakery,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1244.95,fruits,nonveg,nonveg,17.85,78,28.21,97,76.82,20.18,0.831,1,1,1,86.97,completed,3741.75,58.52
+DON00560,REST002,Restaurant_2,event,Bangalore,NGO007,Robin Hood Army Pune,Pune,728.11,bakery,veg,veg,86.27,390,21.45,176,82.57,93.43,0.9,1,1,0,83.62,completed,2193.54,43.47
+DON00561,REST008,Restaurant_8,hotel,Bangalore,NGO006,Feeding India Foundation Chennai,Chennai,293.0,packaged,nonveg,nonveg,32.26,111,50.36,486,262.63,223.37,0.712,1,1,1,92.67,cancelled,887.92,67.17
+DON00562,REST022,Restaurant_22,hotel,Chennai,NGO001,Robin Hood Army Kolkata,Kolkata,1360.8,cooked,nonveg,nonveg,31.59,102,4.97,394,172.21,221.79,0.876,1,1,1,82.74,completed,4091.38,69.7
+DON00563,REST033,Restaurant_33,cafeteria,Bangalore,NGO019,Akshaya Patra Delhi,Delhi,1730.04,fruits,nonveg,nonveg,27.63,127,35.13,185,157.52,27.48,0.681,1,1,0,84.87,completed,5197.8,38.6
+DON00564,REST042,Restaurant_42,supermarket,Hyderabad,NGO014,Annakshetra Bangalore,Bangalore,527.42,packaged,veg,veg,69.82,274,101.8,332,182.94,149.06,0.821,1,1,1,86.71,completed,1591.64,71.38
+DON00565,REST033,Restaurant_33,cafeteria,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,269.92,bakery,veg,veg,28.04,127,18.87,380,199.59,180.41,0.621,1,1,1,84.87,completed,818.92,72.51
+DON00566,REST044,Restaurant_44,bakery,Delhi,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,752.36,vegetables,veg,veg,21.58,83,18.78,97,29.16,67.84,0.831,0,1,1,81.99,completed,2268.13,70.33
+DON00567,REST007,Restaurant_7,hotel,Mumbai,NGO014,Annakshetra Bangalore,Bangalore,860.97,packaged,veg,veg,21.74,79,167.91,332,203.51,128.49,0.821,1,1,1,100.0,completed,2596.52,75.38
+DON00568,REST033,Restaurant_33,cafeteria,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1232.87,vegetables,veg,veg,7.85,21,25.49,177,90.43,86.57,0.697,1,0,1,84.87,cancelled,3711.3,55.07
+DON00569,REST036,Restaurant_36,cafeteria,Mumbai,NGO009,Feeding India Foundation Delhi,Delhi,1161.76,packaged,nonveg,nonveg,26.84,102,60.5,117,100.58,16.42,0.858,1,1,1,72.79,expired,3497.85,53.36
+DON00570,REST007,Restaurant_7,hotel,Mumbai,NGO020,Maitri Foundation Chennai,Chennai,1030.65,dairy,nonveg,nonveg,15.09,55,8.06,311,238.34,72.66,0.518,1,0,1,100.0,completed,3104.24,59.65
+DON00571,REST046,Restaurant_46,restaurant,Pune,NGO015,Feeding India Foundation Chennai,Chennai,898.57,vegetables,veg,veg,35.47,87,20.73,177,43.31,133.69,0.808,1,1,1,77.8,expired,2708.41,67.19
+DON00572,REST001,Restaurant_1,restaurant,Delhi,NGO008,Roti Bank Mumbai Chennai,Chennai,1779.49,vegetables,veg,veg,15.04,37,18.38,380,124.58,255.42,0.621,1,1,1,89.97,completed,5351.0,72.35
+DON00573,REST034,Restaurant_34,event,Hyderabad,NGO014,Annakshetra Bangalore,Bangalore,514.95,vegetables,veg,veg,114.32,543,33.55,332,45.99,286.01,0.821,1,0,1,74.42,expired,1554.28,54.61
+DON00574,REST050,Restaurant_50,restaurant,Pune,NGO001,Robin Hood Army Kolkata,Kolkata,1586.27,fruits,veg,veg,7.44,22,43.28,394,111.15,282.85,0.876,1,1,1,67.37,completed,4773.04,69.37
+DON00575,REST010,Restaurant_10,restaurant,Hyderabad,NGO019,Akshaya Patra Delhi,Delhi,1249.36,cooked,nonveg,nonveg,29.97,119,5.12,185,122.73,62.27,0.681,1,0,1,90.43,completed,3756.12,54.84
+DON00576,REST048,Restaurant_48,cafeteria,Pune,NGO011,Maitri Foundation Delhi,Delhi,1184.77,packaged,veg,veg,11.99,42,158.45,359,121.98,237.02,0.837,1,0,1,95.57,completed,3567.19,62.26
+DON00577,REST042,Restaurant_42,supermarket,Hyderabad,NGO015,Feeding India Foundation Chennai,Chennai,508.53,fruits,veg,veg,82.53,265,33.47,177,116.6,60.4,0.808,1,1,0,86.71,completed,1538.0,40.55
+DON00578,REST009,Restaurant_9,supermarket,Delhi,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,775.2,beverages,veg,veg,27.43,100,49.02,229,67.41,161.59,0.763,0,1,1,80.31,cancelled,2336.53,69.14
+DON00579,REST016,Restaurant_16,event,Hyderabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,876.93,fruits,nonveg,nonveg,66.57,145,41.9,463,184.46,278.54,0.765,0,1,1,79.38,completed,2637.03,62.35
+DON00580,REST020,Restaurant_20,hotel,Mumbai,NGO019,Akshaya Patra Delhi,Delhi,1139.69,fruits,veg,veg,59.15,261,71.47,185,82.79,102.21,0.681,1,1,1,70.88,completed,3430.04,62.27
+DON00581,REST023,Restaurant_23,hotel,Ahmedabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,14.79,cooked,nonveg,nonveg,45.74,183,6.29,463,224.22,238.78,0.765,1,1,1,85.68,completed,57.59,85.68
+DON00582,REST024,Restaurant_24,event,Hyderabad,NGO015,Feeding India Foundation Chennai,Chennai,498.13,cooked,nonveg,nonveg,174.27,391,2.37,177,33.49,143.51,0.808,1,1,1,70.75,completed,1504.66,54.71
+DON00583,REST038,Restaurant_38,restaurant,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1762.24,bakery,veg,veg,14.23,49,13.62,192,105.2,86.8,0.842,1,1,1,65.4,expired,5299.96,70.94
+DON00584,REST010,Restaurant_10,restaurant,Hyderabad,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,860.14,cooked,nonveg,nonveg,9.53,39,7.18,229,184.47,44.53,0.763,1,1,1,90.43,completed,2594.85,67.92
+DON00585,REST024,Restaurant_24,event,Hyderabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,879.6,dairy,veg,veg,68.13,253,4.32,80,62.19,17.81,0.811,1,1,1,70.75,completed,2648.66,54.7
+DON00586,REST010,Restaurant_10,restaurant,Hyderabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,864.51,vegetables,veg,veg,37.79,110,18.8,451,339.85,111.15,0.817,0,1,1,90.43,completed,2599.2,66.27
+DON00587,REST003,Restaurant_3,cafeteria,Delhi,NGO014,Annakshetra Bangalore,Bangalore,1764.02,bakery,veg,veg,16.31,49,12.79,332,77.17,254.83,0.821,0,1,1,91.48,completed,5303.44,65.79
+DON00588,REST049,Restaurant_49,hotel,Ahmedabad,NGO015,Feeding India Foundation Chennai,Chennai,1356.7,fruits,veg,veg,46.39,105,53.99,177,71.0,106.0,0.808,1,1,1,88.44,completed,4075.57,70.3
+DON00589,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO015,Feeding India Foundation Chennai,Chennai,1357.81,fruits,veg,veg,26.65,109,51.46,177,46.56,130.44,0.808,1,1,1,83.84,completed,4084.03,69.35
+DON00590,REST013,Restaurant_13,bakery,Pune,NGO020,Maitri Foundation Chennai,Chennai,907.75,bakery,veg,veg,24.06,85,19.51,311,154.84,156.16,0.518,1,0,0,87.42,completed,2737.88,37.69
+DON00591,REST018,Restaurant_18,bakery,Kolkata,NGO007,Robin Hood Army Pune,Pune,1573.47,cooked,nonveg,nonveg,22.53,75,6.84,176,72.95,103.05,0.9,0,1,1,88.14,cancelled,4725.65,63.15
+DON00592,REST028,Restaurant_28,supermarket,Delhi,NGO006,Feeding India Foundation Chennai,Chennai,1777.85,raw,nonveg,nonveg,45.39,125,16.13,486,398.78,87.22,0.712,0,1,1,88.76,completed,5339.45,60.62
+DON00593,REST020,Restaurant_20,hotel,Mumbai,NGO014,Annakshetra Bangalore,Bangalore,857.44,fruits,veg,veg,58.06,147,58.24,332,219.64,112.36,0.821,0,0,0,70.88,cancelled,2579.89,27.36
+DON00594,REST008,Restaurant_8,hotel,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1227.03,cooked,nonveg,nonveg,39.3,136,6.51,177,104.78,72.22,0.697,0,0,1,92.67,completed,3690.15,51.75
+DON00595,REST031,Restaurant_31,restaurant,Chennai,NGO001,Robin Hood Army Kolkata,Kolkata,1370.3,raw,veg,veg,36.02,101,46.69,394,141.81,252.19,0.876,1,1,1,78.98,cancelled,4118.95,65.41
+DON00596,REST027,Restaurant_27,event,Bangalore,NGO015,Feeding India Foundation Chennai,Chennai,278.54,cooked,nonveg,nonveg,80.52,394,4.24,177,19.78,157.22,0.808,1,1,1,73.49,completed,849.72,68.53
+DON00597,REST029,Restaurant_29,cafeteria,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,869.59,cooked,veg,veg,25.73,73,7.83,177,159.22,17.78,0.697,1,0,1,78.99,completed,2622.17,43.1
+DON00598,REST025,Restaurant_25,bakery,Kolkata,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1618.75,vegetables,veg,veg,21.5,61,15.87,97,45.85,51.15,0.831,0,1,0,79.56,completed,4869.55,46.84
+DON00599,REST047,Restaurant_47,cafeteria,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1752.07,beverages,nonveg,nonveg,10.27,36,62.5,192,37.03,154.97,0.842,1,0,1,80.39,expired,5268.29,57.83
+DON00600,REST018,Restaurant_18,bakery,Kolkata,NGO008,Roti Bank Mumbai Chennai,Chennai,1382.05,fruits,veg,veg,7.63,37,39.77,380,64.14,315.86,0.621,1,0,1,88.14,completed,4151.2,59.22
+DON00601,REST001,Restaurant_1,restaurant,Delhi,NGO006,Feeding India Foundation Chennai,Chennai,1788.53,raw,nonveg,nonveg,29.62,126,31.37,486,131.3,354.7,0.712,0,1,1,89.97,completed,5378.92,66.0
+DON00602,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO015,Feeding India Foundation Chennai,Chennai,1357.81,fruits,veg,veg,25.32,113,41.18,177,134.21,42.79,0.808,1,1,1,83.84,completed,4083.06,66.04
+DON00603,REST013,Restaurant_13,bakery,Pune,NGO015,Feeding India Foundation Chennai,Chennai,899.81,cooked,nonveg,nonveg,19.69,79,6.26,177,132.18,44.82,0.808,1,1,1,87.42,cancelled,2706.63,67.34
+DON00604,REST032,Restaurant_32,event,Mumbai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,444.28,cooked,veg,veg,155.61,594,2.04,97,10.92,86.08,0.831,0,1,1,100.0,completed,1342.86,52.45
+DON00605,REST011,Restaurant_11,restaurant,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1344.72,cooked,nonveg,nonveg,28.53,108,3.05,192,82.46,109.54,0.842,0,1,1,80.37,expired,4047.71,65.37
+DON00606,REST034,Restaurant_34,event,Hyderabad,NGO009,Feeding India Foundation Delhi,Delhi,1266.92,cooked,nonveg,nonveg,198.79,810,5.2,117,81.63,35.37,0.858,1,0,1,74.42,expired,3812.17,40.04
+DON00607,REST042,Restaurant_42,supermarket,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,876.91,packaged,veg,veg,87.55,281,62.61,177,85.91,91.09,0.697,1,1,1,86.71,completed,2642.93,58.5
+DON00608,REST004,Restaurant_4,hotel,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1183.35,packaged,veg,veg,25.81,81,88.16,117,22.92,94.08,0.858,1,1,1,100.0,completed,3561.94,68.45
+DON00609,REST005,Restaurant_5,event,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,912.33,cooked,veg,veg,59.43,230,2.17,380,210.69,169.31,0.621,1,1,0,82.66,expired,2750.4,49.43
+DON00610,REST016,Restaurant_16,event,Hyderabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,870.31,bakery,nonveg,nonveg,174.88,780,15.35,80,56.85,23.15,0.811,1,1,0,79.38,completed,2616.87,39.16
+DON00611,REST029,Restaurant_29,cafeteria,Hyderabad,NGO019,Akshaya Patra Delhi,Delhi,1245.4,cooked,nonveg,nonveg,27.92,87,7.34,185,63.88,121.12,0.681,0,0,1,78.99,cancelled,3741.76,53.22
+DON00612,REST040,Restaurant_40,bakery,Bangalore,NGO014,Annakshetra Bangalore,Bangalore,17.38,cooked,nonveg,nonveg,15.3,44,4.29,332,273.35,58.65,0.821,1,1,1,86.97,completed,63.74,81.88
+DON00613,REST001,Restaurant_1,restaurant,Delhi,NGO015,Feeding India Foundation Chennai,Chennai,1759.13,raw,nonveg,nonveg,35.8,138,24.23,177,26.54,150.46,0.808,1,1,1,89.97,completed,5284.33,72.13
+DON00614,REST007,Restaurant_7,hotel,Mumbai,NGO001,Robin Hood Army Kolkata,Kolkata,1663.57,bakery,veg,veg,49.47,127,16.32,394,153.7,240.3,0.876,1,1,1,100.0,completed,5000.17,74.8
+DON00615,REST016,Restaurant_16,event,Hyderabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,862.8,vegetables,veg,veg,96.75,320,35.03,451,133.72,317.28,0.817,1,1,1,79.38,cancelled,2594.87,69.49
+DON00616,REST020,Restaurant_20,hotel,Mumbai,NGO020,Maitri Foundation Chennai,Chennai,1024.8,cooked,veg,veg,10.4,39,6.07,311,265.64,45.36,0.518,1,0,1,70.88,cancelled,3083.62,52.93
+DON00617,REST013,Restaurant_13,bakery,Pune,NGO007,Robin Hood Army Pune,Pune,23.97,dairy,veg,veg,4.5,11,7.81,176,60.99,115.01,0.9,1,1,1,87.42,cancelled,82.56,78.36
+DON00618,REST022,Restaurant_22,hotel,Chennai,NGO020,Maitri Foundation Chennai,Chennai,6.1,cooked,veg,veg,15.24,70,7.46,311,156.51,154.49,0.518,1,0,1,82.74,completed,27.97,73.43
+DON00619,REST014,Restaurant_14,supermarket,Delhi,NGO008,Roti Bank Mumbai Chennai,Chennai,1767.92,bakery,veg,veg,85.17,376,12.77,380,220.3,159.7,0.621,0,1,1,65.87,completed,5312.34,56.52
+DON00620,REST036,Restaurant_36,cafeteria,Mumbai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,433.91,cooked,veg,veg,20.78,98,4.16,80,9.58,70.42,0.811,1,1,1,72.79,completed,1309.34,65.28
+DON00621,REST012,Restaurant_12,cafeteria,Chennai,NGO011,Maitri Foundation Delhi,Delhi,1775.79,vegetables,veg,veg,9.9,25,18.28,359,294.04,64.96,0.837,0,1,1,80.34,completed,5341.22,69.49
+DON00622,REST022,Restaurant_22,hotel,Chennai,NGO007,Robin Hood Army Pune,Pune,892.75,cooked,veg,veg,50.47,201,7.65,176,20.82,155.18,0.9,1,1,1,82.74,cancelled,2683.89,73.69
+DON00623,REST010,Restaurant_10,restaurant,Hyderabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,864.51,vegetables,veg,veg,18.24,56,26.39,451,53.41,397.59,0.817,0,1,1,90.43,completed,2600.41,67.98
+DON00624,REST035,Restaurant_35,hotel,Chennai,NGO010,Annakshetra Ahmedabad,Ahmedabad,1377.86,vegetables,veg,veg,12.66,55,32.95,463,101.3,361.7,0.765,1,1,1,93.23,completed,4139.39,74.92
+DON00625,REST031,Restaurant_31,restaurant,Chennai,NGO020,Maitri Foundation Chennai,Chennai,15.12,cooked,veg,veg,31.3,123,5.05,311,155.85,155.15,0.518,1,0,1,78.98,completed,57.31,73.47
+DON00626,REST046,Restaurant_46,restaurant,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1575.5,bakery,veg,veg,27.33,119,17.7,450,330.41,119.59,0.788,1,1,1,77.8,completed,4733.7,73.7
+DON00627,REST028,Restaurant_28,supermarket,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1749.31,bakery,nonveg,nonveg,49.93,182,8.42,337,280.65,56.35,0.709,1,0,1,88.76,completed,5257.6,40.97
+DON00628,REST040,Restaurant_40,bakery,Bangalore,NGO011,Maitri Foundation Delhi,Delhi,1751.57,raw,veg,veg,12.0,52,23.41,359,213.28,145.72,0.837,1,1,1,86.97,completed,5263.3,68.23
+DON00629,REST006,Restaurant_6,supermarket,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,523.52,vegetables,veg,veg,71.49,311,34.24,463,380.25,82.75,0.765,0,1,0,82.66,completed,1577.53,36.76
+DON00630,REST022,Restaurant_22,hotel,Chennai,NGO009,Feeding India Foundation Delhi,Delhi,1765.05,cooked,nonveg,nonveg,44.18,124,6.23,117,11.89,105.11,0.858,1,0,1,82.74,completed,5309.27,55.79
+DON00631,REST001,Restaurant_1,restaurant,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,771.24,cooked,veg,veg,39.89,192,6.93,463,136.01,326.99,0.765,1,1,0,89.97,expired,2328.23,58.2
+DON00632,REST026,Restaurant_26,restaurant,Ahmedabad,NGO008,Roti Bank Mumbai Chennai,Chennai,1371.46,cooked,nonveg,nonveg,21.61,76,6.72,380,111.68,268.32,0.621,1,1,1,86.11,cancelled,4122.52,67.65
+DON00633,REST013,Restaurant_13,bakery,Pune,NGO014,Annakshetra Bangalore,Bangalore,751.26,vegetables,veg,veg,7.61,25,25.4,332,199.28,132.72,0.821,0,0,1,87.42,expired,2258.87,55.52
+DON00634,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,21.5,cooked,veg,veg,22.14,71,6.67,97,45.58,51.42,0.831,0,1,1,83.84,cancelled,78.71,67.0
+DON00635,REST010,Restaurant_10,restaurant,Hyderabad,NGO011,Maitri Foundation Delhi,Delhi,1264.1,bakery,veg,veg,36.98,137,13.04,359,213.59,145.41,0.837,0,1,1,90.43,completed,3802.05,65.58
+DON00636,REST022,Restaurant_22,hotel,Chennai,NGO019,Akshaya Patra Delhi,Delhi,1750.73,beverages,veg,veg,25.23,63,56.39,185,140.21,44.79,0.681,1,0,1,82.74,completed,5259.17,45.7
+DON00637,REST025,Restaurant_25,bakery,Kolkata,NGO010,Annakshetra Ahmedabad,Ahmedabad,1626.03,cooked,veg,veg,14.54,48,4.21,463,412.61,50.39,0.765,1,1,1,79.56,completed,4892.98,67.84
+DON00638,REST009,Restaurant_9,supermarket,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1748.28,raw,nonveg,nonveg,51.12,240,19.43,192,39.1,152.9,0.842,1,0,1,80.31,completed,5251.44,55.34
+DON00639,REST037,Restaurant_37,bakery,Chennai,NGO010,Annakshetra Ahmedabad,Ahmedabad,1376.66,bakery,veg,veg,18.07,51,6.13,463,363.85,99.15,0.765,1,1,0,87.09,cancelled,4140.25,53.43
+DON00640,REST037,Restaurant_37,bakery,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1366.83,bakery,veg,veg,19.22,55,21.86,450,240.73,209.27,0.788,1,1,1,87.09,completed,4111.63,74.75
+DON00641,REST012,Restaurant_12,cafeteria,Chennai,NGO014,Annakshetra Bangalore,Bangalore,285.72,cooked,nonveg,nonveg,23.33,78,7.46,332,250.08,81.92,0.821,1,1,1,80.34,expired,864.56,68.4
+DON00642,REST011,Restaurant_11,restaurant,Kolkata,NGO009,Feeding India Foundation Delhi,Delhi,1323.21,packaged,veg,veg,28.33,62,135.18,117,20.85,96.15,0.858,1,1,1,80.37,cancelled,3975.84,79.51
+DON00643,REST024,Restaurant_24,event,Hyderabad,NGO003,Feeding India Foundation Delhi,Delhi,1270.48,vegetables,veg,veg,166.93,539,15.96,57,41.84,15.16,0.774,0,0,0,70.75,completed,3823.21,19.9
+DON00644,REST030,Restaurant_30,event,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1760.64,cooked,veg,veg,79.16,167,3.5,337,112.13,224.87,0.709,1,1,1,82.08,completed,5291.54,69.79
+DON00645,REST006,Restaurant_6,supermarket,Pune,NGO018,Akshaya Patra Chennai,Chennai,913.85,fruits,veg,veg,55.02,187,37.4,192,148.01,43.99,0.842,1,1,1,82.66,completed,2747.78,54.44
+DON00646,REST048,Restaurant_48,cafeteria,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,728.57,cooked,nonveg,nonveg,5.28,14,4.64,337,255.33,81.67,0.709,1,1,1,95.57,completed,2195.12,73.75
+DON00647,REST004,Restaurant_4,hotel,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,502.81,dairy,nonveg,nonveg,54.85,173,6.47,229,196.5,32.5,0.763,1,1,0,100.0,cancelled,1522.73,39.85
+DON00648,REST024,Restaurant_24,event,Hyderabad,NGO008,Roti Bank Mumbai Chennai,Chennai,517.17,cooked,veg,veg,54.19,110,6.92,380,135.29,244.71,0.621,1,1,0,70.75,completed,1564.85,53.65
+DON00649,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO006,Feeding India Foundation Chennai,Chennai,1385.93,fruits,veg,veg,17.81,79,39.49,486,193.71,292.29,0.712,1,1,1,83.84,completed,4167.08,78.19
+DON00650,REST015,Restaurant_15,hotel,Chennai,NGO007,Robin Hood Army Pune,Pune,894.03,cooked,veg,veg,10.75,42,2.07,176,128.44,47.56,0.9,1,1,1,67.75,completed,2693.33,70.49
+DON00651,REST003,Restaurant_3,cafeteria,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,12.4,packaged,veg,veg,24.19,84,166.86,57,18.81,38.19,0.774,1,0,1,91.48,completed,44.71,68.53
+DON00652,REST007,Restaurant_7,hotel,Mumbai,NGO020,Maitri Foundation Chennai,Chennai,1030.65,cooked,nonveg,nonveg,29.43,140,6.63,311,246.83,64.17,0.518,1,0,1,100.0,completed,3106.73,50.61
+DON00653,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1638.0,cooked,veg,veg,27.8,93,5.07,450,137.95,312.05,0.788,1,1,1,83.84,completed,4919.21,71.16
+DON00654,REST049,Restaurant_49,hotel,Ahmedabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,18.42,cooked,nonveg,nonveg,47.86,184,2.36,80,48.03,31.97,0.811,1,1,1,88.44,completed,60.63,71.37
+DON00655,REST047,Restaurant_47,cafeteria,Delhi,NGO020,Maitri Foundation Chennai,Chennai,1751.52,beverages,veg,veg,26.93,64,39.24,311,84.1,226.9,0.518,1,0,0,80.39,completed,5267.7,39.34
+DON00656,REST049,Restaurant_49,hotel,Ahmedabad,NGO001,Robin Hood Army Kolkata,Kolkata,1619.56,cooked,nonveg,nonveg,27.14,71,2.32,394,65.35,328.65,0.876,1,1,1,88.44,completed,4865.9,78.04
+DON00657,REST025,Restaurant_25,bakery,Kolkata,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1616.95,cooked,veg,veg,3.13,14,2.42,229,170.84,58.16,0.763,0,1,1,79.56,completed,4856.77,67.71
+DON00658,REST038,Restaurant_38,restaurant,Delhi,NGO018,Akshaya Patra Chennai,Chennai,1762.24,vegetables,nonveg,nonveg,13.27,29,29.4,192,124.96,67.04,0.842,1,1,1,65.4,completed,5294.21,68.28
+DON00659,REST019,Restaurant_19,event,Pune,NGO019,Akshaya Patra Delhi,Delhi,1175.46,raw,veg,veg,90.78,394,14.88,185,22.56,162.44,0.681,1,1,1,75.92,completed,3536.42,63.23
+DON00660,REST048,Restaurant_48,cafeteria,Pune,NGO014,Annakshetra Bangalore,Bangalore,734.27,vegetables,veg,veg,24.84,51,21.15,332,71.97,260.03,0.821,1,0,1,95.57,completed,2209.33,63.69
+DON00661,REST047,Restaurant_47,cafeteria,Delhi,NGO006,Feeding India Foundation Chennai,Chennai,1775.94,cooked,veg,veg,16.34,51,5.64,486,409.43,76.57,0.712,1,1,1,80.39,completed,5334.7,72.03
+DON00662,REST001,Restaurant_1,restaurant,Delhi,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,780.02,fruits,veg,veg,19.16,62,42.94,229,70.13,158.87,0.763,1,0,1,89.97,expired,2345.76,54.92
+DON00663,REST003,Restaurant_3,cafeteria,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,780.18,raw,veg,veg,9.86,32,21.19,80,13.56,66.44,0.811,1,0,1,91.48,completed,2352.41,58.08
+DON00664,REST045,Restaurant_45,restaurant,Pune,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,527.38,fruits,nonveg,nonveg,30.75,83,25.66,177,44.16,132.84,0.697,1,1,1,70.21,completed,1593.58,68.24
+DON00665,REST017,Restaurant_17,cafeteria,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,295.53,bakery,veg,veg,11.36,43,23.13,311,70.53,240.47,0.518,1,0,0,74.87,completed,900.77,40.44
+DON00666,REST026,Restaurant_26,restaurant,Ahmedabad,NGO019,Akshaya Patra Delhi,Delhi,768.16,beverages,veg,veg,36.85,170,31.96,185,103.32,81.68,0.681,1,0,1,86.11,completed,2318.34,55.06
+DON00667,REST038,Restaurant_38,restaurant,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,777.7,fruits,veg,veg,37.35,172,29.25,463,204.6,258.4,0.765,1,1,1,65.4,completed,2340.19,69.72
+DON00668,REST048,Restaurant_48,cafeteria,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,728.57,fruits,veg,veg,9.21,32,28.65,337,94.7,242.3,0.709,1,0,1,95.57,completed,2195.01,55.64
+DON00669,REST012,Restaurant_12,cafeteria,Chennai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1376.53,cooked,veg,veg,17.16,60,2.66,97,43.29,53.71,0.831,1,1,1,80.34,completed,4142.67,72.49
+DON00670,REST013,Restaurant_13,bakery,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1168.33,beverages,nonveg,nonveg,12.7,60,29.24,117,45.73,71.27,0.858,0,1,0,87.42,completed,3510.63,54.15
+DON00671,REST002,Restaurant_2,event,Bangalore,NGO019,Akshaya Patra Delhi,Delhi,1747.99,cooked,veg,veg,164.08,332,3.6,185,25.13,159.87,0.681,1,0,1,83.62,completed,5251.07,46.35
+DON00672,REST001,Restaurant_1,restaurant,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1757.8,dairy,nonveg,nonveg,31.65,151,7.79,337,212.44,124.56,0.709,1,0,1,89.97,cancelled,5288.39,62.33
+DON00673,REST016,Restaurant_16,event,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,876.54,fruits,veg,veg,58.59,179,39.85,97,79.53,17.47,0.831,1,1,1,79.38,completed,2643.48,55.74
+DON00674,REST009,Restaurant_9,supermarket,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1314.02,dairy,nonveg,nonveg,42.36,173,10.52,394,238.47,155.53,0.876,1,1,1,80.31,completed,3951.19,73.17
+DON00675,REST013,Restaurant_13,bakery,Pune,NGO001,Robin Hood Army Kolkata,Kolkata,1571.39,beverages,nonveg,nonveg,20.88,42,41.29,394,340.18,53.82,0.876,1,1,1,87.42,completed,4725.23,69.48
+DON00676,REST026,Restaurant_26,restaurant,Ahmedabad,NGO020,Maitri Foundation Chennai,Chennai,1362.82,vegetables,veg,veg,37.87,182,23.43,311,116.11,194.89,0.518,0,0,1,86.11,completed,4099.52,46.81
+DON00677,REST046,Restaurant_46,restaurant,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,505.19,packaged,nonveg,nonveg,32.47,134,51.81,451,226.25,224.75,0.817,1,1,0,77.8,expired,1530.45,57.24
+DON00678,REST030,Restaurant_30,event,Delhi,NGO006,Feeding India Foundation Chennai,Chennai,1789.74,packaged,nonveg,nonveg,122.33,443,77.2,486,371.14,114.86,0.712,1,1,1,82.08,completed,5384.17,57.21
+DON00679,REST002,Restaurant_2,event,Bangalore,NGO006,Feeding India Foundation Chennai,Chennai,284.13,packaged,veg,veg,107.52,305,134.3,486,178.49,307.51,0.712,1,1,1,83.62,completed,866.62,70.36
+DON00680,REST041,Restaurant_41,cafeteria,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1579.95,cooked,nonveg,nonveg,26.8,128,6.6,450,188.76,261.24,0.788,1,1,1,92.38,completed,4752.22,68.28
+DON00681,REST025,Restaurant_25,bakery,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1341.34,beverages,veg,veg,8.13,22,37.97,192,155.69,36.31,0.842,1,0,1,79.56,completed,4038.45,56.14
+DON00682,REST037,Restaurant_37,bakery,Chennai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1377.74,cooked,veg,veg,11.36,47,3.86,97,41.51,55.49,0.831,1,1,1,87.09,completed,4145.95,75.18
+DON00683,REST044,Restaurant_44,bakery,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,763.63,bakery,veg,veg,7.89,25,15.69,451,239.71,211.29,0.817,1,1,1,81.99,cancelled,2300.88,71.25
+DON00684,REST030,Restaurant_30,event,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,781.43,dairy,veg,veg,149.8,659,9.62,451,189.82,261.18,0.817,1,0,1,82.08,completed,2359.27,53.04
+DON00685,REST046,Restaurant_46,restaurant,Pune,NGO019,Akshaya Patra Delhi,Delhi,1162.51,bakery,veg,veg,22.33,91,12.78,185,21.29,163.71,0.681,1,0,1,77.8,completed,3499.85,57.68
+DON00686,REST015,Restaurant_15,hotel,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1372.62,packaged,nonveg,nonveg,52.84,220,83.89,177,43.89,133.11,0.697,1,1,1,67.75,completed,4126.8,65.62
+DON00687,REST028,Restaurant_28,supermarket,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1324.81,beverages,nonveg,nonveg,51.29,183,37.59,450,154.3,295.7,0.788,1,1,1,88.76,completed,3980.75,74.57
+DON00688,REST049,Restaurant_49,hotel,Ahmedabad,NGO019,Akshaya Patra Delhi,Delhi,768.28,packaged,veg,veg,56.73,165,126.56,185,81.08,103.92,0.681,1,0,1,88.44,cancelled,2311.94,49.32
+DON00689,REST048,Restaurant_48,cafeteria,Pune,NGO007,Robin Hood Army Pune,Pune,5.5,fruits,veg,veg,23.15,86,56.56,176,19.22,156.78,0.9,1,1,1,95.57,completed,29.93,94.26
+DON00690,REST004,Restaurant_4,hotel,Pune,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,507.07,raw,veg,veg,57.25,134,30.56,80,50.34,29.66,0.811,0,0,1,100.0,completed,1528.66,38.18
+DON00691,REST008,Restaurant_8,hotel,Bangalore,NGO008,Roti Bank Mumbai Chennai,Chennai,281.5,raw,veg,veg,39.81,100,38.83,380,106.14,273.86,0.621,1,0,1,92.67,completed,854.13,57.18
+DON00692,REST042,Restaurant_42,supermarket,Hyderabad,NGO013,Maitri Foundation Bangalore,Bangalore,512.08,cooked,nonveg,nonveg,49.39,116,2.5,337,171.41,165.59,0.709,1,1,1,86.71,completed,1546.98,69.84
+DON00693,REST037,Restaurant_37,bakery,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1366.83,cooked,nonveg,nonveg,20.48,52,4.91,450,172.95,277.05,0.788,1,1,1,87.09,completed,4106.13,72.25
+DON00694,REST035,Restaurant_35,hotel,Chennai,NGO006,Feeding India Foundation Chennai,Chennai,17.27,raw,nonveg,nonveg,29.69,132,40.21,486,231.3,254.7,0.712,1,1,0,93.23,completed,65.01,65.61
+DON00695,REST042,Restaurant_42,supermarket,Hyderabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,869.41,vegetables,veg,veg,72.69,170,32.69,80,27.51,52.49,0.811,1,0,0,86.71,completed,2613.62,33.36
+DON00696,REST037,Restaurant_37,bakery,Chennai,NGO007,Robin Hood Army Pune,Pune,896.5,fruits,veg,veg,8.65,36,28.06,176,140.84,35.16,0.9,1,1,1,87.09,completed,2704.26,70.03
+DON00697,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO001,Robin Hood Army Kolkata,Kolkata,1631.16,cooked,veg,veg,28.64,135,3.76,394,186.25,207.75,0.876,1,1,1,83.84,completed,4907.6,71.58
+DON00698,REST023,Restaurant_23,hotel,Ahmedabad,NGO020,Maitri Foundation Chennai,Chennai,1361.89,bakery,veg,veg,14.95,66,10.27,311,233.11,77.89,0.518,1,0,1,85.68,expired,4096.68,55.43
+DON00699,REST014,Restaurant_14,supermarket,Delhi,NGO019,Akshaya Patra Delhi,Delhi,12.33,raw,veg,veg,69.79,155,21.18,185,110.0,75.0,0.681,1,1,1,65.87,completed,44.55,74.62
+DON00700,REST028,Restaurant_28,supermarket,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,775.2,bakery,veg,veg,78.61,391,18.54,451,336.4,114.6,0.817,1,1,1,88.76,cancelled,2336.65,62.35
+DON00701,REST027,Restaurant_27,event,Bangalore,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1237.09,cooked,nonveg,nonveg,106.84,522,3.48,451,308.44,142.56,0.817,1,1,1,73.49,completed,3719.56,62.51
+DON00702,REST006,Restaurant_6,supermarket,Pune,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,528.18,packaged,nonveg,nonveg,31.71,139,80.84,97,79.7,17.3,0.831,1,1,1,82.66,expired,1597.37,50.76
+DON00703,REST008,Restaurant_8,hotel,Bangalore,NGO006,Feeding India Foundation Chennai,Chennai,293.0,bakery,veg,veg,39.44,174,7.72,486,301.75,184.25,0.712,1,1,1,92.67,completed,884.99,72.19
+DON00704,REST004,Restaurant_4,hotel,Pune,NGO006,Feeding India Foundation Chennai,Chennai,931.58,cooked,nonveg,nonveg,19.03,84,6.07,486,130.74,355.26,0.712,1,1,1,100.0,completed,2805.66,74.79
+DON00705,REST017,Restaurant_17,cafeteria,Bangalore,NGO001,Robin Hood Army Kolkata,Kolkata,1566.94,fruits,veg,veg,21.44,52,51.24,394,270.33,123.67,0.876,1,1,1,74.87,completed,4713.6,71.49
+DON00706,REST044,Restaurant_44,bakery,Delhi,NGO020,Maitri Foundation Chennai,Chennai,1747.23,raw,veg,veg,12.66,38,28.87,311,208.54,102.46,0.518,1,1,1,81.99,completed,5255.93,71.57
+DON00707,REST015,Restaurant_15,hotel,Chennai,NGO010,Annakshetra Ahmedabad,Ahmedabad,1373.89,dairy,veg,veg,25.28,109,10.76,463,181.62,281.38,0.765,1,1,0,67.75,completed,4132.41,52.87
+DON00708,REST006,Restaurant_6,supermarket,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,523.52,bakery,veg,veg,89.95,439,13.63,463,228.28,234.72,0.765,1,1,1,82.66,completed,1585.54,72.54
+DON00709,REST035,Restaurant_35,hotel,Chennai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1368.94,raw,veg,veg,55.54,235,37.71,80,27.03,52.97,0.811,1,0,1,93.23,completed,4121.33,53.69
+DON00710,REST034,Restaurant_34,event,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,508.21,cooked,veg,veg,75.28,360,6.58,311,55.03,255.97,0.518,1,0,1,74.42,completed,1533.16,54.53
+DON00711,REST004,Restaurant_4,hotel,Pune,NGO014,Annakshetra Bangalore,Bangalore,751.62,bakery,veg,veg,58.49,176,18.22,332,77.89,254.11,0.821,1,1,1,100.0,completed,2264.69,71.88
+DON00712,REST017,Restaurant_17,cafeteria,Bangalore,NGO007,Robin Hood Army Pune,Pune,709.66,cooked,nonveg,nonveg,14.84,70,7.57,176,23.35,152.65,0.9,1,1,1,74.87,expired,2142.89,75.85
+DON00713,REST032,Restaurant_32,event,Mumbai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,429.2,raw,veg,veg,99.28,303,12.19,177,33.25,143.75,0.697,1,0,1,100.0,completed,1297.51,54.36
+DON00714,REST006,Restaurant_6,supermarket,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,504.84,bakery,veg,veg,29.91,103,8.8,229,85.8,143.2,0.763,1,0,1,82.66,completed,1523.8,57.33
+DON00715,REST012,Restaurant_12,cafeteria,Chennai,NGO018,Akshaya Patra Chennai,Chennai,31.0,vegetables,veg,veg,15.96,72,15.88,192,118.47,73.53,0.842,1,1,1,80.34,cancelled,99.97,70.2
+DON00716,REST013,Restaurant_13,bakery,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,515.27,cooked,veg,veg,19.37,91,2.96,463,342.99,120.01,0.765,1,1,1,87.42,completed,1555.02,70.55
+DON00717,REST036,Restaurant_36,cafeteria,Mumbai,NGO016,Feeding India Foundation Kolkata,Kolkata,1676.54,vegetables,veg,veg,13.12,56,33.16,450,224.33,225.67,0.788,1,0,1,72.79,completed,5035.71,54.12
+DON00718,REST007,Restaurant_7,hotel,Mumbai,NGO001,Robin Hood Army Kolkata,Kolkata,1663.57,cooked,veg,veg,10.68,43,2.31,394,93.04,300.96,0.876,1,1,1,100.0,completed,5000.52,71.0
+DON00719,REST019,Restaurant_19,event,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1581.44,cooked,veg,veg,142.64,597,3.12,450,303.79,146.21,0.788,1,1,1,75.92,completed,4755.99,54.29
+DON00720,REST028,Restaurant_28,supermarket,Delhi,NGO007,Robin Hood Army Pune,Pune,1188.67,bakery,veg,veg,28.25,118,17.0,176,131.84,44.16,0.9,1,1,1,88.76,completed,3572.23,61.0
+DON00721,REST026,Restaurant_26,restaurant,Ahmedabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,16.43,cooked,veg,veg,10.12,20,3.2,177,36.91,140.09,0.697,1,0,1,86.11,completed,64.11,69.78
+DON00722,REST015,Restaurant_15,hotel,Chennai,NGO011,Maitri Foundation Delhi,Delhi,1772.43,raw,veg,veg,31.35,67,15.96,359,218.68,140.32,0.837,1,1,1,67.75,completed,5331.24,70.85
+DON00723,REST012,Restaurant_12,cafeteria,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1374.11,cooked,nonveg,nonveg,13.04,37,3.68,177,73.42,103.58,0.697,1,0,1,80.34,completed,4130.68,62.65
+DON00724,REST008,Restaurant_8,hotel,Bangalore,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1219.13,fruits,veg,veg,48.52,116,41.31,80,20.16,59.84,0.811,1,0,1,92.67,completed,3664.78,45.6
+DON00725,REST018,Restaurant_18,bakery,Kolkata,NGO007,Robin Hood Army Pune,Pune,1573.47,bakery,veg,veg,5.34,20,16.83,176,152.62,23.38,0.9,1,1,1,88.14,cancelled,4727.35,75.77
+DON00726,REST029,Restaurant_29,cafeteria,Hyderabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,862.06,cooked,veg,veg,13.57,56,7.94,80,59.07,20.93,0.811,0,1,1,78.99,completed,2596.69,55.65
+DON00727,REST017,Restaurant_17,cafeteria,Bangalore,NGO018,Akshaya Patra Chennai,Chennai,312.88,beverages,nonveg,nonveg,16.21,67,67.72,192,162.4,29.6,0.842,1,0,1,74.87,completed,943.86,50.93
+DON00728,REST039,Restaurant_39,hotel,Bangalore,NGO009,Feeding India Foundation Delhi,Delhi,1748.11,fruits,veg,veg,12.27,45,62.13,117,40.36,76.64,0.858,1,0,1,71.72,completed,5258.02,60.78
+DON00729,REST005,Restaurant_5,event,Pune,NGO006,Feeding India Foundation Chennai,Chennai,925.45,raw,veg,veg,134.37,426,33.86,486,356.95,129.05,0.712,1,1,0,82.66,completed,2781.44,38.42
+DON00730,REST033,Restaurant_33,cafeteria,Bangalore,NGO015,Feeding India Foundation Chennai,Chennai,272.85,bakery,veg,veg,11.47,52,11.33,177,121.28,55.72,0.808,1,1,1,84.87,completed,826.45,72.71
+DON00731,REST041,Restaurant_41,cafeteria,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,507.56,packaged,veg,veg,8.32,38,54.18,451,52.31,398.69,0.817,1,1,1,92.38,completed,1534.16,72.91
+DON00732,REST041,Restaurant_41,cafeteria,Pune,NGO020,Maitri Foundation Chennai,Chennai,907.05,beverages,veg,veg,28.66,133,36.67,311,246.66,64.34,0.518,1,0,1,92.38,expired,2732.42,53.86
+DON00733,REST001,Restaurant_1,restaurant,Delhi,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,761.63,cooked,nonveg,nonveg,11.19,54,5.22,97,11.35,85.65,0.831,1,1,1,89.97,completed,2297.34,73.18
+DON00734,REST025,Restaurant_25,bakery,Kolkata,NGO009,Feeding India Foundation Delhi,Delhi,1330.17,packaged,veg,veg,15.12,67,74.48,117,80.14,36.86,0.858,1,1,1,79.56,cancelled,3997.07,75.15
+DON00735,REST015,Restaurant_15,hotel,Chennai,NGO014,Annakshetra Bangalore,Bangalore,289.04,raw,nonveg,nonveg,14.68,37,18.66,332,69.76,262.24,0.821,1,1,1,67.75,completed,878.59,68.08
+DON00736,REST002,Restaurant_2,event,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1251.84,cooked,veg,veg,109.13,417,2.42,463,390.01,72.99,0.765,1,1,1,83.62,expired,3761.52,53.88
+DON00737,REST034,Restaurant_34,event,Hyderabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,863.23,fruits,veg,veg,140.49,440,24.99,451,107.68,343.32,0.817,1,1,1,74.42,completed,2597.18,65.03
+DON00738,REST006,Restaurant_6,supermarket,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1177.08,cooked,nonveg,nonveg,21.08,103,7.75,117,95.35,21.65,0.858,1,0,1,82.66,completed,3538.25,45.03
+DON00739,REST031,Restaurant_31,restaurant,Chennai,NGO019,Akshaya Patra Delhi,Delhi,1757.8,packaged,nonveg,nonveg,15.76,54,77.26,185,86.06,98.94,0.681,1,0,1,78.98,completed,5278.84,55.8
+DON00740,REST035,Restaurant_35,hotel,Chennai,NGO010,Annakshetra Ahmedabad,Ahmedabad,1377.86,cooked,nonveg,nonveg,30.76,61,3.35,463,332.74,130.26,0.765,1,1,1,93.23,completed,4147.8,75.54
+DON00741,REST044,Restaurant_44,bakery,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1741.57,fruits,veg,veg,22.84,79,71.56,337,242.77,94.23,0.709,1,0,1,81.99,completed,5233.05,62.55
+DON00742,REST024,Restaurant_24,event,Hyderabad,NGO003,Feeding India Foundation Delhi,Delhi,1270.48,packaged,veg,veg,76.71,275,119.95,57,20.32,36.68,0.774,1,0,1,70.75,completed,3824.63,39.29
+DON00743,REST023,Restaurant_23,hotel,Ahmedabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,4.83,cooked,veg,veg,28.46,79,7.44,80,20.88,59.12,0.811,1,1,1,85.68,expired,27.25,84.01
+DON00744,REST010,Restaurant_10,restaurant,Hyderabad,NGO011,Maitri Foundation Delhi,Delhi,1264.1,cooked,veg,veg,32.89,162,6.89,359,290.6,68.4,0.837,1,0,1,90.43,completed,3800.53,55.69
+DON00745,REST009,Restaurant_9,supermarket,Delhi,NGO006,Feeding India Foundation Chennai,Chennai,1772.18,vegetables,veg,veg,59.54,205,35.35,486,203.44,282.56,0.712,0,1,1,80.31,expired,5330.76,63.49
+DON00746,REST025,Restaurant_25,bakery,Kolkata,NGO014,Annakshetra Bangalore,Bangalore,1578.15,bakery,veg,veg,13.84,49,10.14,332,276.59,55.41,0.821,1,1,1,79.56,cancelled,4747.58,73.07
+DON00747,REST015,Restaurant_15,hotel,Chennai,NGO003,Feeding India Foundation Delhi,Delhi,1774.14,cooked,veg,veg,59.7,122,5.35,57,7.63,49.37,0.774,0,0,1,67.75,completed,5335.92,38.64
+DON00748,REST050,Restaurant_50,restaurant,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,520.54,cooked,veg,veg,34.87,171,7.48,451,318.41,132.59,0.817,0,1,1,67.37,completed,1576.24,60.36
+DON00749,REST046,Restaurant_46,restaurant,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,505.19,raw,veg,veg,38.77,120,37.25,451,166.78,284.22,0.817,1,1,0,77.8,cancelled,1520.88,60.59
+DON00750,REST024,Restaurant_24,event,Hyderabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,872.12,cooked,veg,veg,135.38,601,2.9,451,340.08,110.92,0.817,1,1,1,70.75,completed,2624.37,61.09
+DON00751,REST027,Restaurant_27,event,Bangalore,NGO011,Maitri Foundation Delhi,Delhi,1759.79,raw,veg,veg,51.98,121,14.16,359,138.59,220.41,0.837,1,1,1,73.49,completed,5288.35,68.88
+DON00752,REST028,Restaurant_28,supermarket,Delhi,NGO015,Feeding India Foundation Chennai,Chennai,1748.48,bakery,veg,veg,93.53,327,18.77,177,99.31,77.69,0.808,1,1,1,88.76,completed,5260.21,56.33
+DON00753,REST009,Restaurant_9,supermarket,Delhi,NGO007,Robin Hood Army Pune,Pune,1181.77,raw,veg,veg,51.38,229,47.14,176,73.2,102.8,0.9,1,1,0,80.31,completed,3556.84,51.23
+DON00754,REST026,Restaurant_26,restaurant,Ahmedabad,NGO013,Maitri Foundation Bangalore,Bangalore,1243.44,cooked,nonveg,nonveg,27.63,71,2.65,337,282.32,54.68,0.709,1,1,1,86.11,completed,3738.15,64.9
+DON00755,REST035,Restaurant_35,hotel,Chennai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1368.94,cooked,veg,veg,47.83,140,5.31,80,31.14,48.86,0.811,1,1,0,93.23,expired,4117.47,46.22
+DON00756,REST037,Restaurant_37,bakery,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1366.83,cooked,veg,veg,23.76,48,4.14,450,303.34,146.66,0.788,1,1,1,87.09,cancelled,4112.76,77.62
+DON00757,REST009,Restaurant_9,supermarket,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,783.89,cooked,nonveg,nonveg,60.29,211,6.65,80,70.48,9.52,0.811,1,1,1,80.31,cancelled,2357.04,51.66
+DON00758,REST011,Restaurant_11,restaurant,Kolkata,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1611.52,fruits,veg,veg,26.91,130,35.12,451,328.09,122.91,0.817,0,1,1,80.37,completed,4849.51,63.81
+DON00759,REST033,Restaurant_33,cafeteria,Bangalore,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1217.4,beverages,veg,veg,18.08,77,45.48,229,182.06,46.94,0.763,1,1,1,84.87,expired,3657.59,64.28
+DON00760,REST046,Restaurant_46,restaurant,Pune,NGO013,Maitri Foundation Bangalore,Bangalore,743.82,cooked,nonveg,nonveg,26.24,127,5.4,337,35.21,301.79,0.709,0,1,0,77.8,cancelled,2239.56,47.68
+DON00761,REST006,Restaurant_6,supermarket,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1578.73,cooked,veg,veg,94.72,235,3.68,450,274.2,175.8,0.788,1,1,0,82.66,cancelled,4743.78,48.42
+DON00762,REST031,Restaurant_31,restaurant,Chennai,NGO009,Feeding India Foundation Delhi,Delhi,1772.08,vegetables,veg,veg,37.35,179,35.32,117,59.6,57.4,0.858,1,1,1,78.98,completed,5327.43,67.11
+DON00763,REST044,Restaurant_44,bakery,Delhi,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,763.63,raw,veg,veg,16.74,49,15.01,451,256.82,194.18,0.817,1,1,1,81.99,expired,2296.31,69.81
+DON00764,REST042,Restaurant_42,supermarket,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,876.91,fruits,veg,veg,85.7,173,64.95,177,118.14,58.86,0.697,1,1,1,86.71,completed,2639.6,55.89
+DON00765,REST030,Restaurant_30,event,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,5.08,cooked,veg,veg,130.27,580,2.65,57,43.08,13.92,0.774,1,0,1,82.08,completed,24.58,60.37
+DON00766,REST026,Restaurant_26,restaurant,Ahmedabad,NGO011,Maitri Foundation Delhi,Delhi,766.03,cooked,veg,veg,26.15,68,6.45,359,290.27,68.73,0.837,1,0,1,86.11,expired,2304.54,61.07
+DON00767,REST014,Restaurant_14,supermarket,Delhi,NGO011,Maitri Foundation Delhi,Delhi,11.48,bakery,nonveg,nonveg,81.94,179,20.55,359,96.34,262.66,0.837,1,1,1,65.87,completed,39.66,92.97
+DON00768,REST049,Restaurant_49,hotel,Ahmedabad,NGO014,Annakshetra Bangalore,Bangalore,1252.37,cooked,nonveg,nonveg,14.18,31,4.43,332,219.56,112.44,0.821,1,1,1,88.44,completed,3768.8,70.47
+DON00769,REST017,Restaurant_17,cafeteria,Bangalore,NGO006,Feeding India Foundation Chennai,Chennai,296.6,vegetables,veg,veg,27.54,83,30.08,486,373.43,112.57,0.712,1,1,1,74.87,completed,901.69,68.14
+DON00770,REST011,Restaurant_11,restaurant,Kolkata,NGO014,Annakshetra Bangalore,Bangalore,1580.45,raw,veg,veg,18.62,37,40.19,332,140.2,191.8,0.821,1,1,0,80.37,completed,4749.58,59.38
+DON00771,REST047,Restaurant_47,cafeteria,Delhi,NGO011,Maitri Foundation Delhi,Delhi,12.53,cooked,nonveg,nonveg,28.35,99,3.9,359,95.63,263.37,0.837,1,0,1,80.39,completed,52.47,76.01
+DON00772,REST009,Restaurant_9,supermarket,Delhi,NGO015,Feeding India Foundation Chennai,Chennai,1742.8,dairy,veg,veg,22.92,97,5.5,177,60.68,116.32,0.808,1,1,1,80.31,completed,5235.5,76.65
+DON00773,REST013,Restaurant_13,bakery,Pune,NGO019,Akshaya Patra Delhi,Delhi,1160.83,beverages,veg,veg,11.0,31,38.73,185,45.28,139.72,0.681,1,0,1,87.42,expired,3491.63,60.3
+DON00774,REST023,Restaurant_23,hotel,Ahmedabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,24.52,vegetables,veg,veg,58.7,176,34.23,97,51.7,45.3,0.831,1,1,1,85.68,completed,82.93,60.51
+DON00775,REST019,Restaurant_19,event,Pune,NGO014,Annakshetra Bangalore,Bangalore,739.76,dairy,nonveg,nonveg,190.69,899,4.79,332,275.53,56.47,0.821,0,0,1,75.92,completed,2233.61,37.55
+DON00776,REST007,Restaurant_7,hotel,Mumbai,NGO016,Feeding India Foundation Kolkata,Kolkata,1667.79,fruits,veg,veg,37.24,145,48.16,450,114.89,335.11,0.788,1,1,1,100.0,completed,5016.14,76.2
+DON00777,REST036,Restaurant_36,cafeteria,Mumbai,NGO013,Maitri Foundation Bangalore,Bangalore,853.95,cooked,nonveg,nonveg,28.76,87,6.76,337,178.22,158.78,0.709,1,1,1,72.79,cancelled,2570.81,71.83
+DON00778,REST024,Restaurant_24,event,Hyderabad,NGO008,Roti Bank Mumbai Chennai,Chennai,517.17,bakery,veg,veg,148.8,434,22.25,380,65.56,314.44,0.621,0,1,1,70.75,expired,1556.83,58.9
+DON00779,REST002,Restaurant_2,event,Bangalore,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1238.79,vegetables,veg,veg,127.84,539,19.62,451,344.42,106.58,0.817,1,1,1,83.62,completed,3725.29,60.29
+DON00780,REST040,Restaurant_40,bakery,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,5.07,vegetables,veg,veg,15.71,37,27.27,337,39.8,297.2,0.709,1,1,1,86.97,completed,24.58,95.07
+DON00781,REST007,Restaurant_7,hotel,Mumbai,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,432.09,bakery,veg,veg,49.21,222,17.29,451,312.01,138.99,0.817,1,1,1,100.0,completed,1302.2,76.14
+DON00782,REST028,Restaurant_28,supermarket,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1314.49,dairy,veg,veg,22.23,91,11.36,394,329.77,64.23,0.876,1,1,1,88.76,completed,3953.0,73.85
+DON00783,REST041,Restaurant_41,cafeteria,Pune,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,523.99,cooked,nonveg,nonveg,10.54,27,7.04,97,30.94,66.06,0.831,1,1,1,92.38,completed,1577.5,72.05
+DON00784,REST006,Restaurant_6,supermarket,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,511.75,dairy,nonveg,nonveg,66.35,153,7.67,451,190.9,260.1,0.817,1,0,1,82.66,cancelled,1541.18,59.87
+DON00785,REST032,Restaurant_32,event,Mumbai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,444.28,packaged,veg,veg,65.1,285,97.65,97,49.55,47.45,0.831,1,1,1,100.0,completed,1346.75,61.79
+DON00786,REST041,Restaurant_41,cafeteria,Pune,NGO015,Feeding India Foundation Chennai,Chennai,899.09,vegetables,veg,veg,5.25,13,25.62,177,73.4,103.6,0.808,1,1,0,92.38,expired,2707.12,54.87
+DON00787,REST040,Restaurant_40,bakery,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,286.27,bakery,veg,veg,19.32,92,9.47,311,272.55,38.45,0.518,1,0,0,86.97,completed,872.49,36.25
+DON00788,REST008,Restaurant_8,hotel,Bangalore,NGO007,Robin Hood Army Pune,Pune,707.36,cooked,veg,veg,14.17,57,2.76,176,119.87,56.13,0.9,0,1,1,92.67,completed,2133.6,67.09
+DON00789,REST030,Restaurant_30,event,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1334.42,raw,nonveg,nonveg,188.35,518,19.12,450,100.43,349.57,0.788,1,1,1,82.08,completed,4016.18,63.54
+DON00790,REST038,Restaurant_38,restaurant,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,777.7,cooked,veg,veg,30.27,99,4.68,463,195.82,267.18,0.765,1,1,1,65.4,completed,2341.93,73.03
+DON00791,REST013,Restaurant_13,bakery,Pune,NGO019,Akshaya Patra Delhi,Delhi,1160.83,raw,nonveg,nonveg,21.03,70,44.02,185,24.7,160.3,0.681,1,1,1,87.42,completed,3496.26,71.13
+DON00792,REST034,Restaurant_34,event,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,877.11,raw,veg,veg,171.36,563,18.69,97,68.26,28.74,0.831,1,1,1,74.42,completed,2639.47,52.01
+DON00793,REST001,Restaurant_1,restaurant,Delhi,NGO011,Maitri Foundation Delhi,Delhi,3.97,fruits,veg,veg,12.48,46,39.43,359,256.28,102.72,0.837,1,0,0,89.97,completed,19.09,62.98
+DON00794,REST036,Restaurant_36,cafeteria,Mumbai,NGO009,Feeding India Foundation Delhi,Delhi,1161.76,fruits,nonveg,nonveg,25.19,101,51.55,117,44.81,72.19,0.858,1,0,1,72.79,cancelled,3492.27,60.21
+DON00795,REST004,Restaurant_4,hotel,Pune,NGO016,Feeding India Foundation Kolkata,Kolkata,1594.98,bakery,nonveg,nonveg,31.06,73,9.08,450,287.33,162.67,0.788,1,1,1,100.0,completed,4796.37,74.81
+DON00796,REST037,Restaurant_37,bakery,Chennai,NGO001,Robin Hood Army Kolkata,Kolkata,1370.14,packaged,veg,veg,21.52,69,155.5,394,65.24,328.76,0.876,1,1,0,87.09,completed,4116.36,63.96
+DON00797,REST027,Restaurant_27,event,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1250.14,cooked,nonveg,nonveg,110.05,403,3.88,463,189.9,273.1,0.765,1,1,1,73.49,completed,3763.9,65.62
+DON00798,REST008,Restaurant_8,hotel,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1233.85,packaged,veg,veg,21.2,94,64.65,97,10.2,86.8,0.831,1,1,1,92.67,completed,3707.42,73.24
+DON00799,REST047,Restaurant_47,cafeteria,Delhi,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,757.56,vegetables,veg,veg,5.12,20,13.26,97,18.75,78.25,0.831,0,1,0,80.39,completed,2280.32,52.1
+DON00800,REST045,Restaurant_45,restaurant,Pune,NGO020,Maitri Foundation Chennai,Chennai,898.19,vegetables,veg,veg,29.45,140,26.0,311,250.07,60.93,0.518,0,0,1,70.21,completed,2708.06,48.72
+DON00801,REST027,Restaurant_27,event,Bangalore,NGO015,Feeding India Foundation Chennai,Chennai,278.54,fruits,veg,veg,86.08,295,47.52,177,119.58,57.42,0.808,1,1,1,73.49,completed,848.27,54.59
+DON00802,REST046,Restaurant_46,restaurant,Pune,NGO003,Feeding India Foundation Delhi,Delhi,1173.97,raw,nonveg,nonveg,13.48,53,42.81,57,19.61,37.39,0.774,1,1,0,77.8,completed,3533.6,54.84
+DON00803,REST030,Restaurant_30,event,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1760.64,cooked,veg,veg,81.3,306,5.17,337,71.86,265.14,0.709,1,1,1,82.08,completed,5288.47,72.12
+DON00804,REST033,Restaurant_33,cafeteria,Bangalore,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1224.97,packaged,veg,veg,14.09,69,152.14,80,39.14,40.86,0.811,1,1,1,84.87,completed,3681.56,71.49
+DON00805,REST020,Restaurant_20,hotel,Mumbai,NGO019,Akshaya Patra Delhi,Delhi,1139.69,dairy,veg,veg,53.81,227,5.92,185,34.17,150.83,0.681,0,1,1,70.88,completed,3428.61,61.25
+DON00806,REST017,Restaurant_17,cafeteria,Bangalore,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1222.15,packaged,veg,veg,15.79,38,108.26,80,39.49,40.51,0.811,1,1,0,74.87,completed,3677.94,53.28
+DON00807,REST047,Restaurant_47,cafeteria,Delhi,NGO014,Annakshetra Bangalore,Bangalore,1759.56,cooked,veg,veg,9.42,26,5.64,332,161.05,170.95,0.821,0,1,1,80.39,completed,5284.79,69.47
+DON00808,REST008,Restaurant_8,hotel,Bangalore,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1227.03,packaged,veg,veg,21.94,78,81.06,177,34.32,142.68,0.697,1,1,1,92.67,completed,3688.28,68.15
+DON00809,REST045,Restaurant_45,restaurant,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1189.19,bakery,veg,veg,12.13,47,18.71,117,78.35,38.65,0.858,1,1,0,70.21,expired,3578.78,56.0
+DON00810,REST048,Restaurant_48,cafeteria,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,534.03,packaged,veg,veg,9.26,37,68.0,463,293.67,169.33,0.765,1,1,1,95.57,completed,1611.36,70.11
+DON00811,REST002,Restaurant_2,event,Bangalore,NGO006,Feeding India Foundation Chennai,Chennai,284.13,beverages,nonveg,nonveg,75.61,323,24.47,486,300.49,185.51,0.712,0,1,1,83.62,cancelled,862.12,65.42
+DON00812,REST003,Restaurant_3,cafeteria,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1331.5,bakery,nonveg,nonveg,25.88,92,9.01,394,308.4,85.6,0.876,1,1,0,91.48,completed,4004.03,53.34
+DON00813,REST048,Restaurant_48,cafeteria,Pune,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,538.69,beverages,veg,veg,17.16,53,24.65,97,59.94,37.06,0.831,1,1,1,95.57,cancelled,1629.63,65.59
+DON00814,REST039,Restaurant_39,hotel,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1554.12,cooked,nonveg,nonveg,46.41,95,7.87,450,96.74,353.26,0.788,0,1,1,71.72,completed,4669.8,66.18
+DON00815,REST048,Restaurant_48,cafeteria,Pune,NGO014,Annakshetra Bangalore,Bangalore,734.27,raw,nonveg,nonveg,9.85,47,34.99,332,42.38,289.62,0.821,1,1,1,95.57,cancelled,2212.3,77.47
+DON00816,REST034,Restaurant_34,event,Hyderabad,NGO006,Feeding India Foundation Chennai,Chennai,531.48,cooked,nonveg,nonveg,183.2,581,4.5,486,50.95,435.05,0.712,0,1,1,74.42,completed,1602.86,60.2
+DON00817,REST040,Restaurant_40,bakery,Bangalore,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1230.27,raw,veg,veg,24.3,106,22.38,80,9.95,70.05,0.811,1,0,1,86.97,completed,3697.3,57.36
+DON00818,REST019,Restaurant_19,event,Pune,NGO020,Maitri Foundation Chennai,Chennai,899.59,bakery,veg,veg,123.02,269,11.31,311,166.98,144.02,0.518,1,0,1,75.92,completed,2708.64,49.22
+DON00819,REST001,Restaurant_1,restaurant,Delhi,NGO014,Annakshetra Bangalore,Bangalore,1770.99,raw,nonveg,nonveg,6.75,16,43.63,332,90.23,241.77,0.821,1,1,1,89.97,completed,5327.51,67.87
+DON00820,REST046,Restaurant_46,restaurant,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1170.02,cooked,nonveg,nonveg,20.12,95,3.74,117,102.29,14.71,0.858,1,0,1,77.8,completed,3518.91,37.64
+DON00821,REST026,Restaurant_26,restaurant,Ahmedabad,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,18.47,packaged,nonveg,nonveg,25.9,65,100.3,80,15.94,64.06,0.811,0,1,1,86.11,cancelled,62.9,74.14
+DON00822,REST027,Restaurant_27,event,Bangalore,NGO018,Akshaya Patra Chennai,Chennai,302.85,cooked,veg,veg,94.6,452,4.77,192,144.63,47.37,0.842,1,1,1,73.49,completed,918.81,52.6
+DON00823,REST045,Restaurant_45,restaurant,Pune,NGO011,Maitri Foundation Delhi,Delhi,1187.74,bakery,veg,veg,17.51,53,14.4,359,46.97,312.03,0.837,1,1,1,70.21,completed,3575.89,67.33
+DON00824,REST006,Restaurant_6,supermarket,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,511.75,dairy,veg,veg,39.41,139,5.02,451,209.89,241.11,0.817,1,0,1,82.66,cancelled,1544.17,61.56
+DON00825,REST026,Restaurant_26,restaurant,Ahmedabad,NGO001,Robin Hood Army Kolkata,Kolkata,1618.47,bakery,veg,veg,23.13,104,7.52,394,269.44,124.56,0.876,0,1,1,86.11,completed,4868.64,68.1
+DON00826,REST037,Restaurant_37,bakery,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1366.83,fruits,veg,veg,5.67,21,48.52,450,146.9,303.1,0.788,1,1,1,87.09,completed,4115.17,69.89
+DON00827,REST009,Restaurant_9,supermarket,Delhi,NGO008,Roti Bank Mumbai Chennai,Chennai,1763.19,packaged,veg,veg,32.38,125,134.3,380,57.29,322.71,0.621,1,0,1,80.31,completed,5295.23,53.4
+DON00828,REST010,Restaurant_10,restaurant,Hyderabad,NGO020,Maitri Foundation Chennai,Chennai,510.04,packaged,veg,veg,13.65,31,50.96,311,154.06,156.94,0.518,1,1,1,90.43,completed,1539.97,71.84
+DON00829,REST012,Restaurant_12,cafeteria,Chennai,NGO008,Roti Bank Mumbai Chennai,Chennai,2.84,vegetables,veg,veg,25.54,103,32.62,380,154.38,225.62,0.621,1,1,1,80.34,completed,21.71,93.83
+DON00830,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO008,Roti Bank Mumbai Chennai,Chennai,1373.6,cooked,nonveg,nonveg,18.67,63,3.74,380,139.07,240.93,0.621,1,1,1,83.84,completed,4129.71,69.3
+DON00831,REST045,Restaurant_45,restaurant,Pune,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,519.67,bakery,veg,veg,10.19,29,8.16,80,47.08,32.92,0.811,0,1,1,70.21,completed,1570.58,70.67
+DON00832,REST029,Restaurant_29,cafeteria,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,869.59,packaged,veg,veg,8.48,39,103.0,177,158.01,18.99,0.697,1,1,1,78.99,cancelled,2615.88,61.58
+DON00833,REST046,Restaurant_46,restaurant,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,498.3,raw,veg,veg,27.96,85,37.89,229,143.94,85.06,0.763,1,1,1,77.8,completed,1507.52,65.83
+DON00834,REST020,Restaurant_20,hotel,Mumbai,NGO013,Maitri Foundation Bangalore,Bangalore,852.64,cooked,nonveg,nonveg,34.19,167,5.64,337,254.67,82.33,0.709,1,1,1,70.88,completed,2565.52,63.16
+DON00835,REST045,Restaurant_45,restaurant,Pune,NGO011,Maitri Foundation Delhi,Delhi,1187.74,bakery,veg,veg,25.46,114,7.22,359,314.62,44.38,0.837,1,1,1,70.21,completed,3573.22,61.88
+DON00836,REST044,Restaurant_44,bakery,Delhi,NGO016,Feeding India Foundation Kolkata,Kolkata,1328.56,cooked,veg,veg,19.98,94,6.77,450,367.04,82.96,0.788,1,1,1,81.99,completed,4000.42,71.81
+DON00837,REST005,Restaurant_5,event,Pune,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,514.49,dairy,veg,veg,177.02,392,10.11,177,73.41,103.59,0.697,1,0,1,82.66,completed,1555.45,41.41
+DON00838,REST025,Restaurant_25,bakery,Kolkata,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1615.59,beverages,veg,veg,7.39,20,45.0,451,302.68,148.32,0.817,1,1,1,79.56,cancelled,4859.85,72.18
+DON00839,REST013,Restaurant_13,bakery,Pune,NGO003,Feeding India Foundation Delhi,Delhi,1172.28,bakery,veg,veg,17.71,46,20.58,57,10.57,46.43,0.774,1,0,1,87.42,completed,3522.56,53.21
+DON00840,REST012,Restaurant_12,cafeteria,Chennai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1356.32,bakery,veg,veg,19.26,65,12.34,229,92.79,136.21,0.763,0,0,1,80.34,completed,4078.24,58.0
+DON00841,REST025,Restaurant_25,bakery,Kolkata,NGO003,Feeding India Foundation Delhi,Delhi,1331.11,bakery,veg,veg,14.38,33,14.98,57,48.95,8.05,0.774,0,0,1,79.56,cancelled,4001.24,37.18
+DON00842,REST017,Restaurant_17,cafeteria,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,15.65,fruits,veg,veg,26.79,131,27.59,337,148.18,188.82,0.709,1,0,1,74.87,completed,55.94,72.89
+DON00843,REST004,Restaurant_4,hotel,Pune,NGO018,Akshaya Patra Chennai,Chennai,925.45,fruits,veg,veg,33.55,159,36.63,192,168.2,23.8,0.842,1,1,1,100.0,completed,2789.0,59.18
+DON00844,REST009,Restaurant_9,supermarket,Delhi,NGO007,Robin Hood Army Pune,Pune,1181.77,bakery,veg,veg,93.93,374,21.81,176,125.23,50.77,0.9,1,1,0,80.31,expired,3557.35,42.01
+DON00845,REST049,Restaurant_49,hotel,Ahmedabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,15.85,cooked,veg,veg,30.81,129,7.58,177,33.63,143.37,0.697,0,0,1,88.44,completed,53.59,67.31
+DON00846,REST032,Restaurant_32,event,Mumbai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,420.68,cooked,veg,veg,121.64,528,7.26,229,164.38,64.62,0.763,0,1,1,100.0,cancelled,1269.0,52.52
+DON00847,REST039,Restaurant_39,hotel,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,6.26,fruits,veg,veg,37.62,81,60.75,337,115.81,221.19,0.709,1,0,1,71.72,completed,28.15,78.98
+DON00848,REST040,Restaurant_40,bakery,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1244.95,raw,veg,veg,23.2,62,15.31,97,86.52,10.48,0.831,1,1,1,86.97,cancelled,3745.23,59.01
+DON00849,REST003,Restaurant_3,cafeteria,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1331.5,packaged,veg,veg,6.42,13,100.63,394,265.53,128.47,0.876,1,1,1,91.48,cancelled,4009.48,73.5
+DON00850,REST009,Restaurant_9,supermarket,Delhi,NGO020,Maitri Foundation Chennai,Chennai,1747.76,raw,veg,veg,72.53,161,45.78,311,228.68,82.32,0.518,1,1,1,80.31,cancelled,5256.88,57.9
+DON00851,REST029,Restaurant_29,cafeteria,Hyderabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,868.89,packaged,nonveg,nonveg,12.32,48,111.22,463,317.6,145.4,0.765,1,1,1,78.99,completed,2620.67,70.28
+DON00852,REST046,Restaurant_46,restaurant,Pune,NGO020,Maitri Foundation Chennai,Chennai,906.52,bakery,veg,veg,36.92,167,15.38,311,204.03,106.97,0.518,0,0,1,77.8,completed,2732.44,54.59
+DON00853,REST003,Restaurant_3,cafeteria,Delhi,NGO008,Roti Bank Mumbai Chennai,Chennai,1773.33,fruits,veg,veg,16.34,38,47.95,380,331.74,48.26,0.621,1,0,1,91.48,cancelled,5325.82,56.02
+DON00854,REST018,Restaurant_18,bakery,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1362.25,raw,veg,veg,11.42,38,20.08,311,185.52,125.48,0.518,1,1,1,88.14,completed,4092.05,74.39
+DON00855,REST049,Restaurant_49,hotel,Ahmedabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,8.39,packaged,nonveg,nonveg,47.72,143,147.38,97,66.93,30.07,0.831,1,1,1,88.44,completed,37.44,74.24
+DON00856,REST040,Restaurant_40,bakery,Bangalore,NGO014,Annakshetra Bangalore,Bangalore,17.38,packaged,nonveg,nonveg,23.43,99,144.89,332,151.85,180.15,0.821,1,1,1,86.97,completed,67.05,78.14
+DON00857,REST035,Restaurant_35,hotel,Chennai,NGO015,Feeding India Foundation Chennai,Chennai,19.83,raw,nonveg,nonveg,48.45,134,46.57,177,93.13,83.87,0.808,1,1,1,93.23,expired,67.3,72.8
+DON00858,REST044,Restaurant_44,bakery,Delhi,NGO009,Feeding India Foundation Delhi,Delhi,11.94,cooked,veg,veg,14.94,45,4.37,117,47.68,69.32,0.858,1,0,1,81.99,cancelled,48.92,72.79
+DON00859,REST039,Restaurant_39,hotel,Bangalore,NGO001,Robin Hood Army Kolkata,Kolkata,1555.88,cooked,veg,veg,26.05,72,3.07,394,208.75,185.25,0.876,1,1,1,71.72,expired,4677.45,73.45
+DON00860,REST036,Restaurant_36,cafeteria,Mumbai,NGO007,Robin Hood Army Pune,Pune,144.01,raw,veg,veg,6.99,32,31.85,176,24.18,151.82,0.9,1,1,1,72.79,cancelled,439.63,69.32
+DON00861,REST032,Restaurant_32,event,Mumbai,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,428.09,cooked,veg,veg,180.69,716,3.4,451,169.72,281.28,0.817,1,1,1,100.0,completed,1292.44,62.21
+DON00862,REST036,Restaurant_36,cafeteria,Mumbai,NGO008,Roti Bank Mumbai Chennai,Chennai,1034.59,cooked,nonveg,nonveg,11.48,31,6.07,380,81.32,298.68,0.621,1,1,1,72.79,completed,3112.26,62.82
+DON00863,REST005,Restaurant_5,event,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,502.17,raw,veg,veg,85.55,254,25.37,229,55.38,173.62,0.763,1,1,1,82.66,cancelled,1512.95,63.07
+DON00864,REST021,Restaurant_21,bakery,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1350.4,vegetables,veg,veg,11.98,47,23.3,311,37.69,273.31,0.518,1,0,1,99.66,completed,4065.5,50.87
+DON00865,REST038,Restaurant_38,restaurant,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1321.31,cooked,veg,veg,15.96,66,6.45,394,107.65,286.35,0.876,1,1,1,65.4,completed,3974.76,65.55
+DON00866,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,19.26,raw,nonveg,nonveg,6.96,15,45.68,451,324.87,126.13,0.817,1,1,1,83.84,completed,66.96,82.78
+DON00867,REST047,Restaurant_47,cafeteria,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,784.29,vegetables,veg,veg,6.29,21,24.59,80,43.77,36.23,0.811,1,0,1,80.39,completed,2360.32,61.51
+DON00868,REST016,Restaurant_16,event,Hyderabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,876.54,cooked,veg,veg,195.86,798,4.67,97,12.99,84.01,0.831,0,1,1,79.38,completed,2635.37,50.39
+DON00869,REST024,Restaurant_24,event,Hyderabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1180.42,dairy,veg,veg,112.83,418,10.61,450,359.9,90.1,0.788,1,1,1,70.75,completed,3552.12,52.37
+DON00870,REST009,Restaurant_9,supermarket,Delhi,NGO020,Maitri Foundation Chennai,Chennai,1747.76,cooked,veg,veg,45.11,101,4.53,311,35.27,275.73,0.518,1,0,1,80.31,cancelled,5257.29,56.06
+DON00871,REST030,Restaurant_30,event,Delhi,NGO001,Robin Hood Army Kolkata,Kolkata,1324.06,cooked,veg,veg,164.83,681,4.82,394,322.77,71.23,0.876,1,1,1,82.08,completed,3978.86,54.84
+DON00872,REST005,Restaurant_5,event,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,509.11,bakery,veg,veg,108.22,353,8.29,451,154.45,296.55,0.817,1,1,1,82.66,completed,1540.59,66.23
+DON00873,REST022,Restaurant_22,hotel,Chennai,NGO019,Akshaya Patra Delhi,Delhi,1750.73,dairy,veg,veg,46.11,102,11.37,185,25.91,159.09,0.681,1,1,1,82.74,completed,5261.54,74.6
+DON00874,REST049,Restaurant_49,hotel,Ahmedabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1626.44,fruits,veg,veg,46.19,174,63.37,450,221.63,228.37,0.788,0,1,1,88.44,completed,4891.05,69.35
+DON00875,REST030,Restaurant_30,event,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1760.64,cooked,veg,veg,158.38,449,6.64,337,240.68,96.32,0.709,0,1,1,82.08,completed,5292.18,48.69
+DON00876,REST033,Restaurant_33,cafeteria,Bangalore,NGO014,Annakshetra Bangalore,Bangalore,27.54,cooked,veg,veg,23.93,116,2.25,332,47.79,284.21,0.821,1,1,1,84.87,completed,90.41,73.83
+DON00877,REST040,Restaurant_40,bakery,Bangalore,NGO011,Maitri Foundation Delhi,Delhi,1751.57,cooked,veg,veg,5.61,15,4.63,359,68.83,290.17,0.837,1,0,1,86.97,expired,5267.24,60.69
+DON00878,REST015,Restaurant_15,hotel,Chennai,NGO009,Feeding India Foundation Delhi,Delhi,1770.59,cooked,veg,veg,51.94,221,2.16,117,20.82,96.18,0.858,1,0,1,67.75,cancelled,5316.84,44.57
+DON00879,REST002,Restaurant_2,event,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1254.77,cooked,nonveg,nonveg,135.67,569,5.13,97,22.81,74.19,0.831,0,1,1,83.62,completed,3777.77,49.58
+DON00880,REST029,Restaurant_29,cafeteria,Hyderabad,NGO014,Annakshetra Bangalore,Bangalore,521.97,bakery,veg,veg,8.42,23,18.04,332,41.58,290.42,0.821,1,1,1,78.99,completed,1571.65,69.07
+DON00881,REST011,Restaurant_11,restaurant,Kolkata,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1612.92,cooked,veg,veg,30.74,123,2.44,229,80.07,148.93,0.763,0,1,1,80.37,completed,4850.81,62.66
+DON00882,REST034,Restaurant_34,event,Hyderabad,NGO011,Maitri Foundation Delhi,Delhi,1268.22,cooked,veg,veg,175.65,681,7.7,359,142.94,216.06,0.837,1,0,1,74.42,cancelled,3811.85,46.17
+DON00883,REST013,Restaurant_13,bakery,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1168.33,bakery,veg,veg,7.12,24,8.37,117,45.89,71.11,0.858,1,1,0,87.42,completed,3512.13,62.71
+DON00884,REST028,Restaurant_28,supermarket,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,11.47,bakery,veg,veg,76.8,162,18.38,57,23.33,33.67,0.774,1,0,1,88.76,completed,44.7,59.91
+DON00885,REST012,Restaurant_12,cafeteria,Chennai,NGO010,Annakshetra Ahmedabad,Ahmedabad,1375.42,vegetables,veg,veg,21.7,75,27.12,463,195.26,267.74,0.765,1,1,1,80.34,completed,4140.89,68.97
+DON00886,REST049,Restaurant_49,hotel,Ahmedabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,2.9,raw,veg,veg,22.37,73,18.34,463,62.48,400.52,0.765,1,1,1,88.44,completed,14.98,95.8
+DON00887,REST031,Restaurant_31,restaurant,Chennai,NGO016,Feeding India Foundation Kolkata,Kolkata,1367.02,dairy,nonveg,nonveg,6.01,16,5.72,450,98.64,351.36,0.788,1,1,1,78.98,completed,4112.8,74.97
+DON00888,REST027,Restaurant_27,event,Bangalore,NGO013,Maitri Foundation Bangalore,Bangalore,6.27,vegetables,veg,veg,89.1,192,23.65,337,244.27,92.73,0.709,0,1,1,73.49,completed,26.02,73.93
+DON00889,REST011,Restaurant_11,restaurant,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1344.72,cooked,nonveg,nonveg,38.18,146,3.98,192,79.88,112.12,0.842,1,1,0,80.37,cancelled,4040.05,56.22
+DON00890,REST046,Restaurant_46,restaurant,Pune,NGO011,Maitri Foundation Delhi,Delhi,1168.57,packaged,nonveg,nonveg,24.35,96,110.24,359,219.11,139.89,0.837,1,0,1,77.8,completed,3519.31,57.21
+DON00891,REST015,Restaurant_15,hotel,Chennai,NGO010,Annakshetra Ahmedabad,Ahmedabad,1373.89,vegetables,nonveg,nonveg,26.58,70,29.6,463,68.52,394.48,0.765,0,1,0,67.75,expired,4127.68,51.52
+DON00892,REST026,Restaurant_26,restaurant,Ahmedabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1625.35,cooked,veg,veg,5.85,22,6.13,450,392.84,57.16,0.788,1,1,1,86.11,completed,4885.05,72.67
+DON00893,REST048,Restaurant_48,cafeteria,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1186.18,packaged,veg,veg,17.61,72,135.92,117,103.41,13.59,0.858,1,1,1,95.57,expired,3564.49,60.96
+DON00894,REST038,Restaurant_38,restaurant,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1757.2,cooked,nonveg,nonveg,15.93,47,5.07,337,296.98,40.02,0.709,1,1,1,65.4,completed,5283.17,67.29
+DON00895,REST031,Restaurant_31,restaurant,Chennai,NGO013,Maitri Foundation Bangalore,Bangalore,276.02,cooked,veg,veg,38.84,143,4.9,337,58.59,278.41,0.709,1,1,1,78.98,completed,838.04,73.14
+DON00896,REST026,Restaurant_26,restaurant,Ahmedabad,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,8.47,vegetables,veg,veg,20.83,77,12.6,97,27.45,69.55,0.831,1,1,1,86.11,completed,33.53,88.26
+DON00897,REST010,Restaurant_10,restaurant,Hyderabad,NGO003,Feeding India Foundation Delhi,Delhi,1266.44,cooked,veg,veg,35.27,122,3.5,57,44.86,12.14,0.774,1,0,1,90.43,completed,3809.97,46.03
+DON00898,REST015,Restaurant_15,hotel,Chennai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1372.62,vegetables,veg,veg,25.57,77,15.61,177,113.78,63.22,0.697,1,0,1,67.75,completed,4129.78,53.81
+DON00899,REST049,Restaurant_49,hotel,Ahmedabad,NGO018,Akshaya Patra Chennai,Chennai,1371.84,vegetables,veg,veg,25.65,101,19.72,192,63.92,128.08,0.842,1,1,1,88.44,expired,4121.33,78.49
+DON00900,REST007,Restaurant_7,hotel,Mumbai,NGO014,Annakshetra Bangalore,Bangalore,860.97,fruits,veg,veg,47.84,118,59.91,332,254.66,77.34,0.821,1,0,1,100.0,completed,2592.17,49.92
+DON00901,REST011,Restaurant_11,restaurant,Kolkata,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1612.92,bakery,veg,veg,24.15,77,11.34,229,126.32,102.68,0.763,1,0,1,80.37,completed,4848.98,63.88
+DON00902,REST040,Restaurant_40,bakery,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1244.95,bakery,veg,veg,9.38,38,20.45,97,13.43,83.57,0.831,1,1,1,86.97,completed,3741.97,72.6
+DON00903,REST022,Restaurant_22,hotel,Chennai,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1357.11,cooked,nonveg,nonveg,33.69,99,3.08,451,236.15,214.85,0.817,0,1,1,82.74,completed,4078.32,64.49
+DON00904,REST007,Restaurant_7,hotel,Mumbai,NGO018,Akshaya Patra Chennai,Chennai,1042.06,bakery,veg,veg,41.25,156,7.2,192,75.06,116.94,0.842,1,1,1,100.0,completed,3133.1,70.87
+DON00905,REST019,Restaurant_19,event,Pune,NGO014,Annakshetra Bangalore,Bangalore,739.76,bakery,veg,veg,143.68,461,10.59,332,155.11,176.89,0.821,0,1,1,75.92,completed,2231.59,53.05
+DON00906,REST018,Restaurant_18,bakery,Kolkata,NGO006,Feeding India Foundation Chennai,Chennai,1380.88,cooked,veg,veg,20.53,77,6.6,486,309.03,176.97,0.712,1,1,1,88.14,completed,4155.72,72.21
+DON00907,REST040,Restaurant_40,bakery,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1561.46,cooked,veg,veg,8.1,21,7.58,450,183.63,266.37,0.788,1,1,1,86.97,completed,4690.15,73.14
+DON00908,REST004,Restaurant_4,hotel,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,509.82,bakery,veg,veg,43.24,128,15.01,451,363.58,87.42,0.817,1,1,1,100.0,completed,1539.2,64.93
+DON00909,REST020,Restaurant_20,hotel,Mumbai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,422.4,cooked,veg,veg,40.27,106,3.0,229,89.99,139.01,0.763,0,1,1,70.88,completed,1276.61,64.65
+DON00910,REST045,Restaurant_45,restaurant,Pune,NGO009,Feeding India Foundation Delhi,Delhi,1189.19,fruits,veg,veg,20.24,61,25.21,117,71.07,45.93,0.858,1,0,1,70.21,completed,3574.7,60.16
+DON00911,REST036,Restaurant_36,cafeteria,Mumbai,NGO007,Robin Hood Army Pune,Pune,144.01,raw,veg,veg,23.69,48,27.91,176,84.34,91.66,0.9,1,1,0,72.79,completed,440.73,61.46
+DON00912,REST017,Restaurant_17,cafeteria,Bangalore,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1214.75,packaged,veg,veg,5.84,16,105.45,229,198.05,30.95,0.763,1,1,1,74.87,completed,3658.97,71.43
+DON00913,REST002,Restaurant_2,event,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1565.97,beverages,veg,veg,123.55,422,66.0,450,134.79,315.21,0.788,0,1,1,83.62,completed,4711.85,63.36
+DON00914,REST010,Restaurant_10,restaurant,Hyderabad,NGO006,Feeding India Foundation Chennai,Chennai,533.44,packaged,veg,veg,19.69,89,54.73,486,189.55,296.45,0.712,0,1,0,90.43,completed,1615.15,51.52
+DON00915,REST013,Restaurant_13,bakery,Pune,NGO020,Maitri Foundation Chennai,Chennai,907.75,fruits,veg,veg,17.78,83,67.09,311,237.8,73.2,0.518,1,1,1,87.42,completed,2728.39,70.76
+DON00916,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO013,Maitri Foundation Bangalore,Bangalore,1242.96,raw,veg,veg,6.54,16,39.41,337,263.53,73.47,0.709,1,1,1,83.84,completed,3739.96,67.41
+DON00917,REST045,Restaurant_45,restaurant,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,515.11,raw,veg,veg,34.47,166,23.2,229,103.41,125.59,0.763,1,1,1,70.21,cancelled,1551.2,68.88
+DON00918,REST030,Restaurant_30,event,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,5.08,cooked,veg,veg,159.43,407,5.55,57,7.26,49.74,0.774,1,0,1,82.08,completed,24.0,56.79
+DON00919,REST006,Restaurant_6,supermarket,Pune,NGO008,Roti Bank Mumbai Chennai,Chennai,907.27,cooked,nonveg,nonveg,95.41,438,6.48,380,117.61,262.39,0.621,1,1,1,82.66,completed,2729.59,69.01
+DON00920,REST037,Restaurant_37,bakery,Chennai,NGO011,Maitri Foundation Delhi,Delhi,1775.41,raw,nonveg,nonveg,9.0,23,47.25,359,248.61,110.39,0.837,0,1,1,87.09,completed,5334.87,69.02
+DON00921,REST050,Restaurant_50,restaurant,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,513.57,raw,veg,veg,34.11,71,42.05,229,135.44,93.56,0.763,1,1,1,67.37,completed,1549.18,66.2
+DON00922,REST044,Restaurant_44,bakery,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,762.01,cooked,nonveg,nonveg,14.08,63,6.77,463,383.08,79.92,0.765,1,1,1,81.99,completed,2291.33,75.57
+DON00923,REST008,Restaurant_8,hotel,Bangalore,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1211.67,fruits,veg,veg,16.99,63,41.87,229,136.87,92.13,0.763,0,0,1,92.67,completed,3646.32,51.22
+DON00924,REST001,Restaurant_1,restaurant,Delhi,NGO006,Feeding India Foundation Chennai,Chennai,1788.53,raw,veg,veg,27.68,63,44.87,486,318.32,167.68,0.712,1,1,1,89.97,completed,5378.69,66.72
+DON00925,REST030,Restaurant_30,event,Delhi,NGO019,Akshaya Patra Delhi,Delhi,21.13,bakery,veg,veg,109.9,494,10.55,185,111.26,73.74,0.681,1,0,1,82.08,completed,78.09,50.56
+DON00926,REST015,Restaurant_15,hotel,Chennai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1354.79,cooked,veg,veg,23.47,87,5.56,229,176.05,52.95,0.763,1,1,1,67.75,completed,4076.36,67.59
+DON00927,REST034,Restaurant_34,event,Hyderabad,NGO007,Robin Hood Army Pune,Pune,484.6,beverages,veg,veg,70.93,283,61.85,176,150.82,25.18,0.9,1,1,0,74.42,completed,1462.25,43.86
+DON00928,REST026,Restaurant_26,restaurant,Ahmedabad,NGO006,Feeding India Foundation Chennai,Chennai,1383.75,bakery,veg,veg,12.01,30,11.54,486,365.63,120.37,0.712,1,1,1,86.11,completed,4157.78,69.35
+DON00929,REST036,Restaurant_36,cafeteria,Mumbai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,456.4,cooked,veg,veg,7.5,27,4.36,97,70.81,26.19,0.831,1,1,1,72.79,completed,1376.62,73.83
+DON00930,REST007,Restaurant_7,hotel,Mumbai,NGO013,Maitri Foundation Bangalore,Bangalore,856.37,cooked,nonveg,nonveg,16.68,72,7.39,337,82.28,254.72,0.709,1,1,1,100.0,completed,2574.81,71.98
+DON00931,REST032,Restaurant_32,event,Mumbai,NGO019,Akshaya Patra Delhi,Delhi,1142.84,cooked,nonveg,nonveg,76.72,207,4.17,185,92.28,92.72,0.681,1,0,0,100.0,completed,3434.29,32.35
+DON00932,REST015,Restaurant_15,hotel,Chennai,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,1360.03,bakery,veg,veg,25.1,57,12.91,451,341.0,110.0,0.817,1,1,1,67.75,completed,4089.89,72.59
+DON00933,REST017,Restaurant_17,cafeteria,Bangalore,NGO014,Annakshetra Bangalore,Bangalore,20.8,cooked,veg,veg,17.93,41,6.84,332,206.83,125.17,0.821,1,1,1,74.87,completed,75.46,80.33
+DON00934,REST011,Restaurant_11,restaurant,Kolkata,NGO011,Maitri Foundation Delhi,Delhi,1329.47,cooked,veg,veg,29.02,59,5.92,359,130.62,228.38,0.837,0,0,1,80.37,completed,4000.83,49.68
+DON00935,REST008,Restaurant_8,hotel,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,291.51,vegetables,nonveg,nonveg,35.1,152,29.09,311,69.87,241.13,0.518,0,0,1,92.67,completed,883.78,56.87
+DON00936,REST049,Restaurant_49,hotel,Ahmedabad,NGO013,Maitri Foundation Bangalore,Bangalore,1244.5,packaged,veg,veg,10.35,50,132.91,337,233.79,103.21,0.709,1,0,1,88.44,cancelled,3742.85,63.08
+DON00937,REST030,Restaurant_30,event,Delhi,NGO010,Annakshetra Ahmedabad,Ahmedabad,779.66,cooked,nonveg,nonveg,119.04,255,5.6,463,279.91,183.09,0.765,1,1,1,82.08,cancelled,2344.21,59.24
+DON00938,REST018,Restaurant_18,bakery,Kolkata,NGO006,Feeding India Foundation Chennai,Chennai,1380.88,cooked,veg,veg,12.83,37,2.21,486,393.98,92.02,0.712,1,1,1,88.14,completed,4149.4,72.12
+DON00939,REST035,Restaurant_35,hotel,Chennai,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,1368.94,cooked,veg,veg,34.67,162,4.07,80,42.69,37.31,0.811,1,1,1,93.23,expired,4121.14,61.09
+DON00940,REST034,Restaurant_34,event,Hyderabad,NGO019,Akshaya Patra Delhi,Delhi,1253.59,bakery,veg,veg,105.92,258,23.58,185,72.1,112.9,0.681,1,0,1,74.42,expired,3766.55,45.14
+DON00941,REST041,Restaurant_41,cafeteria,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,519.31,raw,veg,veg,28.76,79,35.5,463,89.66,373.34,0.765,1,1,1,92.38,completed,1564.84,70.24
+DON00942,REST017,Restaurant_17,cafeteria,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1233.99,dairy,veg,veg,24.84,101,4.39,463,204.34,258.66,0.765,1,1,1,74.87,completed,3713.85,68.12
+DON00943,REST012,Restaurant_12,cafeteria,Chennai,NGO009,Feeding India Foundation Delhi,Delhi,1773.96,bakery,veg,veg,14.97,38,11.13,117,104.83,12.17,0.858,1,1,1,80.34,completed,5329.64,56.96
+DON00944,REST030,Restaurant_30,event,Delhi,NGO020,Maitri Foundation Chennai,Chennai,1765.32,vegetables,veg,veg,64.57,172,29.02,311,224.9,86.1,0.518,1,0,1,82.08,completed,5305.58,48.79
+DON00945,REST027,Restaurant_27,event,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,285.45,cooked,veg,veg,189.48,386,4.04,311,193.72,117.28,0.518,1,0,1,73.49,completed,863.45,41.28
+DON00946,REST045,Restaurant_45,restaurant,Pune,NGO006,Feeding India Foundation Chennai,Chennai,915.61,fruits,veg,veg,6.13,27,70.45,486,191.92,294.08,0.712,1,1,1,70.21,completed,2761.69,68.03
+DON00947,REST024,Restaurant_24,event,Hyderabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,886.25,cooked,veg,veg,151.18,315,5.75,463,354.94,108.06,0.765,1,1,1,70.75,expired,2663.99,56.81
+DON00948,REST019,Restaurant_19,event,Pune,NGO018,Akshaya Patra Chennai,Chennai,910.77,fruits,nonveg,nonveg,106.29,384,42.16,192,27.06,164.94,0.842,1,1,1,75.92,completed,2738.42,52.81
+DON00949,REST019,Restaurant_19,event,Pune,NGO006,Feeding India Foundation Chennai,Chennai,917.13,packaged,nonveg,nonveg,197.66,975,114.01,486,300.53,185.47,0.712,1,1,1,75.92,completed,2764.1,59.41
+DON00950,REST041,Restaurant_41,cafeteria,Pune,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,505.35,fruits,veg,veg,20.83,81,48.11,80,37.92,42.08,0.811,1,0,1,92.38,cancelled,1523.9,48.6
+DON00951,REST029,Restaurant_29,cafeteria,Hyderabad,NGO006,Feeding India Foundation Chennai,Chennai,540.25,packaged,veg,veg,12.21,43,88.09,486,256.99,229.01,0.712,1,1,1,78.99,completed,1632.28,68.93
+DON00952,REST027,Restaurant_27,event,Bangalore,NGO014,Annakshetra Bangalore,Bangalore,11.37,cooked,veg,veg,83.63,320,5.02,332,277.42,54.58,0.821,1,1,1,73.49,completed,45.22,67.08
+DON00953,REST011,Restaurant_11,restaurant,Kolkata,NGO019,Akshaya Patra Delhi,Delhi,1305.76,dairy,nonveg,nonveg,38.31,79,8.81,185,49.6,135.4,0.681,1,1,1,80.37,completed,3931.4,65.96
+DON00954,REST030,Restaurant_30,event,Delhi,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,770.03,fruits,veg,veg,120.83,500,33.59,97,77.01,19.99,0.831,0,1,0,82.08,completed,2319.69,36.11
+DON00955,REST044,Restaurant_44,bakery,Delhi,NGO020,Maitri Foundation Chennai,Chennai,1747.23,raw,veg,veg,6.89,23,35.09,311,79.94,231.06,0.518,1,1,1,81.99,expired,5249.14,66.97
+DON00956,REST047,Restaurant_47,cafeteria,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,11.1,cooked,veg,veg,21.92,100,7.97,57,11.99,45.01,0.774,1,0,0,80.39,completed,45.47,54.25
+DON00957,REST008,Restaurant_8,hotel,Bangalore,NGO020,Maitri Foundation Chennai,Chennai,291.51,dairy,veg,veg,11.19,38,9.81,311,207.01,103.99,0.518,1,0,1,92.67,cancelled,883.18,57.3
+DON00958,REST046,Restaurant_46,restaurant,Pune,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,498.3,dairy,veg,veg,32.56,75,10.78,229,67.25,161.75,0.763,1,1,1,77.8,completed,1503.56,71.84
+DON00959,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO011,Maitri Foundation Delhi,Delhi,778.68,cooked,veg,veg,17.06,47,3.98,359,123.86,235.14,0.837,1,0,1,83.84,cancelled,2348.62,59.98
+DON00960,REST022,Restaurant_22,hotel,Chennai,NGO010,Annakshetra Ahmedabad,Ahmedabad,1370.98,fruits,veg,veg,32.52,90,37.21,463,403.46,59.54,0.765,1,1,1,82.74,completed,4126.74,59.28
+DON00961,REST037,Restaurant_37,bakery,Chennai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1377.74,fruits,veg,veg,18.75,69,38.63,97,31.97,65.03,0.831,1,1,1,87.09,cancelled,4139.52,75.01
+DON00962,REST039,Restaurant_39,hotel,Bangalore,NGO010,Annakshetra Ahmedabad,Ahmedabad,1242.44,packaged,veg,veg,21.4,97,117.99,463,361.75,101.25,0.765,1,1,0,71.72,completed,3741.02,53.34
+DON00963,REST034,Restaurant_34,event,Hyderabad,NGO013,Maitri Foundation Bangalore,Bangalore,499.74,bakery,nonveg,nonveg,195.86,770,16.57,337,168.2,168.8,0.709,1,0,1,74.42,expired,1510.7,38.61
+DON00964,REST034,Restaurant_34,event,Hyderabad,NGO016,Feeding India Foundation Kolkata,Kolkata,1194.12,cooked,nonveg,nonveg,52.13,252,4.05,450,293.65,156.35,0.788,1,1,1,74.42,cancelled,3595.25,69.03
+DON00965,REST042,Restaurant_42,supermarket,Hyderabad,NGO007,Robin Hood Army Pune,Pune,491.38,raw,veg,veg,93.02,438,42.24,176,39.32,136.68,0.9,1,1,1,86.71,completed,1481.15,66.97
+DON00966,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,2.24,raw,veg,veg,13.24,29,31.92,177,83.58,93.42,0.697,1,0,1,83.84,expired,12.28,84.03
+DON00967,REST037,Restaurant_37,bakery,Chennai,NGO017,Roti Bank Mumbai Ahmedabad,Ahmedabad,1357.57,cooked,veg,veg,19.27,78,5.9,229,161.2,67.8,0.763,1,1,1,87.09,completed,4083.8,70.29
+DON00968,REST036,Restaurant_36,cafeteria,Mumbai,NGO009,Feeding India Foundation Delhi,Delhi,1161.76,cooked,veg,veg,25.77,56,7.42,117,56.39,60.61,0.858,1,0,0,72.79,completed,3496.1,38.49
+DON00969,REST030,Restaurant_30,event,Delhi,NGO004,Robin Hood Army Ahmedabad,Ahmedabad,796.78,bakery,veg,veg,97.83,381,9.54,80,64.55,15.45,0.811,1,1,0,82.08,completed,2397.5,36.41
+DON00970,REST032,Restaurant_32,event,Mumbai,NGO010,Annakshetra Ahmedabad,Ahmedabad,437.89,bakery,veg,veg,179.17,418,21.96,463,128.75,334.25,0.765,1,1,1,100.0,completed,1323.22,71.32
+DON00971,REST001,Restaurant_1,restaurant,Delhi,NGO009,Feeding India Foundation Delhi,Delhi,6.59,vegetables,veg,veg,22.24,56,24.18,117,57.17,59.83,0.858,1,1,1,89.97,cancelled,27.26,91.16
+DON00972,REST018,Restaurant_18,bakery,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1349.64,bakery,veg,veg,5.45,23,9.28,192,171.8,20.2,0.842,1,1,1,88.14,completed,4055.7,73.53
+DON00973,REST049,Restaurant_49,hotel,Ahmedabad,NGO014,Annakshetra Bangalore,Bangalore,1252.37,fruits,veg,veg,53.1,160,56.97,332,80.33,251.67,0.821,0,0,1,88.44,completed,3765.17,58.15
+DON00974,REST020,Restaurant_20,hotel,Mumbai,NGO011,Maitri Foundation Delhi,Delhi,1143.37,vegetables,veg,veg,44.24,211,17.05,359,130.13,228.87,0.837,1,1,1,70.88,completed,3436.83,71.17
+DON00975,REST011,Restaurant_11,restaurant,Kolkata,NGO020,Maitri Foundation Chennai,Chennai,1357.41,fruits,veg,veg,23.08,78,52.57,311,176.17,134.83,0.518,1,1,1,80.37,completed,4086.57,67.44
+DON00976,REST020,Restaurant_20,hotel,Mumbai,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,446.03,cooked,veg,veg,27.7,117,4.7,97,54.3,42.7,0.831,1,1,1,70.88,cancelled,1347.14,60.09
+DON00977,REST027,Restaurant_27,event,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1253.08,dairy,veg,veg,118.53,334,10.55,97,71.61,25.39,0.831,1,1,1,73.49,cancelled,3764.46,51.88
+DON00978,REST028,Restaurant_28,supermarket,Delhi,NGO013,Maitri Foundation Bangalore,Bangalore,1749.31,cooked,veg,veg,35.96,95,5.02,337,72.41,264.59,0.709,1,1,1,88.76,completed,5257.74,70.86
+DON00979,REST047,Restaurant_47,cafeteria,Delhi,NGO019,Akshaya Patra Delhi,Delhi,11.35,bakery,nonveg,nonveg,6.15,24,18.38,185,31.98,153.02,0.681,1,0,1,80.39,completed,42.81,75.57
+DON00980,REST007,Restaurant_7,hotel,Mumbai,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,433.26,dairy,veg,veg,28.47,135,4.89,177,140.29,36.71,0.697,1,0,1,100.0,cancelled,1308.93,48.72
+DON00981,REST010,Restaurant_10,restaurant,Hyderabad,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,864.51,bakery,veg,veg,24.66,81,11.9,451,208.69,242.31,0.817,1,1,1,90.43,cancelled,2605.42,74.41
+DON00982,REST009,Restaurant_9,supermarket,Delhi,NGO003,Feeding India Foundation Delhi,Delhi,15.12,packaged,veg,veg,79.12,385,91.35,57,16.06,40.94,0.774,1,0,1,80.31,completed,52.63,54.38
+DON00983,REST024,Restaurant_24,event,Hyderabad,NGO011,Maitri Foundation Delhi,Delhi,1268.2,cooked,nonveg,nonveg,88.85,338,7.6,359,282.81,76.19,0.837,1,0,1,70.75,cancelled,3817.57,44.4
+DON00984,REST034,Restaurant_34,event,Hyderabad,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,878.01,packaged,veg,veg,52.43,173,51.85,177,87.9,89.1,0.697,1,1,1,74.42,completed,2644.78,54.74
+DON00985,REST041,Restaurant_41,cafeteria,Pune,NGO003,Feeding India Foundation Delhi,Delhi,1178.14,fruits,veg,veg,29.36,127,49.52,57,14.88,42.12,0.774,0,0,1,92.38,expired,3545.52,47.29
+DON00986,REST013,Restaurant_13,bakery,Pune,NGO003,Feeding India Foundation Delhi,Delhi,1172.28,vegetables,veg,veg,9.09,30,33.13,57,17.6,39.4,0.774,0,0,1,87.42,completed,3525.24,55.52
+DON00987,REST034,Restaurant_34,event,Hyderabad,NGO014,Annakshetra Bangalore,Bangalore,514.95,packaged,veg,veg,94.07,364,94.79,332,296.53,35.47,0.821,1,1,1,74.42,cancelled,1555.7,56.16
+DON00988,REST050,Restaurant_50,restaurant,Pune,NGO011,Maitri Foundation Delhi,Delhi,1188.29,bakery,veg,veg,12.01,53,22.66,359,66.56,292.44,0.837,1,1,1,67.37,completed,3571.35,61.42
+DON00989,REST020,Restaurant_20,hotel,Mumbai,NGO006,Feeding India Foundation Chennai,Chennai,1042.16,cooked,veg,veg,57.22,121,2.76,486,301.9,184.1,0.712,1,1,0,70.88,expired,3138.05,60.47
+DON00990,REST013,Restaurant_13,bakery,Pune,NGO010,Annakshetra Ahmedabad,Ahmedabad,515.27,cooked,nonveg,nonveg,8.13,38,6.63,463,406.59,56.41,0.765,1,1,1,87.42,completed,1560.29,70.97
+DON00991,REST002,Restaurant_2,event,Bangalore,NGO015,Feeding India Foundation Chennai,Chennai,277.4,packaged,nonveg,nonveg,81.29,174,100.63,177,131.17,45.83,0.808,1,1,1,83.62,completed,846.9,58.52
+DON00992,REST033,Restaurant_33,cafeteria,Bangalore,NGO019,Akshaya Patra Delhi,Delhi,1730.04,fruits,veg,veg,23.92,56,47.48,185,76.98,108.02,0.681,1,1,1,84.87,completed,5204.97,67.18
+DON00993,REST033,Restaurant_33,cafeteria,Bangalore,NGO012,Akshaya Patra Ahmedabad,Ahmedabad,1239.5,bakery,veg,veg,28.62,58,12.84,97,54.71,42.29,0.831,0,1,1,84.87,completed,3726.6,58.49
+DON00994,REST005,Restaurant_5,event,Pune,NGO014,Annakshetra Bangalore,Bangalore,748.4,packaged,veg,veg,84.4,346,126.05,332,83.62,248.38,0.821,0,1,1,82.66,expired,2257.49,62.94
+DON00995,REST021,Restaurant_21,bakery,Kolkata,NGO002,Roti Bank Mumbai Ahmedabad,Ahmedabad,1635.0,cooked,veg,veg,15.42,36,2.93,177,60.88,116.12,0.697,0,0,1,99.66,cancelled,4918.66,53.06
+DON00996,REST043,Restaurant_43,cafeteria,Ahmedabad,NGO010,Annakshetra Ahmedabad,Ahmedabad,11.65,raw,veg,veg,8.94,22,45.71,463,59.15,403.85,0.765,1,1,1,83.84,completed,48.73,92.07
+DON00997,REST008,Restaurant_8,hotel,Bangalore,NGO006,Feeding India Foundation Chennai,Chennai,293.0,cooked,veg,veg,30.18,94,7.05,486,195.6,290.4,0.712,0,1,0,92.67,completed,888.71,50.82
+DON00998,REST048,Restaurant_48,cafeteria,Pune,NGO005,Akshaya Patra Ahmedabad,Ahmedabad,522.25,packaged,veg,veg,14.43,54,111.02,451,348.83,102.17,0.817,1,1,0,95.57,completed,1581.64,58.38
+DON00999,REST008,Restaurant_8,hotel,Bangalore,NGO016,Feeding India Foundation Kolkata,Kolkata,1559.05,bakery,veg,veg,54.91,182,21.42,450,113.61,336.39,0.788,1,1,0,92.67,cancelled,4684.73,59.75
+DON01000,REST021,Restaurant_21,bakery,Kolkata,NGO018,Akshaya Patra Chennai,Chennai,1337.63,raw,veg,veg,18.76,64,38.95,192,41.94,150.06,0.842,1,0,1,99.66,completed,4027.32,62.88
